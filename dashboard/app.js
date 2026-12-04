@@ -85,8 +85,12 @@
     return hexOf(id);
   }
 
+  // opening view: the three strongest models that have broad direct coverage. Nothing is
+  // hard-coded — a refreshed dataset picks a different opening cast, as it should.
+  const DEFAULT_SEL = MODELS.filter((m) => m.level != null && m.breadth >= 8 && m.rank)
+    .sort((a, b) => b.level - a.level).slice(0, 3).map((m) => m.id);
   const state = {
-    sel: ["qwen4-35b-a3b", "qwen3-8-27b", "qwen3-8-flash-next", "gemma-4-31b"],
+    sel: DEFAULT_SEL,
     cidx: {},
     tab: "radar",
     opts: { ci: false, est: true },
@@ -162,20 +166,20 @@
     });
     state.cidx = out;
   }
-  function setSel(ids) { state.sel = ids.slice(0, 8); reindex(); renderAll(); }
+  function setSel(ids) { state.sel = ids.filter((v, i) => ids.indexOf(v) === i); reindex(); renderAll(); }
   function toggle(id) {
     const i = state.sel.indexOf(id);
     if (i >= 0) state.sel.splice(i, 1);
-    else { if (state.sel.length >= 8) state.sel.shift(); state.sel.push(id); }
+    else state.sel.push(id);          // no ceiling: the user decides how much the screen can hold
     reindex(); renderAll();
   }
   reindex();
 
   // =========================================================== SIDEBAR
-  const PRESET_NAMES = { frontier: "Frontier", efficient: "Efficient mid-tier", small: "Small / local", open: "Top open-weight", qwen: "Qwen family", qwen4: "Qwen4 era" };
+  const PRESET_NAMES = { frontier: "Frontier", efficient: "Efficient", small: "Small / local", open: "Top open-weight", qwen: "Qwen family" };
 
   function renderSel() {
-    $("#selCount").textContent = state.sel.length + "/8 plotted";
+    $("#selCount").textContent = state.sel.length + " plotted";
 
     const opts = $("#opts");
     opts.innerHTML = `
@@ -222,7 +226,7 @@
     const rows = sel.concat(rest);
     list.innerHTML = "";
     const frag = document.createDocumentFragment();
-    rows.slice(0, 600).forEach((m) => {
+    rows.slice(0, 800).forEach((m) => {
       const on = state.cidx.hasOwnProperty(m.id);
       const row = document.createElement("div");
       row.className = "mrow" + (on ? " sel" : "");
@@ -245,7 +249,17 @@
   }
 
   // =========================================================== RADAR
-  const RC = { w: 900, h: 800, cx: 450, cy: 392, R: 344 };
+  // the radar is sized from its container, not from a fixed viewBox: on a wide screen the
+  // circle should use the vertical room it has instead of floating in a letterboxed SVG
+  let RC = { w: 900, h: 760, cx: 450, cy: 380, R: 330 };
+  function layoutRadar() {
+    const el = $("#radarSvg");
+    const w = Math.max(420, Math.round(el.clientWidth || 900));
+    const h = Math.max(360, Math.round(el.clientHeight || 700));
+    const padX = Math.max(74, Math.min(124, w * 0.085));   // room for "LongCtx" / "Creative"
+    const padY = Math.max(40, Math.min(58, h * 0.07));     // room for the top/bottom labels
+    RC = { w, h, cx: w / 2, cy: h / 2, R: Math.max(110, Math.min(w / 2 - padX, h / 2 - padY)) };
+  }
   const RINGS = {
     abs: [[20, "20"], [40, "40"], [60, "60"], [80, "80"], [100, "100"]],
     zoom: [[0.12, null], [0.34, null], [0.56, null], [0.78, null], [1, null]],
@@ -297,6 +311,7 @@
   }
 
   function renderRadar() {
+    layoutRadar();
     ZW = state.mode === "zoom" ? zoomWin() : ZW;
     // a hovered model is previewed even when it is not ticked
     const ghost = state.hi && !state.cidx.hasOwnProperty(state.hi) ? state.hi : null;
@@ -329,7 +344,8 @@
         h += `<path d="${pathFor(id, "lo")}" style="fill:none;stroke:${c};stroke-opacity:.22" stroke-width="1" stroke-dasharray="2 4"/>`;
       }
       // a filled area per series gets muddy fast; keep it faint and let the stroke carry the line
-      const fop = state.mode === "prof" ? 0.018 : plotIds.length > 3 ? 0.028 : 0.055;
+      // stacked fills turn the middle of the circle to mud: fade each series as the set grows
+      const fop = state.mode === "prof" ? 0.012 : Math.min(0.055, 0.17 / Math.max(1, plotIds.length));
       h += `<path d="${pathFor(id, "mid")}" style="fill:${c};fill-opacity:${fop};opacity:${op}" stroke="none"/>`;
       for (let i = 0; i < ND; i++) {
         const j = (i + 1) % ND;
@@ -368,19 +384,20 @@
     DIMS.forEach((d, i) => {
       const a = -Math.PI / 2 + (i * 2 * Math.PI) / ND;
       const ca = Math.cos(a), sa = Math.sin(a);
-      const rl = RC.R + (Math.abs(ca) > 0.45 ? 22 : 26);
+      const fs = Math.max(11.5, Math.min(19, RC.R / 21));
+      const rl = RC.R + (Math.abs(ca) > 0.45 ? 17 + fs * 0.25 : 20 + fs * 0.3);
       const x = RC.cx + ca * rl, y = RC.cy + sa * rl;
       const anchor = ca > 0.25 ? "start" : ca < -0.25 ? "end" : "middle";
       const dy = sa < -0.5 ? -4 : sa > 0.6 ? 14 : 6;
       const active = state.cursor === d.key;
       h += `<text class="axis-lbl" x="${x.toFixed(1)}" y="${(y + dy).toFixed(1)}" text-anchor="${anchor}"
-        style="${active ? "fill:var(--fg)" : ""}" data-axis="${d.key}">${esc(d.short)}</text>`;
+        style="font-size:${fs.toFixed(1)}px;${active ? "fill:var(--fg)" : ""}" data-axis="${d.key}">${esc(d.short)}</text>`;
       let sub = state.mode === "prof" && state.hi ? "" : "n" + d.nDirect;
       if (state.mode === "prof" && state.hi) {
         const sv = deltaPts(state.hi, d.key);
         sub = (sv > 0 ? "+" : "") + sv.toFixed(1);
       }
-      h += `<text class="axis-sub" x="${x.toFixed(1)}" y="${(y + dy + 13).toFixed(1)}" text-anchor="${anchor}" data-axis="${d.key}">${sub}</text>`;
+      h += `<text class="axis-sub" x="${x.toFixed(1)}" y="${(y + dy + fs * 0.78).toFixed(1)}" text-anchor="${anchor}" data-axis="${d.key}">${sub}</text>`;
     });
     svg.innerHTML = h;
 
@@ -408,21 +425,49 @@
       el.addEventListener("mouseleave", hideTip);
       el.addEventListener("click", () => openDrawer(el.getAttribute("data-d"), el.getAttribute("data-m")));
     });
-    renderRadarBar();
   }
 
-  function renderRadarBar() {
-    const bar = $("#radarBar");
-    const modeNote = state.mode === "zoom"
-      ? `ring scale ${ZW[0].toFixed(0)}–${ZW[1].toFixed(0)} (shared min–max zoom)`
-      : state.mode === "prof" ? "deviation from each model's own level, ±8 pts fills the circle"
+  // ---------- legend: a vertical column to the right of the circle ----------
+  function modeNote() {
+    return state.mode === "zoom"
+      ? `ring scale ${ZW[0].toFixed(0)}–${ZW[1].toFixed(0)} · one shared min–max zoom`
+      : state.mode === "prof" ? "deviation from each model's own level · ±8 pts reaches the rim"
         : "absolute 0–100 · 50 = median model";
-    bar.innerHTML = state.sel.map((id) => `<span class="chip" style="--c:${color(id)}" data-chip="${id}">
-        <i></i>${esc(model(id).name)} <b>${f1(model(id).level)}</b></span>`).join("") +
-      `<span class="tiny" style="margin-left:auto;white-space:nowrap">${modeNote}</span>`;
-    bar.querySelectorAll("[data-chip]").forEach((c) => {
-      c.onclick = () => toggle(c.getAttribute("data-chip"));
+  }
+  function topDim(id) {
+    const ms = DIMS.filter((d) => getScore(id, d.key)[3] > 0);
+    const pool = ms.length ? ms : DIMS;
+    return pool.slice().sort((a, b) => getScore(id, b.key)[0] - getScore(id, a.key)[0])[0].key;
+  }
+  function renderLegend() {
+    const el = $("#legend");
+    if (!el) return;
+    const meta = A.meta || {};
+    el.innerHTML =
+      `<div class="lgHead"><span>Plotted</span><b>${state.sel.length}</b></div>` +
+      `<div class="lgList">` +
+      (state.sel.length
+        ? state.sel.slice().sort((a, b) => (model(b).level || 0) - (model(a).level || 0)).map((id) => {
+            const m = model(id);
+            return `<div class="lgi" data-id="${id}" title="${esc(m.creator)} · ${f1(m.level)} level">
+              <i style="background:${color(id)}"></i><span class="lgn">${esc(m.name)}</span>
+              <b class="lgl">${f1(m.level)}</b><button class="lgx" data-x="${id}" title="remove">×</button></div>`;
+          }).join("")
+        : `<div class="tiny" style="padding:4px 2px 8px">tick models in the sidebar to plot them</div>`) +
+      `</div>` +
+      `<div class="lgFoot"><div class="tiny">${modeNote()}</div>
+        <div class="tiny" style="opacity:.8">colour = provider hue · hover a name for a preview</div>
+        <div class="tiny" style="opacity:.65">${meta.nModels || MODELS.length} models · ${meta.nBenchmarks || "—"} benchmarks · ${(meta.nScores || 0).toLocaleString()} scores · BenchLM.ai (CC BY-NC 4.0)</div>
+      </div>`;
+    el.querySelectorAll(".lgi").forEach((r) => {
+      const id = r.getAttribute("data-id");
+      r.onmouseenter = () => { state.hi = id; renderRadar(); };
+      r.onmouseleave = () => { state.hi = null; renderRadar(); };
+      r.onclick = (e) => { if (e.target.closest(".lgx")) return; openDrawer(topDim(id), id); };
     });
+    el.querySelectorAll("[data-x]").forEach((b) => (b.onclick = (e) => {
+      e.stopPropagation(); toggle(b.getAttribute("data-x"));
+    }));
   }
 
   // =========================================================== DIM TABLE
@@ -494,7 +539,7 @@
         <td><div class="mini" style="height:13px">${DIMS.map((d) => {
           const s = getScore(m.id, d.key);
           const v = Math.max(2, ((s[0] - 15) / 85) * 100);
-          return `<i title="${d.short} ${f1(s[0])}" style="width:${(v / 14).toFixed(2)}%;background:${s[3] > 0 ? "var(--acc)" : "var(--line2)"};opacity:${s[3] > 0 ? 0.85 : 0.6}"></i>`;
+          return `<i title="${d.short} ${f1(s[0])}" style="width:${(v / 14).toFixed(2)}%;background:${s[3] > 0 ? color(m.id) : "var(--line2)"};opacity:${s[3] > 0 ? 0.9 : 0.6}"></i>`;
         }).join("")}</div></td></tr>`;
     });
     h += `</tbody></table>`;
@@ -510,7 +555,7 @@
 
   // =========================================================== EVIDENCE DRAWER
   function openDrawer(dimKey, modelId) {
-    if (!modelId) modelId = state.sel[0] || "qwen4-35b-a3b";
+    if (!modelId) modelId = state.sel[0] || MODELS[0].id;
     const d = DIMS[DI[dimKey]], m = model(modelId), s = getScore(modelId, dimKey);
     const fams = A.families.filter((f) => f.dim === dimKey).sort((a, b) => b.n - a.n);
     const evs = (evByModel[MI[modelId]] || []).filter((r) => B[r.bi].dim === dimKey)
@@ -703,32 +748,6 @@
         <td class="num tiny">${m.pTot ? m.pTot + "B" : "—"}</td></tr>`).join("") + `</tbody></table>`;
   }
 
-  // =========================================================== SNAPSHOT
-  function renderSnapshot() {
-    const id = "qwen4-35b-a3b";
-    const m = model(id);
-    if (!m) { $("#snapshot").innerHTML = ""; return; }
-    const byLevel = MODELS.filter((x) => x.level != null && x.breadth >= 5 && x.id !== id)
-      .sort((a, b) => Math.abs(a.level - m.level) - Math.abs(b.level - m.level)).slice(0, 4);
-    const measured = DIMS.filter((d) => getScore(id, d.key)[3] > 0);
-    const pos = measured.filter((d) => deltaPts(id, d.key) > 0).sort((a, b) => deltaPts(id, b.key) - deltaPts(id, a.key));
-    const neg = measured.filter((d) => deltaPts(id, d.key) < 0).sort((a, b) => deltaPts(id, a.key) - deltaPts(id, b.key));
-    const df = (d) => (deltaPts(id, d.key) > 0 ? "+" : "") + deltaPts(id, d.key).toFixed(1);
-    $("#snapshot").innerHTML = `<div class="card" style="margin-bottom:14px">
-      <div style="display:flex;align-items:baseline;gap:14px;flex-wrap:wrap">
-        <h3 style="margin:0">Qwen4-35B-A3B in context</h3>
-        <span class="tiny">35B total / 3B active MoE · 1M context · text+image+video · $0.06 / $0.48 per M · Apache-2.0</span>
-      </div>
-      <div class="stat">
-        <div><b>${f1(m.level)}</b><span>level · rank #${m.rank} of ${m.nGen} general</span></div>
-        <div><b>${measured.length}/14</b><span>dimensions measured</span></div>
-        <div><b>${(m.pout / m.level * 100).toFixed(1)}</b><span>$ per 100 level pts</span></div>
-        <div><b>${pos.slice(0, 3).map((d) => d.short).join(" · ") || "—"}</b><span>relative strengths (${pos.slice(0, 3).map(df).join(", ") || "—"})</span></div>
-        <div><b>${neg.slice(0, 3).map((d) => d.short).join(" · ") || "—"}</b><span>weakest measured (${neg.slice(0, 3).map(df).join(", ") || "—"})</span></div>
-      </div>
-      <div class="tiny">Nearest models by overall level: ${byLevel.map((x) => `${esc(x.name)} (${f1(x.level)})`).join(", ")}</div></div>`;
-  }
-
   // =========================================================== THEME / SIDEBAR
   function setTheme(t) {
     document.documentElement.setAttribute("data-theme", t === "light" ? "light" : "dark");
@@ -748,7 +767,7 @@
   const TZ = () => { if (window.ATLAS_I18N) window.ATLAS_I18N.apply(); };   // re-translate fresh DOM
   function renderAll() {
     renderSel(); renderPresets(); renderModelList();
-    renderRadar(); renderDimTable(); renderSnapshot();
+    renderRadar(); renderLegend(); renderDimTable();
     if (state.tab === "table") renderTable();
     if (state.tab === "corr") renderCorr();
     if (state.tab === "scatter") renderScatter();
@@ -763,7 +782,7 @@
     if (t === "table") renderTable();
     if (t === "corr") renderCorr();
     if (t === "scatter") renderScatter();
-    if (t === "radar") renderRadar();
+    if (t === "radar") { renderRadar(); renderLegend(); }
     TZ();
   }
 
@@ -792,7 +811,8 @@
     $$("#tabs button[data-tab]").forEach((b) => (b.onclick = () => setTab(b.getAttribute("data-tab"))));
 
     const meta = A.meta || {};
-    $("#hdrSub").textContent = `${ND} evidence-derived capability axes · ${meta.nModels || MODELS.length} models · December 2026`;
+    const sub = $("#hdrSub");
+    if (sub) sub.textContent = `${ND} evidence-derived axes · ${meta.nModels || MODELS.length} models · December 2026`;
     $("#hdrMeta").textContent = `${meta.nModels || MODELS.length} models · ${meta.nBenchmarks || "—"} benchmarks · ${(meta.nScores || 0).toLocaleString()} scores · data ${meta.generated || ""}`;
 
     const h = (location.hash || "").replace("#", "").split("?")[0];
@@ -808,7 +828,15 @@
       if (e.key === "b") setSide(document.body.classList.contains("sideOff"));
       if (e.key === "t") toggleTheme();
     });
-    window.addEventListener("resize", () => renderRadar());
+    let raf = 0;
+    window.addEventListener("resize", () => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        if (state.tab === "radar") renderRadar();
+        if (state.tab === "corr") renderCorr();
+        if (state.tab === "scatter") renderScatter();
+      });
+    });
     // hash edits / back-forward should move the UI (goto with only a hash change does not reload)
     window.addEventListener("hashchange", () => {
       const qh = new URLSearchParams((location.hash || "").split("?")[1] || "");

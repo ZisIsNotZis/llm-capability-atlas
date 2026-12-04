@@ -9,16 +9,22 @@
 </head>
 <body>
 <header id="hdr">
-  <button id="btnSide" title="toggle model sidebar (b)">
+  <button id="btnSide" class="iconbtn" title="toggle model sidebar (b)">
     <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg>
     <span data-en="Models" data-zh="模型">Models</span>
   </button>
   <h1 data-en="LLM Capability Atlas" data-zh="LLM 能力图谱">LLM Capability Atlas</h1>
-  <span class="sub" id="hdrSub">14 evidence-derived capability axes · 351 models</span>
+  <nav id="tabs">
+    <button data-tab="radar" class="on" data-en="Radar" data-zh="雷达图">Radar</button>
+    <button data-tab="table" data-en="All models" data-zh="全部模型">All models</button>
+    <button data-tab="corr" data-en="Axis correlations" data-zh="维度相关性">Axis correlations</button>
+    <button data-tab="scatter" data-en="Cost &amp; efficiency" data-zh="成本与效率">Cost &amp; efficiency</button>
+    <button data-tab="method" data-en="Method" data-zh="方法">Method</button>
+  </nav>
   <div class="right">
     <span id="hdrMeta" class="tiny"></span>
-    <button id="btnLang" title="switch language (l)">EN / 中</button>
-    <button id="btnTheme" title="switch theme (t)">
+    <button id="btnLang" class="iconbtn" title="switch language (l)">EN / 中</button>
+    <button id="btnTheme" class="iconbtn" title="switch theme (t)">
       <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="5.6"/><path d="M8 2.4a5.6 5.6 0 0 1 0 11.2z" fill="currentColor" stroke="none"/></svg>
       <span data-en="Theme" data-zh="主题">Theme</span>
     </button>
@@ -31,35 +37,26 @@
       <h2 data-en="Models" data-zh="模型">Models</h2>
       <span id="selCount" class="tiny"></span>
     </div>
+    <div id="presets"></div>
     <input id="search" type="text" placeholder="search 351 models…  ( / )" autocomplete="off" spellcheck="false">
-    <div class="tiny" style="margin:6px 0 2px"><span id="nShown"></span> <span data-en="shown · tick to plot · hover to preview · max 8" data-zh="个 · 勾选加入雷达 · 悬停预览 · 最多 8 个">shown · tick to plot · hover to preview · max 8</span></div>
+    <div class="tiny" id="listHint" style="margin:5px 2px 0"><span id="nShown"></span> <span data-en="shown · tick to plot · hover to preview" data-zh="个 · 勾选加入雷达 · 悬停预览">shown · tick to plot · hover to preview</span></div>
     <div id="mList"></div>
 
-    <h2 data-en="Radar options" data-zh="雷达选项">Radar options</h2>
-    <div id="opts"></div>
-
-    <h2 data-en="Presets" data-zh="预设组合">Presets</h2>
-    <div id="presets"></div>
-
+    <div id="sideFoot">
+      <h2 data-en="Radar options" data-zh="雷达选项">Radar options</h2>
+      <div id="opts"></div>
+    </div>
   </aside>
 
   <main id="main">
-    <nav id="tabs">
-      <button data-tab="radar" class="on" data-en="Radar" data-zh="雷达图">Radar</button>
-      <button data-tab="table" data-en="All models" data-zh="全部模型">All models</button>
-      <button data-tab="corr" data-en="Axis correlations" data-zh="维度相关性">Axis correlations</button>
-      <button data-tab="scatter" data-en="Cost &amp; efficiency" data-zh="成本与效率">Cost &amp; efficiency</button>
-      <button data-tab="method" data-en="Method &amp; caveats" data-zh="方法与局限">Method &amp; caveats</button>
-      <span class="hint" data-en="data: BenchLM.ai bulk export (CC BY-NC 4.0) + vendor launch data" data-zh="数据：BenchLM.ai 批量导出（CC BY-NC 4.0）+ 厂商发布数据">data: BenchLM.ai bulk export (CC BY-NC 4.0) + vendor launch data</span>
-    </nav>
-
     <section id="view-radar" class="view on">
-      <div id="snapshot"></div>
-      <div class="card" id="radarWrap">
-        <div id="radarBar"></div>
-        <svg id="radarSvg" role="img" aria-label="capability radar"></svg>
+      <div id="radarStage">
+        <div class="card" id="radarWrap">
+          <svg id="radarSvg" role="img" aria-label="capability radar"></svg>
+        </div>
+        <aside class="card" id="legend"></aside>
       </div>
-      <div class="card">
+      <div class="card" id="dimCard">
         <h3 class="ttl" data-en="Dimension breakdown" data-zh="维度明细">Dimension breakdown</h3>
         <div class="tiny" style="margin-top:2px" data-en="● measured   ◐ partial (single family)   ○ inferred from other axes   ·   bracketed = 80% credible interval  ·  signed value = deviation from the model's own level (its profile)" data-zh="● 实测　◐ 部分实测（仅单一评测家族）　○ 由其他维度推断　·　方括号 = 80% 置信区间　·　正负号 = 相对自身水平的偏差（轮廓）">● measured   ◐ partial (single family)   ○ inferred from other axes   ·   bracketed = 80% credible interval  ·  signed value = deviation from the model's own level (its profile)</div>
         <div id="dimTable" class="tblwrap"></div>

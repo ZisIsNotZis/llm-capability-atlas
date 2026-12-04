@@ -167,11 +167,17 @@ Caveat: 9 benchmarks is thin. Its level has a ±3 pt interval and its profile is
 
 - **Left sidebar** (collapsible via ☰ / key `b`): **one** model list, not two. Plotted models are
   pinned to the top of the same list with a colour rail and a tick; everything else follows by
-  level. Search filters the list (plotted rows included), clicking a row ticks/untickets it
-  (max 8), and **hovering any row — ticked or not — previews that model in the radar**, so a
-  model can be inspected without changing the selection. Radar mode buttons and the two
-  evidence toggles sit below the list; presets (Frontier, Efficient mid-tier, Small/local, Qwen
-  family, Top open-weight, Qwen4 era) below those.
+  level. Search filters the list (plotted rows included), clicking a row ticks/untickets it —
+  there is no cap on how many models are plotted, the legend column scrolls instead — and
+  **hovering any row, ticked or not, previews that model in the radar**, so a model can be
+  inspected without changing the selection. The list scrolls inside the sidebar, which keeps the
+  radar-mode buttons, the two evidence toggles and the presets permanently in view.
+- **Legend column** to the right of the circle: one row per plotted model, sorted by level, with
+  its colour, score and a remove button; hovering a row previews it, clicking opens its evidence.
+  It absorbs the horizontal space a wide screen has to spare, so the circle itself can be sized
+  from the viewport (it is laid out from its container, not a fixed viewBox) and the opening view
+  is the largest radar the window can hold. Nothing is hard-coded: the opening cast is the three
+  strongest models with at least eight measured axes, recomputed from whatever dataset is loaded.
 - **Radar**: Absolute / Window / Profile ± modes, "show estimated axes" (dashed) and "show 80 %
   uncertainty band" toggles. Click an axis label for the dimension drill-down, a point for the
   evidence drawer (every benchmark behind that cell: raw score, rank, population median, n,

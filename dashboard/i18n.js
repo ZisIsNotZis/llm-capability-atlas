@@ -11,6 +11,11 @@
   "use strict";
 
   var D = {
+    "Efficient": "高效",
+    "Frontier": "前沿旗舰",
+    "Top open-weight": "顶级开源",
+    "Small / local": "小型 / 本地",
+    "Qwen family": "Qwen 系列",
     /* ---- chrome / sidebar */
     "Selected": "已选模型",
     "Presets": "预设组合",
@@ -268,7 +273,15 @@
     [/^(\d+) raw results$/, "$1 条原始结果"],
     [/^colou?r = provider$/, "颜色 = 厂商"],
     [/^open-weight$/, "开放权重"],
-    [/^(\d+)\/8 plotted$/, "$1/8 条曲线"],
+    [/^Plotted$/, "已选"],
+    [/^ring scale ([\d.]+)–([\d.]+) · one shared min–max zoom$/, "环刻度 $1–$2 · 统一 min–max 缩放"],
+    [/^deviation from each model's own level · ±8 pts reaches the rim$/, "相对各自水平的偏差 · ±8 分到达外圈"],
+    [/^absolute 0–100 · 50 = median model$/, "绝对分 0–100 · 50 = 中位模型"],
+    [/^colour = provider hue · hover a name for a preview$/, "颜色 = 厂商色相 · 悬停名称可预览"],
+    [/^tick models in the sidebar to plot them$/, "在左侧列表中勾选模型即可绘制"],
+    [/^(\d+) models · (\d+) benchmarks · ([\d,]+) scores · BenchLM\.ai \(CC BY-NC 4\.0\)$/,
+     "$1 个模型 · $2 个基准 · $3 条分数 · BenchLM.ai（CC BY-NC 4.0）"],
+    [/^(\d+) plotted$/, "$1 条曲线"],
     [/^search (\d+) models…\s+\( \/ \)$/, "搜索 $1 个模型…（ / ）"],
     [/^line colour = provider hue \(Anthropic clay, OpenAI green, DeepSeek blue, Alibaba violet …\), shifted a step when two plotted models would otherwise collide\. Same model, same colour, in every view\.$/,
       "线条颜色 = 厂商色相（Anthropic 陶土色、OpenAI 绿、DeepSeek 蓝、阿里紫……），若两条线会撞色则偏移一档。同一模型在任何视图中颜色一致。"],

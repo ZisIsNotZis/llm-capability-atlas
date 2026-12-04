@@ -292,9 +292,6 @@ def main():
         "open": by([m["id"] for m in sorted(model_rows, key=lambda x: -(x["level"] or 0))
                     if m["open"] and m["breadth"] >= 7])[:6],
     }
-    presets["qwen4"] = by(["qwen4-35b-a3b", "qwen3-8-27b", "qwen3-8-flash-next",
-                           "qwen3-6-35b-a3b", "qwen4-max", "qwen3-8-max"])[:6]
-
     payload = dict(
         meta=dict(
             generated="2026-12-04",

@@ -29,7 +29,8 @@ scores rather than hand-picked one-per-field.
   modalities, speed).
 - **Axis correlations** (raw and with each model's overall level removed), **cost & efficiency**
   scatter, and a **Method & caveats** tab that states what the scores can and cannot tell you.
-- Presets: frontier, efficient mid-tier, small/local, Qwen family, top open-weight, Qwen4 era.
+- Presets: frontier, efficient, small/local, Qwen family, top open-weight. No limit on how
+  many models are plotted; the radar legend column scrolls.
 
 ## Method in one paragraph
 
