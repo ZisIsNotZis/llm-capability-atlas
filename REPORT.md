@@ -167,7 +167,9 @@ Caveat: 9 benchmarks is thin. Its level has a ±3 pt interval and its profile is
 
 - **Left sidebar** (collapsible via ☰ / key `b`): **one** model list, not two. Plotted models are
   pinned to the top of the same list with a colour rail and a tick; everything else follows by
-  level. Search filters the list (plotted rows included), clicking a row ticks/untickets it —
+  level. Search is order-free and punctuation-blind — "flash qwen" finds *Qwen3.8-Flash-Next*,
+  "qwen38" and "alibaba flash" find it too, and results put whole-query name matches first — and
+  it filters the list (plotted rows included); clicking a row ticks/untickets it —
   there is no cap on how many models are plotted, the legend column scrolls instead — and
   **hovering any row, ticked or not, previews that model in the radar**, so a model can be
   inspected without changing the selection. The list scrolls inside the sidebar, which keeps the
@@ -179,19 +181,22 @@ Caveat: 9 benchmarks is thin. Its level has a ±3 pt interval and its profile is
   is the largest radar the window can hold. Nothing is hard-coded: the opening cast is the three
   strongest models with at least eight measured axes, recomputed from whatever dataset is loaded.
 - **Radar**: Absolute / Window / Profile ± modes, "show estimated axes" (dashed) and "show 80 %
-  uncertainty band" toggles. Click an axis label for the dimension drill-down, a point for the
+  uncertainty band" toggles (the band is a soft halo between the low and high polygon, not a
+  second dashed outline, so it reads as uncertainty rather than as another series). Click an axis label for the dimension drill-down, a point for the
   evidence drawer (every benchmark behind that cell: raw score, rank, population median, n,
   discrimination, source link, plus the family inventory and model metadata).
 - **All models**: sortable table with a 14-segment mini profile per row (bright = measured,
   faint = inferred) and release dates.
 - **Axis correlations**: raw vs level-removed correlation matrices, with the independence ranking.
 - **Cost & efficiency**: level vs price / speed / context, highlighting value leaders.
-- **Method & caveats**: the formulas, tiers and limitations in-page.
+- **Method & caveats**: the formulas, tiers and limitations in-page, as a responsive card grid
+  (no fixed measure — the prose wraps to the width of the card, and the caveat list runs in two
+  columns on wide screens).
 - **Colour** is an encoding, not decoration: every model inherits its provider's brand hue
   (Anthropic clay, OpenAI green, DeepSeek blue, Alibaba violet, Google blue, NVIDIA green,
   Mistral orange …), ordered inside the provider by name-family, so textually similar models get
   similar shades (see `analysis/09_colors.py`). That global palette cannot also guarantee
-  perceptual separation — 351 colours, hundreds of pairs below ΔE 3 — so the ≤ 9 models actually
+  perceptual separation — 351 colours, hundreds of pairs below ΔE 3 — so the models actually
   plotted are separated at draw time by a deterministic ladder of lightness/hue steps
   (`repairColors()` in `app.js`), and the same model keeps the same colour in the table, the
   scatter and the legend.
