@@ -1,0 +1,2 @@
+id,name,creator,params_total_b,params_active_b,params_source,ctx_tokens,price_in,price_out,open_weight,license,modality_in,notes
+qwen4-35b-a3b,Qwen4-35B-A3B,Alibaba,35,3,vendor,1000000,0.06,0.48,1,Apache-2.0,text;image;video,"MoE, 3B active per token; vendor launch card, 2026-11"

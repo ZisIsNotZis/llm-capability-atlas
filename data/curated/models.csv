@@ -1,0 +1,351 @@
+canonicalModelKey,model,creator,sourceType,reasoningType,releaseDate,contextWindowTokens,displayScore,overallRank,evidenceStatus,nBenchmarks,familyKey,variantType
+claude-opus-5,Claude Opus 5,Anthropic,Proprietary,Reasoning,2026-07-24,0,75.1,15,supported,123,claude-opus-5,base
+gpt-6-astra,GPT-6 Astra,OpenAI,Proprietary,Reasoning,2026-09-03,1050000,83.7,6,supported,131,gpt-6,astra
+claude-fable-5-1,Claude Fable 5.1,Anthropic,Proprietary,Reasoning,2026-09-01,1000000,78.7,12,supported,110,claude-fable,base
+claude-fable-5,Claude Fable 5,Anthropic,Proprietary,Reasoning,2026-06-09,1000000,74.8,16,supported,58,claude-fable,base
+qwen3-8-max,Qwen3.8 Max,Alibaba,Open Weight,Reasoning,2026-08-03,1000000,65.3,36,supported,85,qwen3-8-max,base
+claude-sonnet-5-5,Claude Sonnet 5.5,Anthropic,Proprietary,Reasoning,2026-09-28,1000000,77.6,13,supported,112,claude-sonnet-5-5,base
+gpt-5-6-sol,GPT-5.6 Sol,OpenAI,Proprietary,Reasoning,2026-07-09,1050000,73.2,18,supported,104,gpt-5-6,sol
+kimi-3,Kimi K3,Moonshot AI,Open Weight,Reasoning,2026-07-16,1050000,65.2,38,supported,104,kimi-3,base
+inkling-2-small,Inkling 2 Small,Thinking Machines Lab,Proprietary,Hybrid,2026-11-05,1000000,65.8,35,supported,64,inkling,small
+qwen3-7-max,Qwen3.7 Max,Alibaba,Proprietary,Reasoning,2026-05-16,1000000,58.2,67,supported,68,qwen3-7-max,base
+claude-opus-4-8,Claude Opus 4.8,Anthropic,Proprietary,Reasoning,2026-05-28,1000000,66.7,32,supported,80,claude-opus-4-8,base
+claude-sonnet-5,Claude Sonnet 5,Anthropic,Proprietary,Reasoning,2026-06-30,1000000,61.3,51,supported,64,claude-sonnet-5,base
+gpt-5-2-codex,GPT-5.2-Codex,OpenAI,Proprietary,Reasoning,2025-12-18,400000,49.1,97,supported,19,gpt-5-2-codex,base
+gpt-5-6-terra,GPT-5.6 Terra,OpenAI,Proprietary,Reasoning,2026-07-09,1050000,66.1,34,supported,78,gpt-5-6,terra
+gpt-5-1,GPT-5.1,OpenAI,Proprietary,Reasoning,2025-11-13,200000,52.2,87,supported,31,gpt-5-1,base
+gpt-5,GPT-5,OpenAI,Proprietary,Reasoning,2025-08-07,128000,54.9,74,supported,32,gpt-5,reasoning
+gpt-5-5,GPT-5.5,OpenAI,Proprietary,Reasoning,2026-04-23,1000000,69.1,25,supported,94,gpt-5-5,base
+gpt-5-3-codex,GPT-5.3 Codex,OpenAI,Proprietary,Reasoning,2026-02-05,400000,57.1,69,supported,21,gpt-5-3-codex,base
+muse-spark-1-1,Muse Spark 1.1,Meta,Proprietary,Reasoning,2026-07-09,1000000,59.2,64,supported,43,muse-spark,1.1
+gemini-3-1-pro,Gemini 3.1 Pro,Google,Proprietary,Reasoning,2026-02-19,1000000,61.1,52,supported,67,gemini-3-1-pro,base
+qwen3-7-plus,Qwen3.7 Plus,Alibaba,Proprietary,Reasoning,2026-06-03,1000000,53.4,85,supported,71,qwen3-7-plus,base
+gpt-5-4,GPT-5.4,OpenAI,Proprietary,Reasoning,2026-03-05,1050000,63,44,supported,79,gpt-5-4,base
+deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,Open Weight,Reasoning,2026-08-13,1000000,61.8,49,supported,67,deepseek-v4-pro,pro
+gemini-3-5-flash,Gemini 3.5 Flash,Google,Proprietary,Reasoning,2026-05-19,1000000,59.9,61,supported,63,gemini-3-5-flash,base
+o3,o3,OpenAI,Proprietary,Reasoning,2025-04-16,200000,55.8,71,supported,19,o3,base
+gemini-3-pro,Gemini 3 Pro,Google,Proprietary,Non-Reasoning,2025-11-18,2000000,60.3,56,supported,51,gemini-3-pro,base
+gemini-3-flash,Gemini 3 Flash,Google,Proprietary,Non-Reasoning,2025-12-01,1000000,52.4,86,supported,37,gemini-3-flash,base
+claude-opus-4-7,Claude Opus 4.7,Anthropic,Proprietary,Reasoning,2026-04-16,1000000,63.3,42,supported,65,claude-opus-4-7,base
+gpt-5-6-luna,GPT-5.6 Luna,OpenAI,Proprietary,Reasoning,2026-07-09,1050000,60.6,55,supported,73,gpt-5-6,luna
+glm-5-2,GLM-5.2,Z.AI,Open Weight,Reasoning,2026-06-16,1000000,58.8,66,supported,58,glm-5,flagship
+minimax-m3,MiniMax M3,MiniMax,Open Weight,Non-Reasoning,2026-06-01,1000000,51.8,88,supported,58,minimax-m3,base
+kimi-2-6,Kimi K2.6,Moonshot AI,Open Weight,Reasoning,2026-04-20,256000,54.3,78,supported,62,kimi-2-6,base
+qwen3-6-plus,Qwen3.6 Plus,Alibaba,Proprietary,Reasoning,2026-04-02,1000000,49.9,93,supported,68,qwen3-6-plus,base
+inkling,Inkling,Thinking Machines Lab,Open Weight,Hybrid,2026-07-15,1000000,48.3,103,supported,43,inkling,base
+kimi-k2-7-code,Kimi K2.7 Code,Moonshot AI,Open Weight,Reasoning,2026-06-12,256000,51.7,89,supported,28,kimi-k2-7-code,code
+claude-opus-4-6,Claude Opus 4.6,Anthropic,Proprietary,Non-Reasoning,2026-02-01,1000000,59.9,59,supported,61,claude-opus-4-6,base
+claude-haiku-5-5,Claude Haiku 5.5,Anthropic,Proprietary,Reasoning,2026-10-07,1000000,63.8,39,supported,65,claude-haiku-5-5,base
+inkling-small,Inkling-Small,Thinking Machines Lab,Open Weight,Hybrid,2026-07-30,1000000,48.3,102,supported,45,inkling,small
+glm-5-1,GLM-5.1,Z.AI,Open Weight,Reasoning,2026-04-07,203000,51.6,90,supported,47,glm-5,snapshot
+claude-sonnet-4-6,Claude Sonnet 4.6,Anthropic,Proprietary,Non-Reasoning,2026-02-01,200000,53.9,82,supported,45,claude-sonnet-4-6,base
+muse-spark,Muse Spark,Meta,Proprietary,Reasoning,2026-04-08,262000,53.5,84,supported,39,muse-spark,base
+gpt-5-4-mini,GPT-5.4 mini,OpenAI,Proprietary,Reasoning,2026-03-17,400000,49.9,92,supported,46,gpt-5-4,mini
+qwen3-6-27b,Qwen3.6-27B,Alibaba,Open Weight,Reasoning,2026-04-21,262000,43.2,136,supported,59,qwen3-6-27b,base
+glm-5,GLM-5,Z.AI,Open Weight,Non-Reasoning,2026-02-12,200000,45.5,115,supported,52,glm-5,base
+muse-glimmer-30b,Muse Glimmer 30B,Meta,Open Weight,Reasoning,2026-08-10,131000,45.2,117,estimated,30,muse-glimmer,30b
+ling-3-0-flash,Ling 3.0 Flash,InclusionAI,Open Weight,Reasoning,2026-07-23,262000,47.3,105,estimated,40,ling-3-0,flash
+qwen3-5-122b-a10b,Qwen3.5-122B-A10B,Alibaba,Open Weight,Reasoning,2026-03-04,262000,43.3,134,supported,33,qwen3-5-122b-a10b,base
+gpt-5-2,GPT-5.2,OpenAI,Proprietary,Reasoning,2025-12-11,400000,60.3,57,supported,63,gpt-5-2,thinking
+minimax-m2-7,MiniMax M2.7,MiniMax,Open Weight,Non-Reasoning,2026-03-18,200000,43.3,133,supported,48,minimax-m2-7,base
+claude-opus-4-5,Claude Opus 4.5,Anthropic,Proprietary,Non-Reasoning,2025-11-24,200000,54.3,79,supported,86,claude-opus-4-5,base
+gemma-4-12b,Gemma 4 12B,Google,Open Weight,Reasoning,2026-06-03,256000,27.3,209,estimated,25,gemma-4,12b
+qwen3-5-397b,Qwen3.5 397B,Alibaba,Open Weight,Non-Reasoning,2026-02-16,128000,46.3,109,supported,73,qwen3-5-397b,base
+kimi-k2-5,Kimi K2.5,Moonshot AI,Open Weight,Non-Reasoning,2026-01-27,256000,44.5,124,supported,85,kimi-k2-5,base
+qwen3-5-27b,Qwen3.5-27B,Alibaba,Open Weight,Reasoning,2026-03-04,262000,41.4,146,supported,34,qwen3-5-27b,base
+gemma-4-26b-a4b,Gemma 4 26B A4B,Google,Open Weight,Reasoning,2026-04-02,256000,37.5,171,supported,29,gemma-4,26b-a4b
+gemini-2-5-pro,Gemini 2.5 Pro,Google,Proprietary,Non-Reasoning,2025-03-01,1000000,45.1,119,supported,33,gemini-2-5-pro,base
+nemotron-3-ultra-500b,Nemotron 3 Ultra,NVIDIA,Open Weight,Reasoning,2026-06-04,1000000,48.5,99,supported,48,nemotron-3-ultra-500b,base
+gemma-4-31b,Gemma 4 31B,Google,Open Weight,Reasoning,2026-04-02,256000,44.8,121,supported,33,gemma-4,31b
+gpt-oss-120b,GPT-OSS 120B,OpenAI,Open Weight,Non-Reasoning,2025-08-05,128000,36.8,176,supported,30,gpt-oss,base
+qwen3-6-35b-a3b,Qwen3.6-35B-A3B,Alibaba,Open Weight,Reasoning,2026-04-15,262000,37.7,168,estimated,59,qwen3-6-35b-a3b,base
+glm-4-7,GLM-4.7,Z.AI,Open Weight,Reasoning,2025-12-22,200000,43.8,128,supported,37,glm-4-7,base
+qwen3-5-35b-a3b,Qwen3.5-35B-A3B,Alibaba,Open Weight,Reasoning,2026-03-04,262000,35.8,182,supported,33,qwen3-5-35b-a3b,base
+deepseek-r1,DeepSeek-R1,DeepSeek,Open Weight,Reasoning,2025-01-20,128000,44.3,125,supported,21,deepseek-r1,base
+deepseek-v3-0324,DeepSeek V3 0324,DeepSeek,Open Weight,Non-Reasoning,2025-03-24,128000,37.5,184,estimated,13,deepseek,snapshot
+kimi-k2,Kimi K2,Moonshot AI,Proprietary,Non-Reasoning,2025-07-11,128000,34.1,191,supported,24,kimi-k2,base
+gpt-4-1,GPT-4.1,OpenAI,Proprietary,Non-Reasoning,2025-04-14,1000000,38.1,166,supported,24,gpt-4-1,base
+nemotron-3-nano-omni-30b-a3b,Nemotron 3 Nano Omni 30B A3B,NVIDIA,Open Weight,Reasoning,2026-04-28,256000,32.9,200,estimated,26,nemotron-3-nano-omni,30b-a3b
+gpt-5-4-nano,GPT-5.4 nano,OpenAI,Proprietary,Reasoning,2026-03-17,400000,43.6,131,supported,41,gpt-5-4,nano
+gpt-4o,GPT-4o,OpenAI,Proprietary,Non-Reasoning,2024-05-13,128000,31.5,203,supported,19,gpt-4o,base
+gemma-4-e4b,Gemma 4 E4B,Google,Open Weight,Reasoning,2026-04-02,128000,33.8,195,estimated,23,gemma-4,e4b
+phi-4,Phi-4,Microsoft,Open Weight,Non-Reasoning,2024-12-12,16000,42.3,155,estimated,11,phi-4,base
+gemma-4-e2b,Gemma 4 E2B,Google,Open Weight,Reasoning,2026-04-02,128000,33.9,192,estimated,16,gemma-4,e2b
+claude-fable-5-2,Claude Fable 5.2,Anthropic,Proprietary,Reasoning,2026-11-09,1000000,93.2,1,supported,72,claude-fable,base
+claude-mythos-5,Claude Mythos 5,Anthropic,Proprietary,Reasoning,2026-06-09,1000000,,,,20,claude-mythos,restricted
+kimi-3-1-pro,Kimi K3.1 Pro,Moonshot AI,Open Weight,Reasoning,2026-10-23,1050000,69.7,24,supported,90,kimi-3-1,base
+gpt-6-2-astra,GPT-6.2 Astra,OpenAI,Proprietary,Reasoning,2026-11-17,1050000,91.4,3,supported,56,gpt-6,astra-6-2
+claude-opus-5-5,Claude Opus 5.5,Anthropic,Proprietary,Reasoning,2026-09-22,1000000,82.6,7,supported,150,claude-opus-5-5,base
+gpt-6-1-sol,GPT-6.1 Sol,OpenAI,Proprietary,Reasoning,2026-09-29,1050000,80.9,8,supported,76,gpt-6,sol-6-1
+gemini-4-carbon,Gemini 4 Carbon,Google,Proprietary,Reasoning,2026-10-28,1000000,88.6,4,supported,59,gemini-4,base
+gpt-6-2-sol,GPT-6.2 Sol,OpenAI,Proprietary,Reasoning,2026-11-17,1050000,85,5,supported,51,gpt-6,sol-6-2
+gemini-4-neon,Gemini 4 Neon,Google,Proprietary,Reasoning,2026-11-18,1000000,92.3,2,supported,41,gemini-4,base
+gpt-6-1-terra,GPT-6.1 Terra,OpenAI,Proprietary,Reasoning,2026-10-26,1050000,80.6,9,supported,53,gpt-6,terra-6-1
+gemini-4-argon,Gemini 4 Argon,Google,Proprietary,Reasoning,2026-09-30,1000000,79.3,10,supported,80,gemini-4,base
+sakana-fugu-ultra,Sakana Fugu-Ultra,Sakana AI,Proprietary,Reasoning,2026-06-22,1000000,,,,11,sakana-fugu,ultra
+gpt-5-5-pro,GPT-5.5 Pro,OpenAI,Proprietary,Reasoning,2026-04-23,1000000,70.2,22,supported,10,gpt-5-5,pro
+gemini-3-8-flash,Gemini 3.8 Flash,Google,Proprietary,Reasoning,2026-09-02,1000000,68,29,supported,83,gemini-3-8-flash,base
+step-5-preview,Step 5 Preview,StepFun,Open Weight,Reasoning,2026-09-20,1000000,62.4,47,supported,46,step-5,preview
+gemini-3-7-flash,Gemini 3.7 Flash,Google,Proprietary,Reasoning,2026-08-13,1000000,66.7,31,supported,58,gemini-3-7-flash,base
+gpt-5-4-pro,GPT-5.4 Pro,OpenAI,Proprietary,Reasoning,2026-03-05,1050000,68.3,27,supported,13,gpt-5-4,pro
+gpt-6-sol,GPT-6 Sol,OpenAI,Proprietary,Reasoning,2026-09-22,1050000,73.5,17,supported,63,gpt-6,sol
+ling-3-1-flash,Ling 3.1 Flash,InclusionAI,Open Weight,Reasoning,2026-09-29,262000,66.6,33,estimated,24,ling-3-1,flash
+ling-3-0-flash-vl,Ling 3.0 Flash VL,InclusionAI,Open Weight,Reasoning,2026-09-04,262000,,,,7,ling-3-0,flash-vl
+apodex-1-1,Apodex 1.1,Apodex,Proprietary,Reasoning,2026-08-24,0,54.1,81,estimated,24,apodex-1-1,full-397b
+gemini-3-6-flash,Gemini 3.6 Flash,Google,Proprietary,Reasoning,2026-07-21,1000000,61.9,48,supported,40,gemini-3-6-flash,base
+qwen3-8-27b,Qwen3.8-27B,Alibaba,Open Weight,Reasoning,2026-08-05,262000,53.6,83,supported,83,qwen3-8-27b,base
+hy3,Hy3,Tencent,Open Weight,Reasoning,2026-07-06,256000,49.6,95,supported,14,hy3,instruct
+mimo-v2-6-pro,MiMo-V2.6-Pro,Xiaomi,Open Weight,Reasoning,2026-09-22,1000000,62.8,45,supported,43,mimo-v2-6,pro
+minimax-m3-1-flash,MiniMax M3.1 Flash,MiniMax,Open Weight,Reasoning,2026-10-19,1000000,67.3,30,supported,29,minimax-m3-1-flash,flash-reasoning
+muse-spark-1-2,Muse Spark 1.2,Meta,Proprietary,Reasoning,2026-08-05,1000000,59.5,62,supported,29,muse-spark,1.2
+deepseek-v4-1-flash,DeepSeek V4.1 Flash 1017,DeepSeek,Open Weight,Reasoning,2026-10-17,1000000,70.3,21,supported,72,deepseek-v4-1-flash,flash-reasoning
+gemini-4-hydrogen,Gemini 4 Hydrogen,Google,Proprietary,Reasoning,2026-11-12,1000000,79,11,supported,42,gemini-4,base
+muse-spark-open,Muse Spark Open,Meta,Open Weight,Reasoning,2026-10-15,1000000,54.6,76,supported,28,muse-spark-open,base
+quasar-438b,Quasar 438B,Multiverse Computing,Proprietary,Reasoning,2026-09-02,1000000,,,,11,quasar,438b
+dots3-note-preview,dots3-note Preview,Dots Studio,Open Weight,Reasoning,2026-08-14,512000,59.5,63,estimated,31,dots3-note,preview
+muse-spark-1-3,Muse Spark 1.3,Meta,Proprietary,Reasoning,2026-09-02,1000000,,,,45,muse-spark,1.3
+qwen4-max,Qwen4 Max,Alibaba,Proprietary,Reasoning,2026-11-16,1000000,70,23,supported,32,qwen4-max,base
+qwen3-235b-2507,Qwen3 235B 2507,Alibaba,Open Weight,Non-Reasoning,2025-07-21,128000,36,180,supported,9,qwen3-235b-2507,base
+grok-4-6,Grok 4.6,xAI,Proprietary,Reasoning,2026-08-12,500000,65.2,37,supported,58,grok-4-6,base
+gpt-5-1-codex,GPT-5.1-Codex,OpenAI,Proprietary,Reasoning,2025-11-13,400000,43.7,130,estimated,16,gpt-5-1-codex,base
+claude-opus-4-6-thinking,Claude Opus 4.6 (Adaptive),Anthropic,Proprietary,Reasoning,2026-02-01,1000000,59.9,60,supported,22,claude-opus-4-6,reasoning
+ornith-1-5-397b,Ornith-1.5-397B,Ornith AI,Open Weight,Reasoning,2026-08-18,262000,63.1,43,estimated,18,ornith-1-5,397b
+gpt-5-1-codex-max,GPT-5.1-Codex-Max,OpenAI,Proprietary,Reasoning,2025-11-19,400000,45.7,111,estimated,15,gpt-5-1-codex-max,base
+glm-5-3,GLM-5.3,Z.AI,Open Weight,Reasoning,2026-08-14,1000000,63.4,41,supported,79,glm-5,flagship
+muse-wonder-full,Muse Wonder Full,Meta,Proprietary,Reasoning,2026-10-12,1000000,77.3,14,supported,26,muse-wonder,full
+step-5,Step 5,StepFun,Proprietary,Reasoning,2026-11-30,1000000,72.4,19,estimated,20,step-5,base
+mimo-v2-5-pro,MiMo-V2.5-Pro,Xiaomi,Proprietary,Reasoning,2026-04-22,1000000,54.8,75,supported,33,mimo-v2-5,pro
+hy4-preview,Hy4 preview,Tencent,Open Weight,Reasoning,2026-08-28,1000000,68.1,28,supported,37,hy4,preview
+reflection-beam-fp8,Beam 1.0 501B-A23B FP8,Reflection AI,Open Weight,Reasoning,2026-10-16,1000000,,,,20,reflection-beam,fp8
+gpt-4-5,GPT-4.5,OpenAI,Proprietary,Non-Reasoning,2025-02-27,128000,,,,7,gpt-4-5,base
+sakana-fugu,Sakana Fugu,Sakana AI,Proprietary,Reasoning,2026-06-22,1000000,,,,11,sakana-fugu,base
+glm-5-3-flash,GLM-5.3-Flash,Z.AI,Open Weight,Reasoning,2026-08-26,1000000,57.8,68,supported,52,glm-5,flash
+mimo-v2-6-flash,MiMo-V2.6-Flash,Xiaomi,Open Weight,Reasoning,2026-09-22,1000000,62.5,46,estimated,28,mimo-v2-6,flash
+grok-4,Grok 4,xAI,Proprietary,Non-Reasoning,2025-07-09,128000,49.5,96,supported,25,grok-4,base
+muse-wonder,Muse Wonder,Meta,Proprietary,Reasoning,2026-10-12,1000000,71.3,20,supported,42,muse-wonder,base
+sage-a1-5,Sage-A1.5,InternScience,Open Weight,Reasoning,2026-10-15,262000,54.9,73,estimated,13,sage-a1-5,base
+reflection-beam-nvfp4,Beam 1.0 501B-A23B NVFP4,Reflection AI,Open Weight,Reasoning,2026-10-16,1000000,,,,20,reflection-beam,nvfp4
+claude-4-opus-thinking,Claude 4 Opus Thinking,Anthropic,Proprietary,Reasoning,2025-05-22,200000,,,,12,claude-4-opus,reasoning
+ling-3-0-flash-sante,Ling 3.0 Flash Sante,InclusionAI,Open Weight,Reasoning,2026-10-19,262000,,,,8,ling-3-0,flash-sante
+grok-4-3,Grok 4.3,xAI,Proprietary,Reasoning,2026-04-30,1000000,45.4,116,supported,36,grok-4-3,base
+qwen3-8-omni-flash,Qwen3.8-Omni-Flash,Alibaba,Proprietary,Reasoning,2026-09-18,1000000,58.9,65,estimated,19,qwen3-8-omni-flash,base
+interfaze-beta,Interfaze Beta,Interfaze,Proprietary,Reasoning,2026-05-11,1000000,,,,10,interfaze,beta
+grok-4-5,Grok 4.5,xAI,Proprietary,Reasoning,2026-07-08,500000,60.7,54,supported,47,grok-4-5,base
+flint-40b-a2-5b,Flint,Recursive,Open Weight,Reasoning,2026-10-21,256000,,,,5,flint,base
+claude-opus-4-5-thinking,Claude Opus 4.5 Thinking,Anthropic,Proprietary,Reasoning,2025-11-24,200000,54.3,80,supported,25,claude-opus-4-5,reasoning
+atria-dawn-preview,Atria Dawn Preview,Shanghai Artificial Intelligence Laboratory,Open Weight,Reasoning,2026-09-14,256000,,,,14,atria-dawn,preview
+inkling-2-mini,Inkling 2 Mini,Thinking Machines Lab,Open Weight,Hybrid,2026-11-20,1000000,55.4,72,estimated,55,inkling,mini
+ternary-bonsai-2-27b,Ternary Bonsai 2 27B,Prism ML,Open Weight,Reasoning,2026-09-17,262000,45.6,114,estimated,22,ternary-bonsai-2,27b
+grok-4-1-fast-reasoning,Grok 4.1 Fast (Reasoning),xAI,Proprietary,Reasoning,2025-11-19,2000000,46.2,110,estimated,20,grok-4-1-fast,reasoning
+qwen3-5-flash,Qwen3.5 Flash,Alibaba,Proprietary,Reasoning,2026-03-04,1000000,37.4,173,estimated,7,qwen3-5-flash,base
+reflection-beam,Beam 1.0 501B-A23B,Reflection AI,Open Weight,Reasoning,2026-10-16,1000000,43.4,132,supported,43,reflection-beam,base
+gpt-6-luna,GPT-6 Luna,OpenAI,Proprietary,Reasoning,2026-09-22,1050000,61.3,50,supported,75,gpt-6,luna
+glm-5-turbo,GLM-5-Turbo,Z.AI,Proprietary,Reasoning,2026-03-15,200000,45.2,118,estimated,12,glm-5,turbo
+grok-2,Grok 2,xAI,Proprietary,Non-Reasoning,2024-08-13,0,,,,5,grok-2,base
+glm-5v-turbo,GLM-5V-Turbo,Z.AI,Proprietary,Non-Reasoning,2026-04-02,200000,39.7,158,estimated,14,glm-5,vision-turbo
+exaone-4-0-32b,Exaone 4.0 32B,LG AI Research,Open Weight,Reasoning,2025-07-15,128000,,,,7,exaone-4,32b
+o4-mini,o4-mini,OpenAI,Proprietary,Reasoning,2025-04-16,200000,,,,30,o4-mini,base
+qwen3-8-flash-next,Qwen3.8-Flash-Next,Alibaba,Open Weight,Reasoning,2026-08-26,262000,60.3,58,supported,40,qwen3-8-flash-next,experimental-preview
+qwen3-235b-a22b-reasoning,Qwen3 235B-A22B (Reasoning),Alibaba,Open Weight,Reasoning,2025-04-29,128000,,,,11,qwen3-235b-a22b,reasoning
+mistral-medium-3-5-128b,Mistral Medium 3.5 128B,Mistral,Open Weight,Reasoning,2026-04-29,256000,42.4,141,supported,24,mistral-medium-3-5,128b
+swe-1-7,SWE-1.7,Cognition,Proprietary,Reasoning,2026-07-08,256000,,,,5,swe,base
+claude-4-1-opus,Claude 4.1 Opus,Anthropic,Proprietary,Non-Reasoning,2025-08-05,200000,44.1,126,estimated,4,claude-4-1-opus,base
+mimo-v2-5,MiMo-V2.5,Xiaomi,Proprietary,Reasoning,2026-04-22,1000000,48.5,100,supported,15,mimo-v2-5,base
+grok-4-fast-reasoning,Grok 4 Fast (Reasoning),xAI,Proprietary,Reasoning,2025-09-19,2000000,45.6,113,supported,21,grok-4-fast,reasoning
+composer-2-5,Composer 2.5,Cursor,Proprietary,Reasoning,2026-05-18,200000,,,,8,composer,base
+mimo-v2-pro,MiMo-V2-Pro,Xiaomi,Proprietary,Reasoning,2026-03-18,1000000,42.3,142,estimated,15,mimo-v2-pro,base
+qwen3-5-4b,Qwen3.5-4B,Alibaba,Open Weight,Reasoning,,262000,,,,8,qwen3-5-4b,base
+gemini-3-5-flash-lite,Gemini 3.5 Flash-Lite,Google,Proprietary,Reasoning,2026-07-21,1000000,48,104,supported,39,gemini-3-5-flash-lite,base
+qwen3-32b-reasoning,Qwen3 32B (Reasoning),Alibaba,Open Weight,Reasoning,2025-04-29,128000,,,,11,qwen3-32b,reasoning
+ornith-1-0-397b,Ornith-1.0-397B,DeepReinforce AI,Open Weight,Reasoning,2026-06-01,256000,,,,7,ornith-1-0,397b
+ling-3-0-tiny,Ling 3.0 Tiny,InclusionAI,Open Weight,Reasoning,2026-08-10,262000,,,,9,ling-3-0,tiny
+grok-2-mini,Grok 2 mini,xAI,Proprietary,Non-Reasoning,2024-08-13,0,,,,5,grok-2,mini
+nemotron-ultra-253b,Nemotron Ultra 253B,NVIDIA,Open Weight,Reasoning,2025-04-07,32000,,,,10,nemotron-ultra-253b,base
+claude-4-opus,Claude 4 Opus,Anthropic,Proprietary,Non-Reasoning,2025-05-22,200000,,,,9,claude-4-opus,base
+agents-a1,Agents-A1,InternScience,Open Weight,Reasoning,2026-06-26,262000,,,,6,agents-a1,base
+composer-2,Composer 2,Cursor,Proprietary,Reasoning,2026-03-19,200000,,,,5,composer,base
+mimo-v2-omni,MiMo-V2-Omni,Xiaomi,Proprietary,Reasoning,2026-03-18,262000,30,208,estimated,13,mimo-v2-omni,base
+qwen3-max,Qwen3 Max,Alibaba,Proprietary,Reasoning,2025-09-24,1000000,34.5,190,supported,16,qwen3-max,base
+qwen3-6-max-preview,Qwen 3.6 Max (preview),Alibaba,Proprietary,Reasoning,2026-04-20,256000,54.5,77,supported,23,qwen3-6-max,preview
+deepseek-v4-flash-max,DeepSeek V4 Flash 0731,DeepSeek,Open Weight,Reasoning,2026-07-31,1000000,,,,62,deepseek-v4-flash,flash-reasoning
+llama-3-3-70b,Llama 3.3 70B,Meta,Open Weight,Non-Reasoning,2024-12-06,128000,,,,13,llama-3-3-70b,base
+grok-4-7,Grok 4.7,xAI,Proprietary,Reasoning,2026-09-21,500000,,,,63,grok-4-7,base
+gemini-3-1-flash-lite,Gemini 3.1 Flash-Lite,Google,Proprietary,Non-Reasoning,2026-03-03,1000000,42.8,138,supported,16,gemini-3-1-flash-lite,base
+minimax-text-01,MiniMax-Text-01,MiniMax,Open Weight,Non-Reasoning,2025-01-15,1000000,,,,5,minimax-01,text
+step-3-7-flash,Step 3.7 Flash,StepFun,Open Weight,Reasoning,2026-05-29,256000,44.9,120,supported,29,step-3-7-flash,base
+celeris-1,Celeris-1,Celeris,Proprietary,Non-Reasoning,2026-07-22,128000,,,,13,celeris-1,base
+qwen3-235b-a22b,Qwen3 235B-A22B,Alibaba,Open Weight,Non-Reasoning,2025-04-29,128000,,,,11,qwen3-235b-a22b,base
+llama-3-1-70b,Llama 3.1 70B,Meta,Open Weight,Non-Reasoning,2024-07-23,128000,,,,13,llama-3-1-70b,base
+deepseek-r1-0528,DeepSeek-R1-0528,DeepSeek,Open Weight,Reasoning,2025-05-28,128000,,,,12,deepseek-r1,snapshot
+deepseek-v3-2,DeepSeek V3.2,DeepSeek,Open Weight,Non-Reasoning,2025-12-01,128000,40.7,152,supported,19,deepseek-v3-2,base
+ling-3-0-flash-fp8,Ling 3.0 Flash FP8,InclusionAI,Open Weight,Reasoning,2026-08-04,262000,,,,4,ling-3-0,flash-fp8
+pokee-isaac-28b,Pokee-Isaac 28B,Pokee AI,Proprietary,Reasoning,2026-08-03,10000000,,,,7,pokee-isaac,base
+nemotron-3-5-bolt-74b-a9b-bf16,Nemotron 3.5 Bolt 74B-A9B BF16,NVIDIA,Open Weight,Reasoning,2026-10-15,256000,,,,10,nemotron-3-5-bolt-74b-a9b,bf16
+glm-4-5,GLM-4.5,Z.AI,Proprietary,Non-Reasoning,2025-07-28,128000,39,164,estimated,5,glm-4-5,base
+nemotron-3-5-bolt-74b-a9b,Nemotron 3.5 Bolt 74B-A9B,NVIDIA,Open Weight,Reasoning,2026-10-15,256000,43.2,135,estimated,14,nemotron-3-5-bolt-74b-a9b,base
+mellum2-12b-a2-5b-thinking,Mellum2-12B-A2.5B-Thinking,JetBrains,Open Weight,Reasoning,2026-05-28,128000,,,,6,mellum2-12b-a2-5b,thinking
+qwen3-vl-235b-a22b-instruct,Qwen3-VL-235B-A22B Instruct,Alibaba,Open Weight,Non-Reasoning,2025-09-23,256000,,,,9,qwen3-vl-235b-a22b,instruct
+nemotron-3-5-super-vl-120b-a12b,Nemotron 3.5 Super VL 120B A12B,NVIDIA,Open Weight,Reasoning,2026-10-15,1000000,45.6,112,supported,30,nemotron-3-5-super-vl-120b-a12b,base
+llama-4-maverick,Llama 4 Maverick,Meta,Open Weight,Non-Reasoning,2025-04-05,1000000,31.1,205,supported,16,llama-4-maverick,base
+amazon-ergo,Amazon Ergo,Amazon,Open Weight,Reasoning,2026-12-01,1000000,,,,14,amazon-ergo,base
+nemotron-3-5-super-vl-120b-a12b-nvfp4,Nemotron 3.5 Super VL 120B A12B NVFP4,NVIDIA,Open Weight,Reasoning,2026-10-15,1000000,,,,28,nemotron-3-5-super-vl-120b-a12b,quantized
+glm-4-6,GLM-4.6,Z.AI,Open Weight,Reasoning,2025-09-30,200000,40.8,165,estimated,14,glm-4-6,base
+qwen3-32b,Qwen3 32B,Alibaba,Open Weight,Non-Reasoning,2025-04-29,128000,,,,11,qwen3-32b,base
+zaya1-8b,ZAYA1-8B,Zyphra,Open Weight,Reasoning,2026-05-05,131000,24.8,214,estimated,11,zaya1,8b
+laguna-s-2-1,Laguna S 2.1,Poolside,Open Weight,Reasoning,2026-07-21,1000000,42.7,139,supported,7,laguna,s-2-1
+glm-4-7-flash,GLM-4.7-Flash,Z.AI,Open Weight,Reasoning,2026-01-19,200000,37.5,172,estimated,4,glm-4-7-flash,base
+minimax-m1-80k,MiniMax M1 80k,MiniMax,Proprietary,Non-Reasoning,2025-06-16,80000,40.9,150,estimated,6,minimax-m1-80k,base
+gemini-2-5-flash,Gemini 2.5 Flash,Google,Proprietary,Non-Reasoning,2025-06-17,1000000,44.5,123,supported,14,gemini-2-5-flash,base
+claude-4-sonnet,Claude 4 Sonnet,Anthropic,Proprietary,Non-Reasoning,2025-05-22,200000,42.2,143,supported,15,claude-4-sonnet,base
+o1,o1,OpenAI,Proprietary,Reasoning,2024-12-01,200000,43.9,127,supported,20,o1,base
+glm-4-6v,GLM-4.6V,Z.AI,Open Weight,Reasoning,2025-12-08,128000,,,,4,glm-4-6v,base
+mercury-2-5,Mercury 2.5,Inception,Proprietary,Reasoning,2026-09-08,260000,36.7,178,estimated,14,mercury-2-5,base
+claude-3-7-sonnet-thinking,Claude 3.7 Sonnet Thinking,Anthropic,Proprietary,Reasoning,2025-02-24,200000,,,,18,claude-3-7-sonnet,reasoning
+o3-mini,o3-mini,OpenAI,Proprietary,Reasoning,2025-01-31,200000,43.8,129,supported,14,o3,mini
+ornith-1-5-35b-a3b,Ornith-1.5-35B-A3B,Ornith AI,Open Weight,Reasoning,2026-08-18,262000,48.3,101,estimated,18,ornith-1-5,35b-a3b
+mai-thinking-1,MAI-Thinking-1,Microsoft,Proprietary,Reasoning,2026-06-02,256000,,,,14,mai-thinking,1
+claude-sonnet-4-5-thinking,Claude Sonnet 4.5 Thinking,Anthropic,Proprietary,Reasoning,2025-09-29,200000,46.8,108,supported,10,claude-sonnet-4-5,reasoning
+soofi-s-30b-a3b,Soofi S 30B-A3B,Soofi Project,Open Weight,Non-Reasoning,2026-07-10,1000000,,,,8,soofi-s,base
+qwen3-coder-480b-a35b,Qwen3-Coder 480B-A35B,Alibaba,Open Weight,Non-Reasoning,2025-07-22,256000,,,,4,qwen3-coder-480b-a35b,base
+qwq-32b,QwQ-32B,Alibaba,Open Weight,Reasoning,2025-03-06,131000,,,,16,qwq-32b,base
+grok-code-fast-1,Grok Code Fast 1,xAI,Proprietary,Non-Reasoning,2025-08-28,256000,40,156,estimated,13,grok-code-fast-1,base
+mistral-small-4,Mistral Small 4,Mistral,Open Weight,Non-Reasoning,2026-03-16,256000,,,,16,mistral-small-4,base
+o1-mini,o1-mini,OpenAI,Proprietary,Reasoning,2024-09-12,128000,,,,10,o1-mini,base
+deepseek-v3-1,DeepSeek V3.1,DeepSeek,Open Weight,Non-Reasoning,2025-08-21,128000,40.4,154,supported,18,deepseek-v3-1,base
+mimo-v2-flash,MiMo-V2-Flash,Xiaomi,Open Weight,Reasoning,2026-03-15,256000,39,163,supported,21,mimo-v2-flash,base
+solar-pro-3,Solar Pro 3,Upstage,Proprietary,Reasoning,2026-01-26,128000,42.6,140,estimated,13,solar,pro
+claude-3-7-sonnet,Claude 3.7 Sonnet,Anthropic,Proprietary,Non-Reasoning,2025-02-24,200000,,,,21,claude-3-7-sonnet,base
+granite-4-2-30b,Granite 4.2 30B,IBM,Open Weight,Reasoning,2026-08-25,128000,,,,24,granite-4-2,30b-dense
+mistral-large-4,Mistral Large 4,Mistral,Open Weight,Hybrid,2026-10-06,1000000,56.7,70,supported,38,mistral-large-4,base
+hy3-preview,Hy3 Preview,Tencent,Open Weight,Reasoning,2026-04-23,256000,48.8,98,estimated,23,hy3,preview
+command-a-plus,Command A+,Cohere,Open Weight,Reasoning,2026-05-20,128000,,,,20,command-a,plus
+nemotron-3-super-100b,Nemotron 3 Super 100B,NVIDIA,Open Weight,Non-Reasoning,2026-03-11,1000000,32.3,201,estimated,7,nemotron-3-super-100b,base
+deepseek-r1-0528-qwen3-8b,DeepSeek-R1-0528-Qwen3-8B,DeepSeek,Open Weight,Reasoning,2025-05-28,128000,,,,5,deepseek-r1-distill,qwen3-8b
+trinity-large-thinking,Trinity-Large-Thinking,Arcee AI,Open Weight,Reasoning,2026-03-10,512000,36.8,177,supported,19,trinity-large,thinking
+zaya1-74b-preview,ZAYA1-74B-Preview,Zyphra,Open Weight,Reasoning,2026-05-07,256000,,,,7,zaya1,74b-preview
+grok-3-beta,Grok 3 [Beta],xAI,Proprietary,Non-Reasoning,2025-02-19,128000,39.3,160,estimated,5,grok-3,snapshot
+glm-4-5-air,GLM-4.5-Air,Z.AI,Proprietary,Non-Reasoning,2025-07-28,128000,39.7,169,estimated,11,glm-4-5-air,base
+mellum2-12b-a2-5b-instruct,Mellum2-12B-A2.5B-Instruct,JetBrains,Open Weight,Non-Reasoning,2026-05-28,128000,,,,6,mellum2-12b-a2-5b,instruct
+llama-3-1-8b,Llama 3.1 8B,Meta,Open Weight,Non-Reasoning,2024-07-23,128000,,,,9,llama-3-1-8b,base
+ornith-1-0-35b,Ornith-1.0-35B,DeepReinforce AI,Open Weight,Reasoning,2026-06-01,256000,,,,7,ornith-1-0,35b
+phi-3-5-mini,Phi-3.5-mini,Microsoft,Open Weight,Non-Reasoning,2024-08-01,128000,,,,8,phi-3-5-mini,base
+k-exaone,K-Exaone,LG AI Research,Proprietary,Reasoning,2025-12-31,256000,,,,19,exaone-frontier,base
+granite-4-2-8b,Granite 4.2 8B,IBM,Open Weight,Reasoning,2026-08-25,128000,31.1,204,estimated,27,granite-4-2,8b-dense
+nemotron-3-nano-30b,Nemotron 3 Nano 30B,NVIDIA,Open Weight,Non-Reasoning,2025-12-15,32000,,,,16,nemotron-3-nano-30b,base
+phi-4-reasoning-plus,Phi-4-reasoning-plus,Microsoft,Open Weight,Reasoning,2025-04-30,32000,,,,6,phi-4-reasoning,plus
+claude-haiku-4-5,Claude Haiku 4.5,Anthropic,Proprietary,Non-Reasoning,2025-10-15,200000,33.8,193,supported,19,claude-haiku-4-5,base
+claude-sonnet-4-5,Claude Sonnet 4.5,Anthropic,Proprietary,Non-Reasoning,2025-09-29,200000,46.8,107,supported,23,claude-sonnet-4-5,base
+gpt-oss-20b,GPT-OSS 20B,OpenAI,Open Weight,Non-Reasoning,2025-08-05,128000,29.6,207,supported,21,gpt-oss,mini
+phi-4-reasoning,Phi-4-reasoning,Microsoft,Open Weight,Reasoning,2025-04-30,32000,,,,12,phi-4-reasoning,base
+muse-ember,Muse Ember,Meta,Proprietary,Reasoning,2026-11-09,1000000,60.9,53,estimated,20,muse-ember,base
+llama-4-scout,Llama 4 Scout,Meta,Open Weight,Non-Reasoning,2025-04-05,10000000,33.8,196,estimated,14,llama-4-scout,base
+deepseek-r1-distill-llama-70b,DeepSeek R1 Distill Llama 70B,DeepSeek,Open Weight,Reasoning,2025-01-20,128000,,,,5,deepseek-r1-distill,llama-70b
+grok-4-20-beta,Grok 4.20,xAI,Proprietary,Reasoning,2026-03-10,2000000,49.8,94,supported,27,grok-4-20,reasoning
+glm-4-6v-flash,GLM-4.6V-Flash,Z.AI,Open Weight,Reasoning,2025-12-08,128000,,,,4,glm-4-6v,flash
+qwen2-5-vl-32b,Qwen2.5-VL-32B,Alibaba,Open Weight,Non-Reasoning,2025-01-26,32000,,,,5,qwen2-5-vl-32b,base
+mistral-large-3,Mistral Large 3,Mistral,Open Weight,Non-Reasoning,2025-12-02,128000,37.7,170,estimated,21,mistral-large-3,base
+claude-3-5-sonnet,Claude 3.5 Sonnet,Anthropic,Proprietary,Non-Reasoning,2024-06-01,200000,39,162,supported,6,claude-3-5-sonnet,base
+qwen3-7-flash,Qwen3.7 Flash,Alibaba,Proprietary,Reasoning,2026-07-27,1000000,41.1,148,estimated,4,qwen3-7-flash,base
+orcacyber-nano-1-0,OrcaCyber-Nano-1.0,OrcaRouter,Open Weight,Reasoning,2026-10-16,262000,,,,7,orcacyber-nano,base
+mistral-large-2,Mistral Large 2,Mistral,Proprietary,Non-Reasoning,2024-07-24,128000,37.4,174,supported,9,mistral-large-2,base
+mistral-medium-3,Mistral Medium 3,Mistral,Proprietary,Non-Reasoning,2025-05-07,128000,34.7,189,estimated,12,mistral-medium-3,base
+a-x-k2,A.X K2,SK Telecom,Open Weight,Reasoning,2026-07-29,262000,,,,23,skt-ax,k2
+granite-4-2-3b,Granite 4.2 3B,IBM,Open Weight,Reasoning,2026-08-25,128000,,,,19,granite-4-2,3b-dense
+deepseek-r1-distill-qwen-14b,DeepSeek R1 Distill Qwen 14B,DeepSeek,Open Weight,Reasoning,2025-01-20,128000,,,,5,deepseek-r1-distill,qwen-14b
+gpt-4-1-mini,GPT-4.1 mini,OpenAI,Proprietary,Non-Reasoning,2025-04-14,1000000,32.9,199,supported,26,gpt-4-1,mini
+spark-x2-6-4b,Spark-X2.6-4B,SparkLLM,Open Weight,Reasoning,2026-10-19,1000000,39.8,157,estimated,21,spark-x2-6,4b
+granite-4-0-1b,Granite-4.0-1B,IBM,Open Weight,Non-Reasoning,2025-10-28,128000,,,,7,granite-4-0-1b,dense
+grok-4-1-fast,Grok 4.1 Fast,xAI,Proprietary,Non-Reasoning,2025-11-19,1000000,40.9,149,supported,15,grok-4-1-fast,base
+lfm3-1-7b,LFM3-1.7B,LiquidAI,Open Weight,Reasoning,2026-10-27,256000,33,198,estimated,28,lfm3,reasoning
+claude-3-haiku,Claude 3 Haiku,Anthropic,Proprietary,Non-Reasoning,2024-03-01,200000,34.7,188,supported,11,claude-3-haiku,base
+ornith-1-0-9b,Ornith-1.0-9B,DeepReinforce AI,Open Weight,Reasoning,2026-06-01,256000,,,,7,ornith-1-0,9b
+magistral-medium,Magistral Medium,Mistral,Proprietary,Reasoning,2025-06-10,40000,,,,16,magistral,base
+ling-2-6-flash,Ling 2.6 Flash,InclusionAI,Open Weight,Non-Reasoning,2026-04-21,262000,47,106,estimated,16,ling-2-6,flash
+lfm2-5-24b-a2b,LFM2.5-24B-A2B,LiquidAI,Open Weight,Reasoning,2026-10-13,131000,40.5,153,estimated,14,lfm2-5-24b-a2b,reasoning
+gemini-1-5-pro,Gemini 1.5 Pro,Google,Proprietary,Non-Reasoning,2024-02-15,2000000,35.6,183,supported,8,gemini-1-5-pro,base
+lfm2-5-2-6b,LFM2.5-2.6B,LiquidAI,Open Weight,Reasoning,2026-08-04,128000,38,167,estimated,16,lfm2-5-2-6b,reasoning
+magistral-small,Magistral Small,Mistral,Open Weight,Reasoning,2025-06-10,128000,,,,16,magistral,small
+nemotron-3-5-bolt-e4b-bf16,Nemotron 3.5 Bolt E4B BF16,NVIDIA,Open Weight,Reasoning,2026-10-23,64000,,,,20,nemotron-3-5-bolt-e4b,bf16
+gemini-2-0-flash-lite,Gemini 2.0 Flash-Lite,Google,Proprietary,Non-Reasoning,2025-02-25,1000000,,,,5,gemini-2-0-flash,lite
+gemini-2-0-flash,Gemini 2.0 Flash,Google,Proprietary,Non-Reasoning,2025-02-05,1000000,,,,19,gemini-2-0-flash,base
+nemotron-3-5-lightning-30b-a3b-nvfp4,Nemotron 3.5 Lightning 30B A3B NVFP4,NVIDIA,Open Weight,Reasoning,2026-08-11,1000000,26,212,estimated,27,nemotron-3-5-lightning,30b-a3b-nvfp4
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Alibaba,Open Weight,Non-Reasoning,2025-09-22,0,,,,7,qwen3-omni-30b-a3b-instruct,base
+mistral-small-3-1,Mistral Small 3.1,Mistral,Open Weight,Non-Reasoning,2025-03-17,128000,,,,20,mistral-small-3-1,base
+deepseek-r1-distill-qwen-32b,DeepSeek R1 Distill Qwen 32B,DeepSeek,Open Weight,Reasoning,2025-01-20,128000,,,,5,deepseek-r1-distill,qwen-32b
+nova-pro,Nova Pro,Amazon,Proprietary,Non-Reasoning,2024-12-03,128000,,,,11,nova-pro,base
+ornith-1-5-9b,Ornith-1.5-9B,Ornith AI,Open Weight,Reasoning,2026-08-18,262000,35.5,185,estimated,16,ornith-1-5,9b
+deepseek-v3,DeepSeek V3,DeepSeek,Open Weight,Non-Reasoning,2024-12-26,128000,37.2,175,supported,25,deepseek,snapshot
+gemini-2-5-flash-lite,Gemini 2.5 Flash-Lite,Google,Proprietary,Hybrid,2025-07-22,1000000,,,,16,gemini-2-5-flash,lite
+minicpm5-1b,MiniCPM5-1B,OpenBMB,Open Weight,Reasoning,2026-05-25,131000,14,216,estimated,15,minicpm5,1b
+laguna-m-1,Laguna M.1,Poolside,Proprietary,Reasoning,2026-04-28,256000,34.8,187,estimated,11,laguna,m-1
+granite-4-0-h-1b,Granite-4.0-H-1B,IBM,Open Weight,Non-Reasoning,2025-10-28,128000,,,,13,granite-4-0-1b,hybrid
+solar-pro-2,Solar Pro 2,Upstage,Proprietary,Reasoning,,128000,,,,10,solar,
+gemma-3-27b,Gemma 3 27B,Google,Open Weight,Non-Reasoning,2025-03-12,32000,33.5,197,supported,17,gemma-3-27b,base
+nemotron-3-5-bolt-e4b,Nemotron 3.5 Bolt E4B,NVIDIA,Open Weight,Reasoning,2026-10-23,64000,,,,21,nemotron-3-5-bolt-e4b,base
+exaone-4-0-1-2b,Exaone 4.0 1.2B,LG AI Research,Open Weight,Non-Reasoning,2025-07-15,128000,,,,6,exaone-4,1-2b
+lfm2-5-vl-450m,LFM2.5-VL-450M,LiquidAI,Open Weight,Non-Reasoning,2026-04-08,128000,,,,7,lfm2-5-vl-450m,vl
+devstral-small,Devstral Small,Mistral,Open Weight,Non-Reasoning,2025-05-21,128000,,,,11,devstral-small,base
+mellum2-1-12b-a2-5b-thinking,Mellum2.1-12B-A2.5B-Thinking,JetBrains,Open Weight,Reasoning,2026-10-08,128000,,,,7,mellum2-1-12b-a2-5b,thinking
+claude-3-5-haiku,Claude 3.5 Haiku,Anthropic,Proprietary,Non-Reasoning,2024-10-22,200000,,,,26,claude-3-5-haiku,base
+lfm3-vl-2b,LFM3-VL-2B,LiquidAI,Open Weight,Reasoning,2026-10-27,128000,,,,20,lfm3-vl-2b,reasoning
+sarvam-105b,Sarvam 105B,Sarvam,Open Weight,Reasoning,2026-03-06,128000,26.2,211,estimated,16,sarvam-105b,base
+lfm2-5-8b-a1b,LFM2.5-8B-A1B,LiquidAI,Open Weight,Reasoning,2026-05-28,128000,35.8,181,estimated,14,lfm2-5-8b-a1b,reasoning
+gemini-1-5-flash,Gemini 1.5 Flash,Google,Proprietary,Non-Reasoning,2024-05-14,1000000,,,,12,gemini-1-5-flash,base
+laguna-xs-2,Laguna XS.2,Poolside,Open Weight,Reasoning,2026-04-28,256000,,,,10,laguna,xs-2
+lfm2-5-230m,LFM2.5-230M,LiquidAI,Open Weight,Non-Reasoning,2026-06-25,32000,,,,6,lfm2-5-230m,instruct
+gpt-4o-mini,GPT-4o mini,OpenAI,Proprietary,Non-Reasoning,2024-07-18,128000,30.6,206,supported,15,gpt-4o,mini
+granite-4-0-h-350m,Granite-4.0-H-350M,IBM,Open Weight,Non-Reasoning,2025-10-28,32000,,,,13,granite-4-0-350m,hybrid
+granite-4-0-350m,Granite-4.0-350M,IBM,Open Weight,Non-Reasoning,2025-10-28,32000,,,,13,granite-4-0-350m,dense
+gpt-4-1-nano,GPT-4.1 nano,OpenAI,Proprietary,Non-Reasoning,2025-04-14,1000000,22.5,215,supported,22,gpt-4-1,nano
+sarvam-30b,Sarvam 30B,Sarvam,Open Weight,Reasoning,2026-03-06,64000,27.1,210,estimated,15,sarvam-30b,base
+solar-pro-4,Solar Pro 4,Upstage,Proprietary,Reasoning,2026-08-11,512000,,,,22,solar,pro
+trinity-large-preview,Trinity-Large-Preview,Arcee AI,Open Weight,Non-Reasoning,2026-01-27,512000,,,,15,trinity-large,preview
+claude-3-opus,Claude 3 Opus,Anthropic,Proprietary,Non-Reasoning,2024-03-01,200000,31.6,202,estimated,5,claude-3-opus,base
+llama-3-1-405b,Llama 3.1 405B,Meta,Open Weight,Non-Reasoning,2024-07-23,128000,,,,7,llama-3-1-405b,base
+gpt-4-turbo,GPT-4 Turbo,OpenAI,Proprietary,Non-Reasoning,2023-11-06,128000,35.1,186,estimated,4,gpt-4-turbo,base
+minicpm5-2b,MiniCPM5-2B,OpenBMB,Open Weight,Reasoning,2026-09-06,131000,,,,25,minicpm5,2b
+longcat-2-5,LongCat-2.5,Meituan,Open Weight,Hybrid,2026-11-02,1000000,,,,26,longcat-2-5,base
+ripple-65b-preview,Ripple-65B Preview,Ricursive Intelligence,Open Weight,Reasoning,2026-11-04,1000000,,,,18,ripple,base
+longcat-flash-lite-sparse,LongCat-Flash-Lite-Sparse,Meituan,Open Weight,Reasoning,2026-07-31,1000000,,,,17,longcat-flash-lite,sparse
+k-exaone-2-0,K-EXAONE 2.0,LG AI Research,Open Weight,Reasoning,2026-07-31,262000,,,,27,k-exaone-2-0,base
+ernie-5-5-flash-preview,ERNIE 5.5 Flash Preview,Baidu,Pending,Reasoning,2026-11-11,1000000,,,,28,ernie-5-5-flash,base
+seed-2-1-pro,Seed 2.1 Pro,ByteDance,Proprietary,Reasoning,2026-06-24,256000,,,,12,seed-2-1,pro
+seed-2-1-turbo,Seed 2.1 Turbo,ByteDance,Proprietary,Reasoning,2026-06-24,256000,,,,12,seed-2-1,turbo
+claude-mythos-5-2,Claude Mythos 5.2,Anthropic,Proprietary,Reasoning,2026-11-09,1000000,,,,16,claude-mythos,restricted
+hy4,Hy4,Tencent,Pending,Reasoning,2026-11-04,1000000,68.4,26,estimated,24,hy4,base
+lfm2-5-vl-3b,LFM2.5-VL-3B,LiquidAI,Open Weight,Non-Reasoning,2026-08-12,32000,,,,10,lfm2-5-vl-3b,base
+solar-open-2,Solar Open 2,Upstage,Open Weight,Reasoning,2026-07-22,1000000,,,,15,solar-open,base
+agents-a1-4b,Agents-A1-4B,InternScience,Open Weight,Reasoning,2026-07-13,262000,,,,11,agents-a1,4b
+hy4-flash,Hy4 flash,Tencent,Pending,Reasoning,2026-11-16,1000000,,,,15,hy4,flash
+mercury-3,Mercury 3,Inception,Proprietary,Reasoning,2026-10-19,1000000,,,,9,mercury-3,base
+llada2-2-flash,LLaDA2.2-flash,InclusionAI,Open Weight,Reasoning,2026-07-16,128000,,,,8,llada2-2,flash
+llada2-2-mini,LLaDA2.2-mini,InclusionAI,Open Weight,Reasoning,2026-07-16,128000,,,,9,llada2-2,mini
+claude-mythos-5-1,Claude Mythos 5.1,Anthropic,Proprietary,Reasoning,2026-09-01,1000000,,,,11,claude-mythos,restricted
+swe-2-flash,SWE-2 Flash,Cognition,Proprietary,Reasoning,2026-11-04,1000000,,,,8,swe,flash
+particle-1,Particle-1,Particle AI,Proprietary,Reasoning,2026-10-28,1000000,,,,5,particle-1,base
+ultramarine-1-flash,Ultramarine 1 Flash,Paper Instruments,Proprietary,Reasoning,2026-10-14,0,,,,5,ultramarine-1,flash
+ember-1,Ember-1,Fireworks,Proprietary,Reasoning,2026-09-23,1040000,,,,7,fireworks-ember,base
+swe-2,SWE-2,Cognition,Proprietary,Reasoning,2026-09-10,1000000,,,,6,swe,base
+laguna-xs-2-1,Laguna XS 2.1,Poolside,Open Weight,Reasoning,2026-07-02,262000,,,,6,laguna,xs
+zaya1-vl-8b,ZAYA1-VL-8B,Zyphra,Open Weight,Non-Reasoning,2026-05-08,131000,,,,5,zaya1,vl-8b
+pareto-26-9,Pareto 26.9,Unbiased,Proprietary,Reasoning,2026-09-17,0,,,,4,pareto,base
+ling-3-0-flash-fin,Ling 3.0 Flash Fin,InclusionAI,Proprietary,Reasoning,2026-08-28,262000,,,,5,ling-3-0,flash-fin
+kanana-2-1-3b-instruct,Kanana-2 1.3B Instruct,Kakao,Open Weight,Non-Reasoning,2026-07-24,32000,,,,4,kanana-2,1-3b
+kanana-2-3b-instruct,Kanana-2 3B Instruct,Kakao,Open Weight,Non-Reasoning,2026-07-24,32000,,,,4,kanana-2,3b
+lfm2-5-vl-1-6b-extract,LFM2.5-VL-1.6B-Extract,LiquidAI,Open Weight,Non-Reasoning,2026-05-26,128000,,,,10,lfm2-5-vl-extract,1-6b
+apodex-1-1-mini,Apodex 1.1 Mini,Apodex,Open Weight,Reasoning,2026-08-24,262000,,,,16,apodex-1-1,mini-35b-a3b
+qwen3-5-plus,Qwen3.5 Plus,Alibaba,Proprietary,Reasoning,2026-03-04,1000000,43,137,estimated,4,qwen3-5-plus,base
+minimax-m4,MiniMax M4,MiniMax,Proprietary,Reasoning,2026-12-03,1000000,,,,6,minimax-m4,base
+gpt-6-cyber,GPT-6 Cyber,OpenAI,Proprietary,Reasoning,2026-11-05,1050000,,,,9,gpt-6,cyber
+gpt-5-6-cyber,GPT-5.6 Cyber,OpenAI,Proprietary,Reasoning,2026-08-10,0,,,,4,gpt-5-6,cyber
+qwen3-8-max-preview,Qwen3.8 Max Preview,Alibaba,Proprietary,Reasoning,2026-07-19,0,,,,16,qwen3-8-max,preview
+claude-mythos-preview,Claude Mythos Preview,Anthropic,Proprietary,Reasoning,2026-04-07,0,,,,6,claude-mythos,preview
+claude-haiku-4-5-thinking,Claude Haiku 4.5 Thinking,Anthropic,Proprietary,Reasoning,2025-10-15,200000,33.8,194,supported,4,claude-haiku-4-5,reasoning
+mistral-multimodal-embed,Mistral Multimodal Embed,Mistral,Open Weight,Non-Reasoning,2026-11-30,0,,,,8,mistral-multimodal-embed,embedding
+nemotron-3-5-rerank-1b,Nemotron 3.5 Rerank 1B,NVIDIA,Open Weight,Non-Reasoning,2026-11-30,32000,,,,4,nemotron-3-5-rerank-1b,reranker
+cloudflare-clef,Clef,Cloudflare,Open Weight,Non-Reasoning,2026-10-01,64000,,,,13,cloudflare-clef,base
+cloudflare-clef-flash,Clef-Flash,Cloudflare,Open Weight,Non-Reasoning,2026-10-01,64000,,,,12,cloudflare-clef-flash,base
+north-mini-code-1-0,North Mini Code,Cohere,Open Weight,Reasoning,2026-06-09,256000,,,,12,north-mini-code,base
+qwen3-omni-30b-a3b-thinking,Qwen3-Omni-30B-A3B-Thinking,Alibaba,Open Weight,Non-Reasoning,2025-09-22,0,,,,7,qwen3-omni-30b-a3b-thinking,base
+phi-4-multimodal-instruct,Phi-4 Multimodal Instruct,Microsoft,Open Weight,Non-Reasoning,2025-02-26,0,,,,4,phi-4-multimodal-instruct,base
+ultravox-v0-6-llama-3-3-70b,Ultravox v0.6 Llama 3.3 70B,Fixie AI,Open Weight,Non-Reasoning,,0,,,,9,ultravox-v0-6-llama-3-3-70b,base

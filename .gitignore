@@ -1,0 +1,13 @@
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# harness / local state
+.pi/
+
+# update.py archives superseded upstream copies here; rebuildable, and large
+data/raw/_archive/
+
+.DS_Store

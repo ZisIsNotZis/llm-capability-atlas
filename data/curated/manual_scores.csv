@@ -1,0 +1,10 @@
+model,benchmark,score,harness
+qwen4-35b-a3b,deepSwe,61.8,DeepSWE v1.1
+qwen4-35b-a3b,terminalBench41,21.2,Terminal-Bench 4.1
+qwen4-35b-a3b,frontierCode2,16.1,FrontierCode-AA 2.0
+qwen4-35b-a3b,nl2Repo,51.7,NL2Repo
+qwen4-35b-a3b,apexAgents,59.0,APEX-Agents v1.1
+qwen4-35b-a3b,aaBriefcaseElo,1486,AA-Briefcase v1.1 (Elo)
+qwen4-35b-a3b,aaAutomationBench,57.9,AutomationBench-AA
+qwen4-35b-a3b,gpqa,86.9,GPQA Diamond
+qwen4-35b-a3b,chartography,27.8,Chartography

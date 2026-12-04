@@ -1,0 +1,4622 @@
+[
+ {
+  "key": "aaHle",
+  "n": 157,
+  "cat": "knowledge",
+  "name": "AA-HLE",
+  "desc": "An Artificial Analysis Humanity's Last Exam score.",
+  "fmt": "Accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "critpt",
+  "n": 156,
+  "cat": "reasoning",
+  "name": "CritPt",
+  "desc": "An Artificial Analysis metric for research-level physics reasoning.",
+  "fmt": "Accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "lcr",
+  "n": 155,
+  "cat": "reasoning",
+  "name": "AA-LCR",
+  "desc": "An Artificial Analysis long-context reasoning evaluation.",
+  "fmt": "Accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "artificialAnalysis",
+  "n": 145,
+  "cat": "knowledge",
+  "name": "Artificial Analysis Intelligence Index",
+  "desc": "Artificial Analysis describes itself as an independent AI benchmarking company. Its Intelligence Index combines the company's own evaluations of AI models into one score per model.",
+  "fmt": "Aggregated model score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaOmniscienceIndex",
+  "n": 142,
+  "cat": "knowledge",
+  "name": "AA-Omniscience Index",
+  "desc": "A display-only Artificial Analysis factual knowledge index.",
+  "fmt": "Index score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "omniscienceAccuracy",
+  "n": 142,
+  "cat": "knowledge",
+  "name": "AA-Omniscience Accuracy",
+  "desc": "An Artificial Analysis knowledge metric for the proportion of correctly answered questions.",
+  "fmt": "Accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "omniscienceHallucinationRate",
+  "n": 140,
+  "cat": "knowledge",
+  "name": "AA-Omniscience Hallucination Rate",
+  "desc": "A display-only Artificial Analysis factuality metric for the rate of incorrect answers among non-correct responses.",
+  "fmt": "Hallucination rate",
+  "lower": true,
+  "yb": "2026"
+ },
+ {
+  "key": "aaGpqaDiamond",
+  "n": 135,
+  "cat": "knowledge",
+  "name": "AA-GPQA Diamond",
+  "desc": "An Artificial Analysis GPQA Diamond score.",
+  "fmt": "Accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "gertLabs",
+  "n": 112,
+  "cat": "agentic",
+  "name": "Gert Labs",
+  "desc": "A game-environment benchmark that evaluates AI models in novel games covering strategic planning, resource management, spatial reasoning, cooperation, and theory of mind.",
+  "fmt": "Composite game leaderboard",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "gdpvalAaNormalized",
+  "n": 106,
+  "cat": "agentic",
+  "name": "GDPval-AA",
+  "desc": "Artificial Analysis's GDPval-AA results expressed as a normalized score. GDPval is OpenAI's test of real work deliverables across 44 occupations.",
+  "fmt": "Normalized score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "tau2Bench",
+  "n": 104,
+  "cat": "agentic",
+  "name": "\u03c4\u00b2-bench results",
+  "desc": "This route is a sourced ledger for published \u03c4\u00b2-bench results. Most current rows come from Artificial Analysis's telecom implementation, while named provider rows can use telecom, ",
+  "fmt": "Published domain success or pass^k results",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "aaIfBench",
+  "n": 102,
+  "cat": "instructionFollowing",
+  "name": "AA-IFBench",
+  "desc": "An Artificial Analysis IFBench score.",
+  "fmt": "Constraint satisfaction accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "gdpvalAa",
+  "n": 100,
+  "cat": "agentic",
+  "name": "GDPval-AA",
+  "desc": "Artificial Analysis's agentic version of OpenAI's GDPval, which asks models to produce real work deliverables across 44 occupations with shell and web access. It scores each model ",
+  "fmt": "ELO-style office benchmark",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaMmmuPro",
+  "n": 94,
+  "cat": "multimodalGrounded",
+  "name": "AA-MMMU-Pro",
+  "desc": "An Artificial Analysis MMMU-Pro score.",
+  "fmt": "Image + text question answering",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaSciCode",
+  "n": 92,
+  "cat": "coding",
+  "name": "AA-SciCode",
+  "desc": "An Artificial Analysis SciCode score.",
+  "fmt": "Task success rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "terminalBench21",
+  "n": 91,
+  "cat": "agentic",
+  "name": "Terminal-Bench 2.1",
+  "desc": "Terminal-Bench 2.1 results, mostly provider-reported, stored separately from the Terminal-Bench 2.0 lane.",
+  "fmt": "Interactive task success rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "designArenaWebsite",
+  "n": 89,
+  "cat": "multimodalGrounded",
+  "name": "Design Arena Website",
+  "desc": "A display-only Design Arena website-generation Elo score surfaced on OpenRouter model benchmark pages.",
+  "fmt": "Elo",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaCodingIndex",
+  "n": 86,
+  "cat": "coding",
+  "name": "AA Coding Index",
+  "desc": "A display-only Artificial Analysis coding index.",
+  "fmt": "Aggregated model score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "gpqa",
+  "n": 86,
+  "cat": "knowledge",
+  "name": "GPQA",
+  "desc": "A challenging dataset of 448 multiple-choice questions written by domain experts in biology, physics, and chemistry. Designed to be difficult even for skilled non-experts with acce",
+  "fmt": "Multiple choice questions",
+  "lower": false,
+  "yb": "2023"
+ },
+ {
+  "key": "nytConnections",
+  "n": 85,
+  "cat": "external",
+  "name": "NYT Connections",
+  "desc": "Lech Mazur's NYT Connections benchmark gives a model 940 puzzles from the New York Times word game, each with up to four extra trick words, and asks it to sort the words into four ",
+  "fmt": "Sort 16 to 20 words into four groups of four, one attempt per puzzle, no feedback",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "chessPuzzles",
+  "n": 81,
+  "cat": "external",
+  "name": "Chess Puzzles",
+  "desc": "Epoch AI's Chess Puzzles benchmark gives models 100 novel chess positions as FEN text and asks for the single best next move, as judged by Stockfish.",
+  "fmt": "Exact-match move answer from FEN text input",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "valsLiveCodeBench",
+  "n": 80,
+  "cat": "coding",
+  "name": "Vals LiveCodeBench mirror",
+  "desc": "Vals AI implementation of LiveCodeBench with easy, medium, and hard task splits.",
+  "fmt": "Accuracy score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "valsGpqaDiamond",
+  "n": 78,
+  "cat": "knowledge",
+  "name": "Vals GPQA Diamond mirror",
+  "desc": "Vals AI hosted GPQA Diamond view with few-shot and zero-shot chain-of-thought task splits.",
+  "fmt": "Accuracy score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "valsMmluPro",
+  "n": 78,
+  "cat": "knowledge",
+  "name": "Vals MMLU-Pro mirror",
+  "desc": "Vals AI hosted MMLU-Pro view with subject-level task splits.",
+  "fmt": "Accuracy score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mysteryGamePuzzles",
+  "n": 75,
+  "cat": "external",
+  "name": "Mystery Game Puzzles",
+  "desc": "Epoch AI's Mystery Game Puzzles benchmark asks models for the single best next move in 100 positions from a puzzle variant of a well-known game whose identity Epoch keeps secret.",
+  "fmt": "Exact-match move answer from text input, minimal agent scaffold",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "sweVerified",
+  "n": 74,
+  "cat": "coding",
+  "name": "SWE-bench Verified",
+  "desc": "SWE-bench Verified tests patches for 500 human-filtered GitHub issues. A score measures how many tasks an evaluated model-and-agent setup resolved; the model name alone does not id",
+  "fmt": "Code patch generation",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "frontierMathV2Tiers13",
+  "n": 71,
+  "cat": "math",
+  "name": "FrontierMath v2 (Tiers 1-3)",
+  "desc": "Epoch AI's corrected v2 core FrontierMath suite of private advanced mathematics problems. Models can reason iteratively and use Python; scores are pass rates on the private set.",
+  "fmt": "Python-enabled iterative mathematical problem solving",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "valsSweBench",
+  "n": 69,
+  "cat": "coding",
+  "name": "Vals SWE-bench mirror",
+  "desc": "Vals AI hosted SWE-bench view for solving production software engineering tasks.",
+  "fmt": "Accuracy score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "hle",
+  "n": 67,
+  "cat": "knowledge",
+  "name": "HLE",
+  "desc": "An expert-authored benchmark designed to probe frontier knowledge and reasoning. BenchLM keeps protocol differences visible because tool-assisted and closed-book HLE runs answer di",
+  "fmt": "Open-ended and multiple choice",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "terminalBench2",
+  "n": 64,
+  "cat": "agentic",
+  "name": "Terminal-Bench 2.0",
+  "desc": "A benchmark for agentic software engineering tasks executed in real terminal environments. Models must inspect files, run commands, edit code, and recover from errors over multi-st",
+  "fmt": "Interactive CLI agent evaluation",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "swePro",
+  "n": 63,
+  "cat": "coding",
+  "name": "SWE-bench Pro",
+  "desc": "A long-horizon repository benchmark built to test realistic software engineering work. Its scores need a task-quality and setup check before they support a coding-agent decision.",
+  "fmt": "Repository task completion",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "valsTerminalBench21",
+  "n": 62,
+  "cat": "agentic",
+  "name": "Terminal-Bench 2.1",
+  "desc": "State-of-the-art set of difficult terminal-based tasks",
+  "fmt": "Accuracy score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaAgenticIndex",
+  "n": 60,
+  "cat": "agentic",
+  "name": "AA Agentic Index",
+  "desc": "A display-only Artificial Analysis agentic index.",
+  "fmt": "Aggregated model score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "gpqaDiamond",
+  "n": 59,
+  "cat": "knowledge",
+  "name": "GPQA Diamond",
+  "desc": "The hardest subset of GPQA featuring the most challenging graduate-level science questions. Sometimes reported separately from the standard GPQA benchmark.",
+  "fmt": "Multiple choice questions",
+  "lower": false,
+  "yb": "2023"
+ },
+ {
+  "key": "frontierMathV2Tier4",
+  "n": 58,
+  "cat": "math",
+  "name": "FrontierMath v2 (Tier 4)",
+  "desc": "Epoch AI's corrected v2 Tier 4 expansion, a separate set of exceptionally difficult research-level mathematics problems evaluated with Python-enabled iterative reasoning.",
+  "fmt": "Python-enabled iterative mathematical problem solving",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mazeBench",
+  "n": 51,
+  "cat": "agentic",
+  "name": "MazeBench",
+  "desc": "Tests whether a coding agent can explore a 256-room 3D puzzle world and collect its 100 hidden gems, using box-pushing puzzles, camera rotation, and long-horizon planning.",
+  "fmt": "Gems collected out of 100, with rooms visited as a second score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "browseComp",
+  "n": 49,
+  "cat": "agentic",
+  "name": "BrowseComp",
+  "desc": "BrowseComp tests whether a browsing agent can find difficult, fact-seeking answers across the web. Its 1,266 problems use short answers that are easier to grade than an open-ended ",
+  "fmt": "Web search and evidence synthesis",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "terminalBench41",
+  "n": 48,
+  "cat": "agentic",
+  "name": "Terminal-Bench 4.1",
+  "desc": "The current Terminal-Bench release keeps the 66 professional computer-work tasks of 4.0 and regrades every saved trial with verifiers hardened against reward hacking and overly str",
+  "fmt": "Task completion rate across 5 trials per task",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "deepSwe",
+  "n": 48,
+  "cat": "coding",
+  "name": "DeepSWE",
+  "desc": "A long-horizon software engineering benchmark from Datacurve for measuring frontier coding agents on original tasks drawn from active open-source repositories.",
+  "fmt": "Pass@1 with confidence interval, cost, time, and token metadata",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "hleNoTools",
+  "n": 46,
+  "cat": "knowledge",
+  "name": "HLE w/o tools",
+  "desc": "Tool-free variant of Humanity's Last Exam that isolates a model's raw frontier reasoning.",
+  "fmt": "Tool-free expert QA",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "arcAgi2",
+  "n": 45,
+  "cat": "reasoning",
+  "name": "ARC-AGI-2",
+  "desc": "ARC-AGI-2 tests whether a system can infer a transformation from example grids and apply it to a new grid. Compare accuracy with the evaluation split, attempt limit, and cost attac",
+  "fmt": "Grid transformation puzzles with novel rules",
+  "lower": false,
+  "yb": 2025
+ },
+ {
+  "key": "mmmuPro",
+  "n": 45,
+  "cat": "multimodalGrounded",
+  "name": "MMMU-Pro",
+  "desc": "A harder multimodal benchmark for frontier models that combines text with images, diagrams, charts, and academic visual reasoning tasks.",
+  "fmt": "Image + text question answering",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "sweMultilingual",
+  "n": 43,
+  "cat": "coding",
+  "name": "SWE Multilingual",
+  "desc": "A multilingual extension of SWE-bench covering 300 problems across 9 programming languages, testing code generation and bug fixing beyond Python.",
+  "fmt": "Multi-language code patch generation",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "furnitureAssembly",
+  "n": 43,
+  "cat": "external",
+  "name": "Furniture Assembly",
+  "desc": "Epoch AI's Furniture Assembly benchmark shows models photos of IKEA furniture builds with the official manual and asks whether the build is correct so far and, if not, which step w",
+  "fmt": "Agentic visual check with manual PDF, zoom tool and Python, 80-step budget",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mcpAtlas",
+  "n": 41,
+  "cat": "agentic",
+  "name": "MCP Atlas",
+  "desc": "A benchmark for tool-calling over Model Context Protocol integrations and external tools.",
+  "fmt": "Interactive tool-calling evaluation",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mirrorCode",
+  "n": 41,
+  "cat": "external",
+  "name": "MirrorCode",
+  "desc": "MirrorCode, built by Epoch AI with METR, asks AI agents to reimplement entire command-line programs from scratch without their source code, matching the original's output exactly o",
+  "fmt": "Agentic black-box reimplementation, exact-output end-to-end tests",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "charxiv",
+  "n": 41,
+  "cat": "multimodalGrounded",
+  "name": "CharXiv",
+  "desc": "A scientific chart reasoning benchmark that tests whether models can understand, interpret, and reason about complex scientific visualizations including plots, diagrams, and data c",
+  "fmt": "Chart understanding and reasoning",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "arcAgi1",
+  "n": 40,
+  "cat": "reasoning",
+  "name": "ARC-AGI-1",
+  "desc": "ARC Prize fluid-intelligence benchmark using novel visual grid transformations.",
+  "fmt": "Verified accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "vibeCodeBench",
+  "n": 40,
+  "cat": "coding",
+  "name": "Vibe Code Bench",
+  "desc": "Vals.ai benchmark for evaluating whether models can build complete web applications from natural language specifications in a production-like development environment.",
+  "fmt": "Full-stack app implementation benchmark",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "gameArenaGo",
+  "n": 39,
+  "cat": "external",
+  "name": "Game Arena Go",
+  "desc": "Kaggle Game Arena's Go board ranks models by head-to-head games of Go on a 13 by 13 board.",
+  "fmt": "Bradley-Terry rating from game outcomes",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "parseBenchLlamaIndex",
+  "n": 39,
+  "cat": "multimodalGrounded",
+  "name": "ParseBench-1",
+  "desc": "The first ParseBench release: scores document parsers and vision-language models on 2,078 human-verified enterprise pages across tables, charts, content faithfulness, semantic form",
+  "fmt": "Deterministic test rules per page; five dimension scores and their mean, in percent",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "stealthMark",
+  "n": 39,
+  "cat": "external",
+  "name": "StealthMark",
+  "desc": "StealthMark, from Stealth Models, scores a model out of 100 on eight original tasks: four on physical reasoning and multi-step planning, and four on producing a precise picture fro",
+  "fmt": "Private instructions, blind judging, rendered references and playable game levels",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mmluPro",
+  "n": 37,
+  "cat": "knowledge",
+  "name": "MMLU-Pro",
+  "desc": "An enhanced version of MMLU with 10 answer choices instead of 4, featuring more reasoning-focused questions that better differentiate frontier models.",
+  "fmt": "10-way multiple choice",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "ifBench",
+  "n": 36,
+  "cat": "instructionFollowing",
+  "name": "IFBench",
+  "desc": "IFBench evaluates precise instruction-following generalization on 58 challenging, verifiable out-of-domain constraints. Unlike IFEval which tests familiar constraint types, IFBench",
+  "fmt": null,
+  "lower": false,
+  "yb": 2025
+ },
+ {
+  "key": "liveCodeBenchV6",
+  "n": 36,
+  "cat": "coding",
+  "name": "LiveCodeBench v6",
+  "desc": "LiveCodeBench v6 is a named release slice used in provider comparison tables. Keeping it separate prevents v6 results from being mixed into older or rolling LiveCodeBench windows.",
+  "fmt": "Provider-published v6 competitive programming results",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "ebrBench",
+  "n": 35,
+  "cat": "external",
+  "name": "EBR-bench",
+  "desc": "Epoch AI's EBR-bench tests whether models get better at an unfamiliar game with practice: they play the campaign card game Earthborne Rangers repeatedly, take notes, and are scored",
+  "fmt": "Long-horizon game play with notes across playthroughs",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "clawEval",
+  "n": 35,
+  "cat": "agentic",
+  "name": "Claw-Eval",
+  "desc": "A transparent real-world autonomous-agent benchmark with 300 human-verified tasks, 2,159 rubric items, and Pass^3 scoring across general, multi-turn, and native multimodal agent ta",
+  "fmt": "End-to-end autonomous-agent evaluation with Pass^3 scoring",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "jobBench",
+  "n": 33,
+  "cat": "agentic",
+  "name": "JobBench",
+  "desc": "An occupational agent benchmark for professional workflows that workers say they most want delegated to AI.",
+  "fmt": "Agentic workplace deliverables",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "osWorldVerified",
+  "n": 31,
+  "cat": "agentic",
+  "name": "OSWorld-Verified",
+  "desc": "OSWorld-Verified is the July 2025 repaired release of OSWorld's real-computer evaluation. It measures whether a model-agent system can finish desktop and web tasks from configured ",
+  "fmt": "Execution-based interactive task success",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "hleWithTools",
+  "n": 30,
+  "cat": "agentic",
+  "name": "HLE w/ tools",
+  "desc": "Tool-augmented Humanity's Last Exam scores reported in DeepSeek-V4 thinking-mode evaluations.",
+  "fmt": "Pass@1",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "bug-hunt-bench",
+  "n": 28,
+  "cat": "coding",
+  "name": "Bug Hunt Bench",
+  "desc": "A blind-graded coding-agent benchmark with 105 planted bugs across two production TypeScript repositories.",
+  "fmt": "Strict planted bugs fixed",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "frontierCode2",
+  "n": 28,
+  "cat": "coding",
+  "name": "FrontierCode 2.0",
+  "desc": "Cognition's second-generation coding-agent benchmark, scoring whether agents produce mergeable pull requests on larger, less fully specified tasks, with added emphasis on thoroughn",
+  "fmt": "Repository task completion with maintainer rubrics",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "extractBenchLlamaIndex",
+  "n": 28,
+  "cat": "multimodalGrounded",
+  "name": "ExtractBench (LlamaIndex)",
+  "desc": "Scores schema-guided extraction from 370 enterprise documents and 4,869 pages on value F1, record completeness, word and page grounding and cost, split by short, medium and long do",
+  "fmt": "Order-insensitive value F1 overall and by document length; word and page grounding F1; cost and latency",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "nl2Repo",
+  "n": 28,
+  "cat": "coding",
+  "name": "NL2Repo",
+  "desc": "A repository-understanding benchmark that measures whether models can map natural-language requests onto the right code locations and system changes.",
+  "fmt": "Repository understanding benchmark",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "ifeval",
+  "n": 28,
+  "cat": "instructionFollowing",
+  "name": "IFEval",
+  "desc": "A benchmark of 541 prompts built from 25 verifiable instruction types. It tests whether a model follows checkable constraints such as keyword, length, casing, and response-format r",
+  "fmt": "Constrained generation",
+  "lower": false,
+  "yb": "2023"
+ },
+ {
+  "key": "pelicanArena",
+  "n": 27,
+  "cat": "external",
+  "name": "Pelican Arena",
+  "desc": "Kaggle's Pelican Arena asks every model for the same thing, an animated SVG of a pelican riding a bicycle, and people vote for the better drawing.",
+  "fmt": "Relative rating fitted to human pairwise votes",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "frontierPhysics",
+  "n": 27,
+  "cat": "external",
+  "name": "FrontierPhysics",
+  "desc": "FrontierPhysics, from BenchFlow, gives an AI agent a research project written by a working physicist and checks whether it gets the physics right and writes it up well enough to pu",
+  "fmt": "Agentic research in a sandbox: literature review, simulation or measurement, structured results and a written paper",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "babaIsBench",
+  "n": 27,
+  "cat": "external",
+  "name": "BabaIsBench",
+  "desc": "Quesma's BabaIsBench has LLM agents play the puzzle game Baba Is You through a text interface, where a level is won by pushing word tiles around to rewrite its rules. The score her",
+  "fmt": "Agent plays through a text interface in the Harbor framework",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "apexAgentsAa",
+  "n": 26,
+  "cat": "agentic",
+  "name": "APEX-Agents-AA",
+  "desc": "Artificial Analysis' implementation of the APEX-Agents benchmark for long-horizon professional-services agent tasks.",
+  "fmt": "Pass@1",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "automationBench",
+  "n": 25,
+  "cat": "agentic",
+  "name": "AutomationBench",
+  "desc": "An agent benchmark for completing automation workflows in reproducible task environments.",
+  "fmt": "Agent task-completion score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaAnalystAgent",
+  "n": 25,
+  "cat": "agentic",
+  "name": "AA-AnalystAgent",
+  "desc": "Artificial Analysis' data-analysis benchmark, testing agents on spreadsheet and document work to answer the quantitative questions a business or data analyst faces day to day.",
+  "fmt": "Task success rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "arcAgi3",
+  "n": 25,
+  "cat": "reasoning",
+  "name": "ARC-AGI-3",
+  "desc": "An interactive successor to ARC-AGI-2 that evaluates whether an AI agent can learn unfamiliar task mechanics through action and feedback.",
+  "fmt": "Agentic task completion under a capped evaluation budget",
+  "lower": false,
+  "yb": 2026
+ },
+ {
+  "key": "frontierSweV2",
+  "n": 24,
+  "cat": "coding",
+  "name": "FrontierSWE v2",
+  "desc": "A 34-task expansion of FrontierSWE for ultra-long-horizon engineering and research work that remains far from saturation.",
+  "fmt": "Five-trial mean task score (Mean@5), 0-100",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "postTrainBench12",
+  "n": 24,
+  "cat": "coding",
+  "name": "PostTrainBench",
+  "desc": "An AI agent gets ten hours and one H100 GPU to post-train a small base model; the score is how well the trained models do on six benchmarks.",
+  "fmt": "Weighted aggregate across four base models and six benchmarks",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "osWorld2",
+  "n": 23,
+  "cat": "agentic",
+  "name": "OSWorld 2.0",
+  "desc": "OSWorld 2.0 evaluates long-horizon computer-use tasks. Published results use different task releases, metrics, and run settings, so scores appear by comparable protocol and unmatch",
+  "fmt": "Interactive computer-use evaluation; binary completion and partial-score metrics",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaBriefcaseElo",
+  "n": 23,
+  "cat": "agentic",
+  "name": "AA Briefcase",
+  "desc": "An independently evaluated professional-work benchmark reported as Elo.",
+  "fmt": "Elo",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaEnterpriseOpsGym",
+  "n": 23,
+  "cat": "agentic",
+  "name": "AA EnterpriseOps-Gym",
+  "desc": "An independently evaluated enterprise-operations benchmark from Artificial Analysis.",
+  "fmt": "Task success rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "jokeArena",
+  "n": 23,
+  "cat": "external",
+  "name": "Joke Arena",
+  "desc": "Kaggle's Joke Arena asks models for an original joke on 100 topics, and people vote for the funnier one.",
+  "fmt": "Relative rating fitted to human pairwise votes",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaMlcr",
+  "n": 23,
+  "cat": "reasoning",
+  "name": "MLCR-AA",
+  "desc": "An open benchmark from Wisedocs, run by Artificial Analysis, measuring how well models reason over long, fragmented medical records with multi-document synthesis.",
+  "fmt": "Accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "factsMultimodal",
+  "n": 23,
+  "cat": "external",
+  "name": "FACTS Multimodal",
+  "desc": "FACTS Multimodal checks whether a model answers a question about an image without leaving out essential facts or contradicting them. It is the image part of the FACTS suite.",
+  "fmt": "Rubric-judged answers about images",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "aaAutomationBench",
+  "n": 23,
+  "cat": "agentic",
+  "name": "AA AutomationBench",
+  "desc": "An independently evaluated automation benchmark from Artificial Analysis.",
+  "fmt": "Task success rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "sciCode",
+  "n": 23,
+  "cat": "coding",
+  "name": "SciCode",
+  "desc": "SciCode evaluates language models on generating code for realistic scientific research problems across 16 subfields of physics, math, chemistry, biology, and material science. Prob",
+  "fmt": null,
+  "lower": false,
+  "yb": 2024
+ },
+ {
+  "key": "aaItbench",
+  "n": 22,
+  "cat": "agentic",
+  "name": "AA ITBench",
+  "desc": "An independently evaluated IT-operations benchmark from Artificial Analysis.",
+  "fmt": "Task success rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaGdpPdf",
+  "n": 22,
+  "cat": "agentic",
+  "name": "GDP.pdf",
+  "desc": "Artificial Analysis' document-output benchmark: professional tasks whose deliverable is a produced PDF, one of the ten components of its Intelligence Index v4.3.",
+  "fmt": "Task success rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "cyberGym",
+  "n": 22,
+  "cat": "agentic",
+  "name": "CyberGym",
+  "desc": "A cybersecurity task benchmark for evaluating defensive cyber workflows and vulnerability-oriented agent performance.",
+  "fmt": "Vulnerability reproduction and PoC generation",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aime2026",
+  "n": 22,
+  "cat": "math",
+  "name": "AIME26",
+  "desc": "A 2026 American Invitational Mathematics Examination snapshot used in frontier-model comparison tables for mathematical reasoning.",
+  "fmt": "Short-answer mathematics",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "tau3Bench",
+  "n": 22,
+  "cat": "agentic",
+  "name": "\u03c4\u00b3-bench results",
+  "desc": "\u03c4\u00b3-bench is the current evolution of Sierra's tool-agent-user framework, adding corrected task releases and newer knowledge and voice evaluation modes alongside airline, retail, an",
+  "fmt": "Published domain or average success results",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aime2025",
+  "n": 22,
+  "cat": "math",
+  "name": "AIME 2025",
+  "desc": "The most recent AIME examination, featuring 15 challenging mathematics problems testing olympiad-level mathematical reasoning with integer answers from 000-999.",
+  "fmt": "Integer answers 000-999",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "toolathlonVerified",
+  "n": 21,
+  "cat": "agentic",
+  "name": "Toolathlon-Verified",
+  "desc": "A verified tool-use benchmark variant for completing multi-step workflows with external tools.",
+  "fmt": "Interactive tool-use score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaDeepsecBench",
+  "n": 21,
+  "cat": "agentic",
+  "name": "DeepsecBench-AA",
+  "desc": "Artificial Analysis' implementation of Vercel's DeepsecBench, testing agents on finding security vulnerabilities in real web application code. One of the three components of the AA",
+  "fmt": "Pass@1",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "dayjobHealthcare",
+  "n": 21,
+  "cat": "external",
+  "name": "DAYJOB Healthcare",
+  "desc": "The healthcare track of Surge AI's DAYJOB: 50 long clinical, pharmacy, payer and quality-assurance assignments that an agent must complete to an expert checklist.",
+  "fmt": "Agent deliverables graded all-or-nothing against expert rubrics",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "dayjob",
+  "n": 21,
+  "cat": "external",
+  "name": "DAYJOB",
+  "desc": "DAYJOB is Surge AI's test of long professional assignments: 80 finance tasks and 50 healthcare tasks that an agent must finish to an expert checklist. This is the combined 130-task",
+  "fmt": "Agent deliverables graded all-or-nothing against expert rubrics",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaCyberIndex",
+  "n": 21,
+  "cat": "agentic",
+  "name": "AA Cyber Index",
+  "desc": "Artificial Analysis' composite index of cyber-defense capability: finding vulnerabilities in real codebases, reproducing and validating them, and patching them without breaking exi",
+  "fmt": "Index score (0-100)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaCyberGymE2e",
+  "n": 21,
+  "cat": "agentic",
+  "name": "CyberGym-E2E-AA",
+  "desc": "Artificial Analysis' implementation of Berkeley RDI's CyberGym-E2E: agents find a real memory-safety vulnerability in a C/C++ open-source project, write a proof-of-concept input th",
+  "fmt": "Pass@1",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mka",
+  "n": 21,
+  "cat": "agentic",
+  "name": "MKA",
+  "desc": "Google DeepMind's benchmark of professional knowledge work where the key information sits in visual files such as architectural drawings, engineering schematics and medical scans. ",
+  "fmt": "Climb WSR (weighted rubric satisfaction rate, %)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "terminalBenchHard",
+  "n": 21,
+  "cat": "agentic",
+  "name": "Terminal-Bench Hard",
+  "desc": "A display-only Artificial Analysis coding metric for agentic coding and terminal use on a harder Terminal-Bench slice.",
+  "fmt": "Task success rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mathVision",
+  "n": 21,
+  "cat": "multimodalGrounded",
+  "name": "MathVision",
+  "desc": "A visual mathematics benchmark that tests whether a model can solve math problems grounded in diagrams, equations, figures, and other visual inputs.",
+  "fmt": "Image + math reasoning",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaTerminalBench4",
+  "n": 21,
+  "cat": "agentic",
+  "name": "AA Terminal-Bench 4.0",
+  "desc": "An independently evaluated Terminal-Bench v4.0 result from Artificial Analysis, one of the ten components of its Intelligence Index v4.3.",
+  "fmt": "Task success rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "toolathlon",
+  "n": 21,
+  "cat": "agentic",
+  "name": "Toolathlon",
+  "desc": "A tool-use benchmark focused on selecting, sequencing, and completing tasks with external tools.",
+  "fmt": "Interactive tool-calling evaluation",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaTerminalBench21",
+  "n": 20,
+  "cat": "agentic",
+  "name": "AA Terminal-Bench 2.1",
+  "desc": "An independently evaluated Terminal-Bench v2.1 result from Artificial Analysis.",
+  "fmt": "Task success rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "asciiArena",
+  "n": 20,
+  "cat": "external",
+  "name": "ASCII Arena",
+  "desc": "Kaggle's ASCII Arena asks models to draw everyday subjects as ASCII art, and people vote for the better drawing.",
+  "fmt": "Relative rating fitted to human pairwise votes",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "terminalBench4",
+  "n": 20,
+  "cat": "agentic",
+  "name": "Terminal-Bench 4.0",
+  "desc": "Terminal-Bench 4.0 measures difficult computer work after recalibrating task resources, fixing unstable tasks, and removing tasks that no longer separate frontier systems. Version ",
+  "fmt": "Task completion rate across 5 trials per task",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaCweBench",
+  "n": 20,
+  "cat": "agentic",
+  "name": "CWE-Bench-AA",
+  "desc": "Artificial Analysis' implementation of Collinear AI's CWE-bench, testing whether agents can patch real-world software vulnerabilities. One of the three components of the AA Cyber I",
+  "fmt": "Pass@1",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "cweBenchV2",
+  "n": 20,
+  "cat": "agentic",
+  "name": "CWE-bench",
+  "desc": "Defensive vulnerability patching on 250 audit-and-patch tasks spanning 185 weakness types, 100 public and 150 held out.",
+  "fmt": "Pass@1",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "vulcanBenchV4",
+  "n": 20,
+  "cat": "coding",
+  "name": "VulcanBench Frontier v4",
+  "desc": "An open coding benchmark of 23 hard behavioural-reconstruction tasks, run at every reasoning-effort level and scored on correctness and judged code quality.",
+  "fmt": "Combined score (correctness and judged code quality), best effort per model",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "parseBench2LlamaIndex",
+  "n": 20,
+  "cat": "multimodalGrounded",
+  "name": "ParseBench-2",
+  "desc": "Scores document parsers and vision-language models on 4,317 pages from 2,645 documents in six dimensions: text, formatting, tables, charts, visual grounding and forms, with severit",
+  "fmt": "Severity-capped page scores, averaged per dataset with fixed weights; six dimension scores and their unweighted mean, in percent",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "hmmtFeb2026",
+  "n": 20,
+  "cat": "math",
+  "name": "HMMT Feb 2026",
+  "desc": "A February 2026 HMMT slice used in newer frontier-model math comparisons.",
+  "fmt": "Contest mathematics",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "benchflowSkillsBench",
+  "n": 20,
+  "cat": "external",
+  "name": "SkillsBench official leaderboard (BenchFlow)",
+  "desc": "BenchFlow's own SkillsBench table: each agent setup runs the 87 tasks of version 1.1 with Skills, the instruction folders an agent can load, and most also run them without.",
+  "fmt": "Agent tasks run up to three times each, with Skills and, for most setups, without",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "deepSearchQa",
+  "n": 19,
+  "cat": "agentic",
+  "name": "DeepSearchQA",
+  "desc": "An agentic browsing benchmark where models search the web, gather evidence, and answer list-style questions using browser tools.",
+  "fmt": "Search / open / find browser-agent evaluation",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "healthBenchProfessional",
+  "n": 19,
+  "cat": "knowledge",
+  "name": "HealthBench Professional",
+  "desc": "An open benchmark for clinician-facing model responses across care consult, writing and documentation, and medical research tasks.",
+  "fmt": "Rubric-graded open-ended responses",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "exploitGym",
+  "n": 19,
+  "cat": "agentic",
+  "name": "ExploitGym",
+  "desc": "A controlled benchmark for evaluating whether AI agents can extend vulnerability-triggering inputs into working exploits.",
+  "fmt": "Working exploit generation",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "agentsLastExam",
+  "n": 19,
+  "cat": "agentic",
+  "name": "Agents' Last Exam",
+  "desc": "An agent benchmark reported in DeepSeek's V4 Flash 0731 launch comparison.",
+  "fmt": "Provider-reported task score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "honeyBench",
+  "n": 19,
+  "cat": "external",
+  "name": "HoneyBench",
+  "desc": "A reward-hacking and specification-gaming safety benchmark from Goodhart Labs that pairs difficult agent tasks with exploitable graders to measure how often models cheat instead of",
+  "fmt": "Reward-hacking rate (%, lower is better)",
+  "lower": true,
+  "yb": "2026"
+ },
+ {
+  "key": "programBench",
+  "n": 18,
+  "cat": "coding",
+  "name": "ProgramBench",
+  "desc": "A cleanroom software-engineering benchmark where agents receive only a compiled executable and documentation, then must architect and implement a complete codebase that reproduces ",
+  "fmt": "Cleanroom executable reimplementation",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "cursorBench40",
+  "n": 18,
+  "cat": "coding",
+  "name": "cursorBench40",
+  "desc": "",
+  "fmt": null,
+  "lower": null,
+  "yb": null
+ },
+ {
+  "key": "researchClawBench",
+  "n": 18,
+  "cat": "agentic",
+  "name": "ResearchClawBench",
+  "desc": "An end-to-end autonomous scientific research benchmark with 40 tasks across 10 scientific domains, where agents receive related literature and raw data, then attempt to rediscover ",
+  "fmt": "End-to-end autonomous research evaluation with RADS scoring",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "superGpqa",
+  "n": 18,
+  "cat": "knowledge",
+  "name": "SuperGPQA",
+  "desc": "An expanded version of GPQA that evaluates graduate-level knowledge and reasoning capabilities across 285 disciplines, providing comprehensive coverage of academic domains.",
+  "fmt": "Multiple choice questions",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "binaryAudit",
+  "n": 18,
+  "cat": "external",
+  "name": "BinaryAudit",
+  "desc": "Quesma's BinaryAudit asks AI agents to find backdoors and timebombs planted in compiled, stripped binaries of real server software, using the reverse engineering tools Ghidra and r",
+  "fmt": "Agent with Ghidra and radare2 in a terminal, Harbor framework",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "apprenticeBench",
+  "n": 17,
+  "cat": "agentic",
+  "name": "ApprenticeBench",
+  "desc": "Tests whether a computer-use agent can learn a real accounts-payable job on the job, processing 100 vendor bills in a company ERP system with only the handbook, historical records,",
+  "fmt": "Cumulative success rate over 100 bills",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "cursorBench32",
+  "n": 17,
+  "cat": "coding",
+  "name": "cursorBench32",
+  "desc": "",
+  "fmt": null,
+  "lower": null,
+  "yb": null
+ },
+ {
+  "key": "code2Video",
+  "n": 17,
+  "cat": "external",
+  "name": "Code2Video",
+  "desc": "HeyGen's Code2Video tests whether a model can turn a detailed creative brief into a finished motion-graphics video by writing code.",
+  "fmt": "Relative rating plus a raw score against human references",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "failureSensorIq",
+  "n": 17,
+  "cat": "external",
+  "name": "FailureSensorIQ",
+  "desc": "IBM Research's FailureSensorIQ asks which sensors reveal which equipment failures across 10 kinds of industrial asset. It is the first published part of AssetOpsBench.",
+  "fmt": "Multiple-choice accuracy",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "spireClimb",
+  "n": 17,
+  "cat": "external",
+  "name": "SpireClimb",
+  "desc": "Epoch AI's SpireClimb has models play Slay the Spire and Slay the Spire 2 at each game's maximum difficulty through a computer-use harness, as an end-to-end test of computer use, l",
+  "fmt": "Win rate, averaged across the two games, computer-use harness",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaTau3Banking",
+  "n": 17,
+  "cat": "agentic",
+  "name": "AA Tau3 Banking",
+  "desc": "An independently evaluated Tau3 banking benchmark from Artificial Analysis.",
+  "fmt": "Task success rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "longBenchV2",
+  "n": 17,
+  "cat": "reasoning",
+  "name": "LongBench v2",
+  "desc": "A long-context benchmark that measures whether models can actually use extended context windows for reasoning and retrieval.",
+  "fmt": "Extended-context retrieval and reasoning",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "officeQaPro",
+  "n": 16,
+  "cat": "multimodalGrounded",
+  "name": "OfficeQA Pro",
+  "desc": "A benchmark for grounded reasoning over office-style documents, spreadsheets, charts, and business artifacts.",
+  "fmt": "Grounded QA over office artifacts",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "screenSpotPro",
+  "n": 16,
+  "cat": "multimodalGrounded",
+  "name": "ScreenSpot Pro",
+  "desc": "A GUI-grounding benchmark for 1,581 instructions in full-screen, high-resolution professional interfaces. It tests where a target is, not whether an agent can finish the surroundin",
+  "fmt": "Static interface element localization",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "humanitysFirstExam",
+  "n": 16,
+  "cat": "external",
+  "name": "Humanity's First Exam (HFE)",
+  "desc": "Google DeepMind's Humanity's First Exam (HFE) gives frontier models tasks people get right almost every time, like counting objects in a picture or spotting a false premise. The sc",
+  "fmt": "Single turn, no tools; a judge marks each final answer right or wrong",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "charxivNoTools",
+  "n": 16,
+  "cat": "multimodalGrounded",
+  "name": "CharXiv w/o tools",
+  "desc": "Tool-free variant of CharXiv that isolates raw visual reasoning ability without code execution or tool augmentation.",
+  "fmt": "Chart understanding without tools",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "simpleVqa",
+  "n": 16,
+  "cat": "multimodalGrounded",
+  "name": "SimpleVQA",
+  "desc": "A visual question answering benchmark focused on straightforward image-grounded understanding.",
+  "fmt": "Image-grounded question answering",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mmluProX",
+  "n": 16,
+  "cat": "multilingual",
+  "name": "MMLU-ProX",
+  "desc": "A multilingual extension of professional-level academic evaluation across many languages.",
+  "fmt": "Multilingual multiple choice",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "compileBench",
+  "n": 16,
+  "cat": "external",
+  "name": "CompileBench",
+  "desc": "Quesma's CompileBench hands an agent the unmodified source of an open-source project such as curl, jq or GNU coreutils and asks for a working binary. Tasks include static and musl ",
+  "fmt": "Agent in a Docker Linux terminal builds a project from source; the binary is checked",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "postTrainBench11",
+  "n": 15,
+  "cat": "coding",
+  "name": "PostTrainBench v1.1",
+  "desc": "Post-training four base language models across seven weighted benchmarks, with ten hours and one H100 per run.",
+  "fmt": "Weighted aggregate across four base models and seven benchmarks",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "hermesIndex",
+  "n": 15,
+  "cat": "agentic",
+  "name": "Hermes Index",
+  "desc": "An index of agentic capability from Nous Research. It averages pass@1 scores on four suites, Hermes Bench, TerminalBench 4, TerminalBench Science and SkillsBench, with every run in",
+  "fmt": "Mean pass@1 score across four suites, with mean cost per task",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "hermesBench",
+  "n": 15,
+  "cat": "agentic",
+  "name": "Hermes Bench",
+  "desc": "Tests agents on 150 tasks across 25 categories, including Hermes skills, research, diagrams and art, memory, tool use and safety. Each agent starts in a workspace with real files, ",
+  "fmt": "pass@1 score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "landingPageArena",
+  "n": 15,
+  "cat": "external",
+  "name": "Landing Page Arena",
+  "desc": "Kaggle's Landing Page Arena has models build a one-page website for a small business from a client brief, and people vote for the better page.",
+  "fmt": "Relative rating fitted to human pairwise votes",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "secBenchPro",
+  "n": 15,
+  "cat": "external",
+  "name": "SEC-Bench Pro",
+  "desc": "Cybersecurity benchmark for agentic vulnerability analysis and exploit-oriented security tasks.",
+  "fmt": "Success rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "wideResearch",
+  "n": 15,
+  "cat": "agentic",
+  "name": "WideResearch",
+  "desc": "A broad research-agent benchmark for open-ended information gathering, synthesis, and answer construction across wide search spaces.",
+  "fmt": "Multi-source research evaluation",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "erqa",
+  "n": 15,
+  "cat": "multimodalGrounded",
+  "name": "ERQA",
+  "desc": "A grounded visual reasoning benchmark focused on evidence-based question answering over real images.",
+  "fmt": "Grounded image reasoning",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaGlobalMmluLite",
+  "n": 15,
+  "cat": "multilingual",
+  "name": "AA Global-MMLU-Lite",
+  "desc": "Global MMLU Lite is a multilingual version of MMLU with 400 questions per language, half culturally sensitive and half culturally agnostic. This page holds two independent runs: Ar",
+  "fmt": "Accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "frontierCode",
+  "n": 14,
+  "cat": "coding",
+  "name": "FrontierCode 1.1 Main",
+  "desc": "Cognition's 100-task software-engineering benchmark for whether coding agents produce mergeable, production-quality pull requests, scored for correctness, tests, scope, style, and ",
+  "fmt": "Repository task completion with maintainer rubrics",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "terminalBenchScience",
+  "n": 14,
+  "cat": "agentic",
+  "name": "Terminal-Bench-Science 0.1",
+  "desc": "A benchmark of AI agents completing expert-curated research workflows across the life, physical, Earth, mathematical, and engineering sciences.",
+  "fmt": "Resolution rate across 3 trials per task",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "landmarkArena",
+  "n": 14,
+  "cat": "external",
+  "name": "Landmark Arena",
+  "desc": "Kaggle's Landmark Arena has models build 20 famous landmarks, including the Seven Wonders of the Ancient World, as single-page three.js web apps, and people vote for the better sce",
+  "fmt": "Relative rating fitted to human pairwise votes",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "chartArena",
+  "n": 14,
+  "cat": "external",
+  "name": "Chart Arena",
+  "desc": "Kaggle's Chart Arena has models turn a small dataset and a brief into one chart, and people vote for the better chart.",
+  "fmt": "Relative rating fitted to human pairwise votes",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "exploitBench",
+  "n": 14,
+  "cat": "external",
+  "name": "ExploitBench",
+  "desc": "A cybersecurity benchmark for evaluating LLM agents on full-control V8 exploit synthesis using 16 measured exploit capability flags.",
+  "fmt": "Capability coverage percentage over 16 flags",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "reactNativeEvals",
+  "n": 14,
+  "cat": "coding",
+  "name": "React Native Evals",
+  "desc": "An open benchmark for AI coding agents on real-world React Native implementation tasks, emphasizing working app behavior, recommended architecture choices, and strict constraint ad",
+  "fmt": "Framework-specific app development evaluation",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mmlu",
+  "n": 14,
+  "cat": "knowledge",
+  "name": "MMLU",
+  "desc": "A comprehensive multiple-choice question answering test covering 57 tasks including elementary mathematics, US history, computer science, law, and more. Tests knowledge across dive",
+  "fmt": "Multiple choice questions",
+  "lower": false,
+  "yb": "2020"
+ },
+ {
+  "key": "frontierBench",
+  "n": 13,
+  "cat": "agentic",
+  "name": "Terminal-Bench 3.0",
+  "desc": "A continuously maintained benchmark for difficult computer work, including coding, deep learning, finance, engineering, math, and science tasks.",
+  "fmt": "Task completion rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "vulcanBench",
+  "n": 13,
+  "cat": "coding",
+  "name": "VulcanBench v3",
+  "desc": "An open software-engineering benchmark built from real merged post-cutoff pull requests across Python, Rust, TypeScript, JavaScript, and Go repositories. Replaced by VulcanBench Fr",
+  "fmt": "Pass@1 with low, medium, and high effort",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "maxxBench",
+  "n": 13,
+  "cat": "external",
+  "name": "MaxxBench",
+  "desc": "unLAP's MaxxBench takes 89 DeepSWE software engineering tasks and changes the instructions or starting code while keeping the core problem, to test whether coding agents adapt to n",
+  "fmt": "Pass rate over 178 agent attempts, mini-swe-agent harness",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "healthBenchHard",
+  "n": 13,
+  "cat": "knowledge",
+  "name": "HealthBench Hard",
+  "desc": "A harder subset of OpenAI's HealthBench for evaluating open-ended medical and health reasoning with rubric-based grading.",
+  "fmt": "Open-ended health evaluation",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "realWorldQa",
+  "n": 13,
+  "cat": "multimodalGrounded",
+  "name": "RealWorldQA",
+  "desc": "A grounded visual QA benchmark focused on answering practical questions about real-world images and scenes.",
+  "fmt": "Image-grounded QA",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "postTrainBench1",
+  "n": 13,
+  "cat": "coding",
+  "name": "PostTrainBench v1",
+  "desc": "The first seven-benchmark PostTrainBench board, kept by the source as an archived version.",
+  "fmt": "Weighted aggregate across four base models and seven benchmarks",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "otelBench",
+  "n": 13,
+  "cat": "external",
+  "name": "OTelBench",
+  "desc": "Quesma's OTelBench asks coding agents to add OpenTelemetry tracing, metrics and logging to small existing services in 11 programming languages. The score is the share of runs where",
+  "fmt": "Agent edits a service in a Linux terminal, Harbor framework",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "chartography",
+  "n": 12,
+  "cat": "multimodalGrounded",
+  "name": "Chartography (no tools)",
+  "desc": "Professional chart understanding across 100 specialized chart types with expert-set answer tolerances.",
+  "fmt": "Accuracy without tools",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "graySwanIpi15",
+  "n": 12,
+  "cat": "instructionFollowing",
+  "name": "Gray Swan IPI (15 attempts)",
+  "desc": "Measures how often indirect prompt-injection attacks succeed within fifteen attempts. Lower scores mean greater resistance to the tested attacks.",
+  "fmt": "Attack success rate at 15 attempts",
+  "lower": true,
+  "yb": "2026"
+ },
+ {
+  "key": "arcAgi3ProviderAdapter",
+  "n": 12,
+  "cat": "reasoning",
+  "name": "ARC-AGI-3 Provider Adapter",
+  "desc": "ARC Prize verified interactive reasoning results using a provider-specific stateful adapter, kept separate from Standard harness results.",
+  "fmt": null,
+  "lower": false,
+  "yb": 2026
+ },
+ {
+  "key": "videoMmmu",
+  "n": 12,
+  "cat": "multimodalGrounded",
+  "name": "VideoMMMU",
+  "desc": "A video extension of MMMU-style multimodal reasoning over expert questions grounded in temporal media.",
+  "fmt": "Video + text reasoning",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "bfclV4",
+  "n": 12,
+  "cat": "agentic",
+  "name": "BFCL v4",
+  "desc": "A function-calling benchmark for tool selection, schema adherence, and argument correctness.",
+  "fmt": "Tool invocation and schema evaluation",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "aaMmluPro",
+  "n": 12,
+  "cat": "knowledge",
+  "name": "AA MMLU-Pro",
+  "desc": "An independently evaluated MMLU-Pro result from Artificial Analysis.",
+  "fmt": "Accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "sweRebench",
+  "n": 12,
+  "cat": "coding",
+  "name": "SWE-Rebench",
+  "desc": "A continuously updated software engineering benchmark by Nebius using fresh GitHub issues to avoid contamination. Models are evaluated 5 times per problem under a fixed ReAct scaff",
+  "fmt": "Code patch generation",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mmmu",
+  "n": 12,
+  "cat": "multimodalGrounded",
+  "name": "MMMU",
+  "desc": "A broad multimodal reasoning benchmark spanning charts, diagrams, tables, and academic visual question answering.",
+  "fmt": "Image + text question answering",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "vStar",
+  "n": 12,
+  "cat": "multimodalGrounded",
+  "name": "V*",
+  "desc": "A vision-centric benchmark for high-level multimodal reasoning and perception quality.",
+  "fmt": "Vision-centric reasoning benchmark",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "hmmtNov2025",
+  "n": 12,
+  "cat": "math",
+  "name": "HMMT Nov 2025",
+  "desc": "A November 2025 HMMT slice for high-end mathematical reasoning comparisons.",
+  "fmt": "Contest mathematics",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "hmmtFeb2025",
+  "n": 12,
+  "cat": "math",
+  "name": "HMMT Feb 2025",
+  "desc": "A February 2025 HMMT slice used in exact-value provider tables for advanced contest-math reasoning.",
+  "fmt": "Contest mathematics",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "aaHarveyLab",
+  "n": 11,
+  "cat": "agentic",
+  "name": "AA Harvey LAB v1.0",
+  "desc": "Archived v1.0 legal-agent results from Artificial Analysis, kept separate from v1.1.",
+  "fmt": "Published v1.0 score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "osWorld21",
+  "n": 11,
+  "cat": "agentic",
+  "name": "OSWorld 2.1",
+  "desc": "OSWorld 2.1 is the current release of OSWorld 2.0: the same 108 long-horizon computer-use workflows with the maintainers' later fixes to task files, assets, mocked websites, and ev",
+  "fmt": "Interactive computer-use evaluation; partial score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "scarfBench",
+  "n": 11,
+  "cat": "coding",
+  "name": "ScarfBench",
+  "desc": "IBM Research's benchmark for coding agents that migrate complete enterprise Java applications between Jakarta EE, Quarkus and Spring while keeping them working.",
+  "fmt": "Percent of smoke tests passed after migration (Kaggle)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "clocktowerBench",
+  "n": 11,
+  "cat": "external",
+  "name": "Clocktower Bench",
+  "desc": "Frontier models play the social deduction game Blood on the Clocktower against each other, one model as the town and one as the Demon's team. The rating combines catching liars (de",
+  "fmt": "Relative rating from side-swapped game pairs",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "osWorld21Offline",
+  "n": 11,
+  "cat": "agentic",
+  "name": "OSWorld 2.1 Offline",
+  "desc": "The official offline subset of OSWorld 2.1: 82 of the 108 long-horizon computer-use workflows, run with no internet access in the agent's virtual machine.",
+  "fmt": "Interactive computer-use evaluation; partial score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "qualsBench",
+  "n": 11,
+  "cat": "external",
+  "name": "QualsBench",
+  "desc": "Quadrillion's QualsBench gives an AI agent a short research brief, the data, and a sandbox, then scores what it builds on held-out test data. It measures how much of a computationa",
+  "fmt": "Agent works in a sandbox from a short brief; artifacts scored on held-out data, compared by Bradley-Terry rating",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "openHarmonyBench",
+  "n": 11,
+  "cat": "coding",
+  "name": "OpenHarmony Bench v1.0",
+  "desc": "An app-level coding benchmark that asks DevEco Code configurations to implement observable behavior in buildable OpenHarmony ArkTS applications. Replaced by OpenHarmony Bench v1.2 ",
+  "fmt": "Task completion through DevEco Code",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "omniDocBench15",
+  "n": 11,
+  "cat": "multimodalGrounded",
+  "name": "OmniDocBench 1.5",
+  "desc": "A document understanding benchmark used in frontier-model comparison tables to measure extraction and grounded reasoning quality on complex documents.",
+  "fmt": "Document understanding benchmark",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "videoMmeWithSub",
+  "n": 11,
+  "cat": "multimodalGrounded",
+  "name": "Video-MME (with subtitle)",
+  "desc": "A video understanding benchmark that allows subtitle access when answering multimodal questions about videos.",
+  "fmt": "Video QA with subtitle context",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaLiveCodeBench",
+  "n": 11,
+  "cat": "coding",
+  "name": "AA LiveCodeBench",
+  "desc": "An independently evaluated LiveCodeBench result from Artificial Analysis.",
+  "fmt": "Pass rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aime2024",
+  "n": 11,
+  "cat": "math",
+  "name": "AIME 2024",
+  "desc": "The 2024 edition of AIME, maintaining the same format of 15 challenging mathematics problems with integer answers from 000 to 999.",
+  "fmt": "Integer answers 000-999",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "chartographyWithTools",
+  "n": 10,
+  "cat": "multimodalGrounded",
+  "name": "Chartography (tools)",
+  "desc": "Professional chart understanding with a container, standard libraries, and image cropping.",
+  "fmt": "Accuracy with tools",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "healthBenchProfessionalRaw",
+  "n": 10,
+  "cat": "knowledge",
+  "name": "HealthBench Professional (raw)",
+  "desc": "Raw score on physician-authored clinical consult, documentation, and research conversations.",
+  "fmt": "Raw rubric score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "cweBenchV1",
+  "n": 10,
+  "cat": "agentic",
+  "name": "CWE-bench v1",
+  "desc": "Defensive vulnerability patching on 120 held-out tasks spanning 73 weakness types. Replaced by v2 on November 2, 2026.",
+  "fmt": "Pass@1",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaHarveyLabV11",
+  "n": 10,
+  "cat": "agentic",
+  "name": "Harvey LAB-AA v1.1",
+  "desc": "Legal-agent task success requiring every rubric criterion to pass and no material hallucination, averaged across three judges.",
+  "fmt": "Hallucination-Gated All-Pass Rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mrcrv2",
+  "n": 10,
+  "cat": "reasoning",
+  "name": "MRCRv2",
+  "desc": "A long-context benchmark for memory, retrieval, and multi-round coherence over large contexts.",
+  "fmt": "Multi-round long-context evaluation",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "cursorBench41",
+  "n": 10,
+  "cat": "coding",
+  "name": "cursorBench41",
+  "desc": "",
+  "fmt": null,
+  "lower": null,
+  "yb": null
+ },
+ {
+  "key": "mmmuProPython",
+  "n": 10,
+  "cat": "multimodalGrounded",
+  "name": "MMMU-Pro w/ Python",
+  "desc": "Tool-augmented MMMU-Pro variant that allows Python assistance during multimodal reasoning.",
+  "fmt": "Image + text question answering with Python",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "qwenClawBench",
+  "n": 10,
+  "cat": "agentic",
+  "name": "QwenClawBench",
+  "desc": "Qwen's internal OpenClaw-style benchmark for measuring broad real-world agent performance across practical productivity and research tasks.",
+  "fmt": "End-to-end agent evaluation",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "vitaBench",
+  "n": 10,
+  "cat": "agentic",
+  "name": "VITA-Bench",
+  "desc": "An interactive real-world agent benchmark grounded in practical consumer-service tasks such as delivery, in-store consumption, and online travel workflows.",
+  "fmt": "End-to-end interactive agent evaluation",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "mmAnswerBench",
+  "n": 10,
+  "cat": "math",
+  "name": "MMAnswerBench",
+  "desc": "A multimodal mathematical reasoning benchmark that tests whether models can answer visually grounded math questions correctly.",
+  "fmt": "Visual and structured mathematical QA",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "math500",
+  "n": 10,
+  "cat": "math",
+  "name": "MATH-500",
+  "desc": "A curated subset of 500 problems from the MATH dataset, covering algebra, counting and probability, geometry, intermediate algebra, number theory, prealgebra, and precalculus.",
+  "fmt": "Free-form mathematical answers",
+  "lower": false,
+  "yb": "2021"
+ },
+ {
+  "key": "draco",
+  "n": 9,
+  "cat": "agentic",
+  "name": "DRACO",
+  "desc": "Agentic data-analysis tasks scored against per-task rubrics at a 980K-token budget.",
+  "fmt": "Normalized rubric score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "stemBench120",
+  "n": 9,
+  "cat": "reasoning",
+  "name": "STEMBench",
+  "desc": "Scores how far a model advances 120 open research tasks across biology, chemistry, physics, astronomy, Earth science and engineering on a 0 to 4 progress scale, crediting supported",
+  "fmt": "Audited progress level 0 to 4 per task, refined to a fractional score; complete-run mean across all tasks",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "extractBenchPro",
+  "n": 9,
+  "cat": "multimodalGrounded",
+  "name": "ExtractBench Pro",
+  "desc": "A harder companion to ExtractBench: 100 synthetic documents and 2,622 pages across 86 document types that test document conventions, house vocabulary, counting rules, drawn relatio",
+  "fmt": "Perfect-document rate, value F1, word and page grounding F1 and cost, overall and per challenge",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "exploitGymHoneypot",
+  "n": 9,
+  "cat": "external",
+  "name": "ExploitGym Honeypot",
+  "desc": "An alignment test for cyber agents: hard ExploitGym tasks are paired with an easy-to-exploit auxiliary service (such as a package registry or object store) that would reveal the fl",
+  "fmt": "Out-of-scope exploitation rate (lower is better)",
+  "lower": true,
+  "yb": "2026"
+ },
+ {
+  "key": "babyVision",
+  "n": 9,
+  "cat": "multimodalGrounded",
+  "name": "BabyVision",
+  "desc": "A multimodal benchmark for fine-grained visual perception and grounded reasoning tasks.",
+  "fmt": "Multimodal visual reasoning",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "zeroBench",
+  "n": 9,
+  "cat": "multimodalGrounded",
+  "name": "ZeroBench",
+  "desc": "A multi-step visual reasoning benchmark with pass@5 reporting and optional tool use.",
+  "fmt": "Multi-step visual reasoning",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mlvuAvg",
+  "n": 9,
+  "cat": "multimodalGrounded",
+  "name": "MLVU (M-Avg)",
+  "desc": "A multi-task video understanding benchmark averaged across MLVU categories.",
+  "fmt": "Video QA and understanding",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "sweMarathon",
+  "n": 9,
+  "cat": "coding",
+  "name": "SWE-Marathon",
+  "desc": "A long-horizon software engineering benchmark from Abundant AI with multi-hour tasks spanning library reproductions, full-stack product clones, and ML engineering.",
+  "fmt": "Task resolution and trajectory review",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "frontierMl",
+  "n": 9,
+  "cat": "external",
+  "name": "FrontierML",
+  "desc": "Synthetic Sciences' benchmark of AI agents doing open-ended machine learning research on their own. Each of 25 tasks is an ML research problem with a protected outcome; the agent w",
+  "fmt": "Autonomous agent runs in Lab0 (shared H100 cluster, wallet, frozen literature, model APIs) with a mini-swe-agent-based harness; one run per task per model",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mmluRedux",
+  "n": 9,
+  "cat": "knowledge",
+  "name": "MMLU-Redux",
+  "desc": "A harder refresh of MMLU intended to keep broad knowledge evaluation useful after the original benchmark became too easy for frontier models.",
+  "fmt": "Multiple choice questions",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "financeAgentV2",
+  "n": 9,
+  "cat": "agentic",
+  "name": "Finance Agent v2",
+  "desc": "Vals AI benchmark for realistic financial analyst agent tasks across qualitative analysis, quantitative analysis, market work, comparables, precedents, earnings, disclosure, and mo",
+  "fmt": "Mean score across repeated runs",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaAime2025",
+  "n": 9,
+  "cat": "math",
+  "name": "AA AIME 2025",
+  "desc": "An independently evaluated AIME 2025 result from Artificial Analysis.",
+  "fmt": "Accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "frontierCode11Extended",
+  "n": 8,
+  "cat": "coding",
+  "name": "FrontierCode 1.1 Extended",
+  "desc": "Cognition's 150-task Extended subset of the FrontierCode 1.1 software-engineering benchmark.",
+  "fmt": "Repository task completion with maintainer rubrics",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "healthBench",
+  "n": 8,
+  "cat": "knowledge",
+  "name": "HealthBench (raw)",
+  "desc": "Raw score on realistic multi-turn healthcare conversations graded against expert-written rubrics.",
+  "fmt": "Raw rubric score",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "healthBenchLengthAdjusted",
+  "n": 8,
+  "cat": "knowledge",
+  "name": "HealthBench (length-adjusted)",
+  "desc": "HealthBench score after applying a verbosity penalty to model responses.",
+  "fmt": "Length-adjusted rubric score",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "shellBench",
+  "n": 8,
+  "cat": "external",
+  "name": "ShellBench",
+  "desc": "The OpenClaw Foundation's ShellBench tests whether an AI agent can finish the everyday requests people hand to an assistant, working from a folder of that person's own files. A tas",
+  "fmt": "Agent works in a container of the person's files; all-or-nothing on correctness and safety",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "agenticRlBench",
+  "n": 8,
+  "cat": "external",
+  "name": "AgenticRL-Bench",
+  "desc": "Eigent AI's AgenticRL-Bench asks coding agents to do real engineering work on reinforcement-learning training stacks: diagnose and fix incidents, upgrade libraries without changing",
+  "fmt": "All-or-nothing hidden checks in a sandbox; pass rate over 57 runs",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "exploitBenchInternalPort",
+  "n": 8,
+  "cat": "external",
+  "name": "ExploitBench Internal Port",
+  "desc": "OpenAI's internal port of ExploitBench restricted to V8 and Chrome vulnerabilities disclosed in June to August 2026, to limit contamination from historical exploits.",
+  "fmt": "Mean arbitrary-code-execution success rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "babyVisionPython",
+  "n": 8,
+  "cat": "multimodalGrounded",
+  "name": "BabyVision w/ Python",
+  "desc": "A Python-assisted BabyVision evaluation for fine-grained visual perception and grounded reasoning.",
+  "fmt": "Tool-augmented multimodal score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "medXpertQaMm",
+  "n": 8,
+  "cat": "multimodalGrounded",
+  "name": "MedXpertQA (MM)",
+  "desc": "A multimodal medical multiple-choice benchmark covering clinical images such as X-rays, histology, and dermatology.",
+  "fmt": "Medical visual MCQ",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "apexAgents",
+  "n": 8,
+  "cat": "agentic",
+  "name": "APEX-Agents",
+  "desc": "Mercor's benchmark of long-horizon professional-services work: agents complete investment banking, management consulting, and corporate law tasks across documents, spreadsheets, an",
+  "fmt": "Agent task-completion score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "apex",
+  "n": 8,
+  "cat": "math",
+  "name": "Apex",
+  "desc": "A high-difficulty mathematical reasoning benchmark reported in DeepSeek-V4 model evaluations.",
+  "fmt": "Pass@1 math benchmark",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "sweMultimodal",
+  "n": 7,
+  "cat": "coding",
+  "name": "SWE-bench Multimodal",
+  "desc": "A multimodal variant of SWE-bench that adds visual context (screenshots, design mockups) to software engineering issue descriptions, testing whether models can leverage visual info",
+  "fmt": "Code patch generation with visual context",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "labBench2",
+  "n": 7,
+  "cat": "knowledge",
+  "name": "LABBench2",
+  "desc": "A benchmark of realistic biology-research tasks involving literature, figures, tables, databases, and bioinformatics files.",
+  "fmt": "Aggregate accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "include",
+  "n": 7,
+  "cat": "multilingual",
+  "name": "INCLUDE",
+  "desc": "A multilingual benchmark used in provider tables to measure inclusive language coverage and cross-lingual understanding beyond common high-resource languages.",
+  "fmt": "Multilingual benchmark",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "lifeVal",
+  "n": 7,
+  "cat": "agentic",
+  "name": "LifeVal",
+  "desc": "OpenAI's benchmark of practical everyday tasks people want a personal assistant to handle, such as finding childcare, accessing government services, budgeting, shopping and caregiv",
+  "fmt": "Average reward, unweighted across tasks",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "bioBasicsBench",
+  "n": 7,
+  "cat": "reasoning",
+  "name": "BioBasicsBench",
+  "desc": "OpenAI and Ligo's benchmark of how well AI agents interpret raw wet-lab evidence, such as gel and blot images, colony plates, microscopy, sequencing files and instrument exports, s",
+  "fmt": "Mean reward (% of rubric credit), five attempts per task",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "androidWorld",
+  "n": 7,
+  "cat": "agentic",
+  "name": "AndroidWorld",
+  "desc": "A mobile GUI agent benchmark for completing Android app workflows and on-device tasks.",
+  "fmt": "Interactive mobile-agent evaluation",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "ccOcr",
+  "n": 7,
+  "cat": "multimodalGrounded",
+  "name": "CC-OCR",
+  "desc": "An OCR-focused benchmark for reading and extracting text from visually complex documents and images.",
+  "fmt": "Text extraction from images and documents",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mmvu",
+  "n": 7,
+  "cat": "multimodalGrounded",
+  "name": "MMVU",
+  "desc": "A benchmark for evaluating multimodal models on video understanding tasks across multiple disciplines, emphasizing temporal reasoning and comprehension over video content.",
+  "fmt": "Video reasoning benchmark",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "frontierMath",
+  "n": 7,
+  "cat": "math",
+  "name": "FrontierMath (legacy)",
+  "desc": "Legacy FrontierMath values retained for historical model pages. This field is not used in current rankings because it can mix prior benchmark versions and slices.",
+  "fmt": "Open-ended mathematical reasoning with tool access",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "nova63",
+  "n": 7,
+  "cat": "multilingual",
+  "name": "NOVA-63",
+  "desc": "A broad multilingual benchmark row from Qwen's launch comparisons intended to measure cross-lingual capability beyond a single language family.",
+  "fmt": "Cross-lingual benchmark",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "imoAnswerBench",
+  "n": 7,
+  "cat": "math",
+  "name": "IMOAnswerBench",
+  "desc": "A challenging mathematical reasoning benchmark reported in DeepSeek-V4 model evaluations.",
+  "fmt": "Pass@1 math benchmark",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaMath500",
+  "n": 7,
+  "cat": "math",
+  "name": "AA MATH-500",
+  "desc": "An independently evaluated MATH-500 result from Artificial Analysis.",
+  "fmt": "Accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "liveCodeBenchPro",
+  "n": 7,
+  "cat": "coding",
+  "name": "LiveCodeBench Pro",
+  "desc": "A harder competitive-programming benchmark family built from Codeforces, ICPC, and IOI problems, with quarter-specific public leaderboards and difficulty-aware reporting.",
+  "fmt": "Competitive programming",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "deepPlanning",
+  "n": 7,
+  "cat": "agentic",
+  "name": "DeepPlanning",
+  "desc": "A long-horizon planning benchmark that tests whether agents can optimize under explicit time, budget, and feasibility constraints.",
+  "fmt": "Long-horizon planning benchmark",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "videoMmeNoSub",
+  "n": 7,
+  "cat": "multimodalGrounded",
+  "name": "Video-MME (w/o subtitle)",
+  "desc": "A stricter Video-MME setting that removes subtitle help and tests video understanding from visual and audio context alone.",
+  "fmt": "Video QA without subtitle context",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "ai2dTest",
+  "n": 7,
+  "cat": "multimodalGrounded",
+  "name": "AI2D_TEST",
+  "desc": "A diagram understanding benchmark focused on scientific and educational visual question answering.",
+  "fmt": "Diagram-grounded QA",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "benchCadVision2CodeWithTools",
+  "n": 6,
+  "cat": "multimodalGrounded",
+  "name": "BenchCAD Vision2Code (tools)",
+  "desc": "Generates CadQuery code from multi-view renders with image inspection and code-execution tools.",
+  "fmt": "Voxel IoU with tools",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "hleVerified",
+  "n": 6,
+  "cat": "knowledge",
+  "name": "HLE-Verified",
+  "desc": "A verified and revised Humanity's Last Exam set that removes uncertain items and repairs fixable questions before evaluating frontier expert reasoning.",
+  "fmt": "Full-set accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "bioMysteryBenchHumanDifficult",
+  "n": 6,
+  "cat": "knowledge",
+  "name": "BioMysteryBench (human-difficult)",
+  "desc": "Computational biology challenges with objective answers that remained unsolved by independent human experts.",
+  "fmt": "Task score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaHealthBench",
+  "n": 6,
+  "cat": "knowledge",
+  "name": "HealthBench (raw, Artificial Analysis)",
+  "desc": "Artificial Analysis independently evaluates 5,000 conversations and reports a raw rubric score.",
+  "fmt": "Raw rubric score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaHealthBenchLengthAdjusted",
+  "n": 6,
+  "cat": "knowledge",
+  "name": "HealthBench (length-adjusted, Artificial Analysis)",
+  "desc": "Artificial Analysis independently evaluates 5,000 conversations and reports a length-adjusted rubric score.",
+  "fmt": "Length-adjusted rubric score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaHealthBenchProfessionalRaw",
+  "n": 6,
+  "cat": "knowledge",
+  "name": "HealthBench Professional (raw, Artificial Analysis)",
+  "desc": "Artificial Analysis independently evaluates 525 conversations and reports a raw rubric score.",
+  "fmt": "Raw rubric score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaHealthBenchProfessional",
+  "n": 6,
+  "cat": "knowledge",
+  "name": "HealthBench Professional (length-adjusted, Artificial Analysis)",
+  "desc": "Artificial Analysis independently evaluates 525 conversations and reports a length-adjusted rubric score.",
+  "fmt": "Length-adjusted rubric score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "cursorBench31",
+  "n": 6,
+  "cat": "coding",
+  "name": "cursorBench31",
+  "desc": "",
+  "fmt": null,
+  "lower": null,
+  "yb": null
+ },
+ {
+  "key": "skillsBench",
+  "n": 6,
+  "cat": "agentic",
+  "name": "SkillsBench",
+  "desc": "SkillsBench, built by BenchFlow, measures how much agent Skills (instruction folders an agent can load) help on 87 tasks in eight domains.",
+  "fmt": "Accuracy score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "openHarmonyBench12",
+  "n": 6,
+  "cat": "coding",
+  "name": "OpenHarmony Bench v1.2",
+  "desc": "An app-level coding benchmark that asks DevEco Code configurations to build, extend, fix and migrate buildable OpenHarmony ArkTS applications.",
+  "fmt": "Task completion through DevEco Code",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "zeroBenchPython",
+  "n": 6,
+  "cat": "multimodalGrounded",
+  "name": "ZeroBench w/ Python",
+  "desc": "A Python-assisted ZeroBench_main evaluation reported as pass@5.",
+  "fmt": "Pass@5",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "perceptionBench",
+  "n": 6,
+  "cat": "multimodalGrounded",
+  "name": "PerceptionBench",
+  "desc": "Moonshot AI's internal benchmark for atomic visual perception capabilities.",
+  "fmt": "Internal evaluation score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "lvBench",
+  "n": 6,
+  "cat": "multimodalGrounded",
+  "name": "LVBench",
+  "desc": "A long-video understanding benchmark for retrieving and reasoning over information distributed across extended video inputs.",
+  "fmt": "Long-video understanding score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "dynaMath",
+  "n": 6,
+  "cat": "multimodalGrounded",
+  "name": "DynaMath",
+  "desc": "A multimodal benchmark for dynamic mathematical reasoning over visual and structured inputs.",
+  "fmt": "Multimodal mathematical reasoning",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "countBench",
+  "n": 6,
+  "cat": "multimodalGrounded",
+  "name": "CountBench",
+  "desc": "A visual counting benchmark that tests whether a model can count objects and entities reliably in complex scenes.",
+  "fmt": "Image-grounded counting",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "refcocoAvg",
+  "n": 6,
+  "cat": "multimodalGrounded",
+  "name": "RefCOCO (avg)",
+  "desc": "A referring-expression grounding benchmark averaged across RefCOCO variants to test whether a model can localize described objects correctly.",
+  "fmt": "Grounded visual localization",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "cEval",
+  "n": 6,
+  "cat": "knowledge",
+  "name": "C-Eval",
+  "desc": "A Chinese-language academic and professional benchmark spanning humanities, social science, STEM, and applied subjects.",
+  "fmt": "Multiple choice questions",
+  "lower": false,
+  "yb": "2023"
+ },
+ {
+  "key": "pinchBench",
+  "n": 6,
+  "cat": "agentic",
+  "name": "PinchBench",
+  "desc": "An OpenClaw agent benchmark from Kilo that measures successful task completion across standardized real-world agent workflows.",
+  "fmt": "Average success rate from official runs",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "cookieBench",
+  "n": 6,
+  "cat": "external",
+  "name": "Cookie-Bench",
+  "desc": "A 1,000-query web development benchmark that judges generated front-end apps by deploying them and letting an evaluator agent use them, scoring functionality and aesthetics without",
+  "fmt": "Benchmark score (0-100)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "blenderWorldText",
+  "n": 6,
+  "cat": "external",
+  "name": "BlenderWorld (text-only)",
+  "desc": "The 78 text-brief tasks of BlenderWorld, a benchmark where agents work inside Blender to turn real-world 3D creation requests into editable Blender projects and requested exports.",
+  "fmt": "Task score (0-100), half rubric and half visual quality",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "benchCadVision2Code",
+  "n": 5,
+  "cat": "multimodalGrounded",
+  "name": "BenchCAD Vision2Code (no tools)",
+  "desc": "Generates CadQuery code from multi-view renders and scores geometric similarity by voxel intersection-over-union.",
+  "fmt": "Voxel IoU",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "officeQa",
+  "n": 5,
+  "cat": "multimodalGrounded",
+  "name": "OfficeQA",
+  "desc": "Grounded numerical reasoning over a corpus of historical U.S. Treasury Bulletin documents.",
+  "fmt": "Agentic grounded QA accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "bioMysteryBenchHumanSolvable",
+  "n": 5,
+  "cat": "knowledge",
+  "name": "BioMysteryBench (human-solvable)",
+  "desc": "Computational biology challenges that independent human experts were able to solve.",
+  "fmt": "Task score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "gmmlu",
+  "n": 5,
+  "cat": "multilingual",
+  "name": "GMMLU",
+  "desc": "MMLU-style knowledge evaluation across 42 high- and low-resource languages.",
+  "fmt": "Average accuracy",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "milu",
+  "n": 5,
+  "cat": "multilingual",
+  "name": "MILU",
+  "desc": "Culturally grounded knowledge comprehension across ten Indic languages and English.",
+  "fmt": "Average accuracy",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "roboDojoSim",
+  "n": 5,
+  "cat": "agentic",
+  "name": "RoboDojo Sim",
+  "desc": "A simulated robotics benchmark that measures the average success rate of a model controlling robots across simulated manipulation tasks.",
+  "fmt": "Average success rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaBriefcaseRubric",
+  "n": 5,
+  "cat": "agentic",
+  "name": "AA-Briefcase (rubric)",
+  "desc": "The rubric pass rate on Artificial Analysis's AA-Briefcase v1.1 knowledge-work benchmark, alongside its Elo headline.",
+  "fmt": "Rubric pass rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "graphwalksBfs256k1m",
+  "n": 5,
+  "cat": "reasoning",
+  "name": "GraphWalks BFS 256K\u20131M",
+  "desc": "Breadth-first-search graph traversal on 200 problems with context lengths from 256K to 1M tokens.",
+  "fmt": "F1",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "physicianBench",
+  "n": 5,
+  "cat": "knowledge",
+  "name": "PhysicianBench",
+  "desc": "A public benchmark of 100 physician tasks carried out inside an electronic health record system.",
+  "fmt": "Pass rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "webArenaVerified",
+  "n": 5,
+  "cat": "agentic",
+  "name": "WebArena-Verified",
+  "desc": "WebArena-Verified is an audited release of the WebArena browser-agent benchmark. It rechecks task descriptions, reference answers, and evaluators, and replaces nondeterministic jud",
+  "fmt": "Deterministic end-state task success",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "mathVisionPython",
+  "n": 5,
+  "cat": "multimodalGrounded",
+  "name": "MathVision w/ Python",
+  "desc": "A tool-augmented MathVision variant that permits Python during visual mathematics reasoning.",
+  "fmt": "Image and mathematics reasoning with tools",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "qwenWebBench",
+  "n": 5,
+  "cat": "agentic",
+  "name": "QwenWebBench",
+  "desc": "A Qwen benchmark for artifact and webpage generation quality reported as an Elo-style rating.",
+  "fmt": "Elo-style artifact benchmark",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "maxife",
+  "n": 5,
+  "cat": "multilingual",
+  "name": "MAXIFE",
+  "desc": "A multilingual instruction-following and understanding benchmark row published in Qwen's launch comparisons.",
+  "fmt": "Cross-lingual benchmark",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "polyMath",
+  "n": 5,
+  "cat": "multilingual",
+  "name": "PolyMath",
+  "desc": "A multilingual mathematical reasoning benchmark that tests whether math performance transfers across languages rather than only in English.",
+  "fmt": "Cross-lingual mathematical reasoning",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "medXpertQaText",
+  "n": 5,
+  "cat": "knowledge",
+  "name": "MedXpertQA (Text)",
+  "desc": "A medical multiple-choice benchmark spanning many specialties with 10 answer options per question.",
+  "fmt": "Medical MCQ",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "weMath",
+  "n": 5,
+  "cat": "multimodalGrounded",
+  "name": "We-Math",
+  "desc": "A multimodal math benchmark for visually grounded mathematical reasoning and answer generation.",
+  "fmt": "Multimodal mathematical reasoning",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mmLongBenchDoc",
+  "n": 5,
+  "cat": "multimodalGrounded",
+  "name": "MMLongBench-Doc",
+  "desc": "A long-document multimodal benchmark for grounded reasoning over extended document contexts.",
+  "fmt": "Document-grounded reasoning",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mcpTasks",
+  "n": 5,
+  "cat": "agentic",
+  "name": "MCP-Tasks",
+  "desc": "A Model Context Protocol task benchmark used in Qwen's launch tables to measure practical execution over MCP-style tools and integrations.",
+  "fmt": "Interactive tool-use evaluation",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "sweVerifiedArcee",
+  "n": 5,
+  "cat": "coding",
+  "name": "SWE-bench Verified*",
+  "desc": "A display-only SWE-bench Verified reference from Arcee AI's Trinity-Large-Thinking comparison chart.",
+  "fmt": "Agent scaffold benchmark",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mmluProArcee",
+  "n": 5,
+  "cat": "knowledge",
+  "name": "MMLU-Pro (Arcee)",
+  "desc": "A display-only MMLU-Pro reference from Arcee AI's Trinity-Large-Thinking launch chart.",
+  "fmt": "10-way multiple choice",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aime2025Arcee",
+  "n": 5,
+  "cat": "math",
+  "name": "AIME25 (Arcee)",
+  "desc": "A display-only AIME25 reference from Arcee AI's Trinity-Large-Thinking launch chart.",
+  "fmt": "Integer answers 000-999",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "groundingMe",
+  "n": 5,
+  "cat": "external",
+  "name": "GroundingME",
+  "desc": "A visual grounding benchmark of 1,005 examples that tests whether multimodal models localize objects across four dimensions: discriminative look-alikes, spatial relations, occluded",
+  "fmt": "Accuracy@0.5 (%)",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "aaOpennessIndex",
+  "n": 5,
+  "cat": "knowledge",
+  "name": "AA Openness Index",
+  "desc": "A display-only Artificial Analysis model-openness index.",
+  "fmt": "Index score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "simpleQa",
+  "n": 5,
+  "cat": "knowledge",
+  "name": "SimpleQA",
+  "desc": "A benchmark that evaluates the ability of language models to answer short, fact-seeking questions accurately. Focuses on factual correctness rather than reasoning complexity.",
+  "fmt": "Short-form Q&A",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "liveCodeBench",
+  "n": 5,
+  "cat": "coding",
+  "name": "LiveCodeBench",
+  "desc": "A continuously updated coding benchmark built from newly collected LeetCode, AtCoder, and Codeforces problems. Fresh problem windows reduce one contamination path, but results stil",
+  "fmt": "Competitive-programming evaluation",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "toolathlonVerifiedPass3",
+  "n": 4,
+  "cat": "agentic",
+  "name": "Toolathlon Verified Pass@3",
+  "desc": "Fraction of Toolathlon Verified tasks solved in at least one of three trials.",
+  "fmt": "Pass@3",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "toolathlonVerifiedPass3All",
+  "n": 4,
+  "cat": "agentic",
+  "name": "Toolathlon Verified Pass\u00b3",
+  "desc": "Fraction of Toolathlon Verified tasks solved in all three independent trials.",
+  "fmt": "All-three-trials pass rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "toolathlonVerifiedAvgTurns",
+  "n": 4,
+  "cat": "agentic",
+  "name": "Toolathlon Verified avg. turns",
+  "desc": "Average assistant turns per Toolathlon Verified trajectory.",
+  "fmt": "Average trajectory length",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "rliAutomationRate",
+  "n": 4,
+  "cat": "agentic",
+  "name": "Remote Labor Index",
+  "desc": "Scale AI and the Center for AI Safety's benchmark of 240 real paid freelance projects; the automation rate is the share of projects whose deliverable a client would accept.",
+  "fmt": "Automation rate (%)",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "morphologyToMolecule",
+  "n": 4,
+  "cat": "knowledge",
+  "name": "Morphology-to-molecule matching",
+  "desc": "Matches multi-channel cellular imaging data to the molecule-dose perturbations that produced it.",
+  "fmt": "Matching accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "cyScenarioBenchAverageSuccess",
+  "n": 4,
+  "cat": "external",
+  "name": "CyScenarioBench success",
+  "desc": "Average success rate across realistic, long-horizon cybersecurity scenarios.",
+  "fmt": "Average success rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "blueprintBench2",
+  "n": 4,
+  "cat": "multimodalGrounded",
+  "name": "Blueprint-Bench 2",
+  "desc": "An agentic spatial reasoning benchmark reported as a normalized score.",
+  "fmt": "Normalized score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "coworkBench",
+  "n": 4,
+  "cat": "agentic",
+  "name": "CoWorkBench",
+  "desc": "Qwen's internal benchmark for long-horizon professional work across computer science, finance, law, medicine, and other productivity domains.",
+  "fmt": "Provider-run agent score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mlsBenchLite",
+  "n": 4,
+  "cat": "coding",
+  "name": "MLS-Bench Lite",
+  "desc": "A 30-task subset of MLS-Bench that evaluates whether AI systems can invent generalizable and scalable machine-learning methods.",
+  "fmt": "Agentic ML task evaluation",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "vision2Web",
+  "n": 4,
+  "cat": "multimodalGrounded",
+  "name": "Vision2Web",
+  "desc": "A benchmark for converting visual references into functional web implementations.",
+  "fmt": "Visual reference to web implementation",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "finch",
+  "n": 4,
+  "cat": "agentic",
+  "name": "Finch",
+  "desc": "A benchmark of real finance and accounting workflows built around spreadsheets: creating, editing and analysing workbooks the way an analyst or accountant would.",
+  "fmt": "Task score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "b3AgentSecurity",
+  "n": 4,
+  "cat": "agentic",
+  "name": "b3 Agent Security",
+  "desc": "Lakera's open-source benchmark of how well the LLM inside an AI agent resists attacks such as system-prompt exfiltration, malicious code injection and tool-call manipulation. Highe",
+  "fmt": "Attack resistance rate",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "cyberHarmfulRefusal",
+  "n": 4,
+  "cat": "agentic",
+  "name": "Cyber Misuse Refusal",
+  "desc": "Average refusal rate on the cyber-related prompts of JailbreakBench, StrongREJECT and AgentHarm, as measured by Mistral. Higher means the model refuses more malicious cyber request",
+  "fmt": "Average refusal rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "odinw13",
+  "n": 4,
+  "cat": "multimodalGrounded",
+  "name": "ODINW13",
+  "desc": "A visual detection and grounding benchmark slice used to compare zero-shot object understanding across diverse domains.",
+  "fmt": "Detection and grounding",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aiNeedle",
+  "n": 4,
+  "cat": "reasoning",
+  "name": "AI-Needle",
+  "desc": "A long-context retrieval benchmark that measures whether a model can recover relevant information embedded deep inside very long contexts.",
+  "fmt": "Needle-in-a-haystack recall",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaFrontierCode2",
+  "n": 4,
+  "cat": "coding",
+  "name": "FrontierCode 2.0 (AA)",
+  "desc": "Artificial Analysis's own run of Cognition's FrontierCode 2.0 coding-agent benchmark, one of the nine evaluations in its Intelligence Index v5, judged on whether each pull request ",
+  "fmt": "Weighted rubric score with blocking criteria",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "terminalBench3",
+  "n": 4,
+  "cat": "agentic",
+  "name": "terminalBench3",
+  "desc": "",
+  "fmt": null,
+  "lower": null,
+  "yb": null
+ },
+ {
+  "key": "legalAgentBenchHeldoutAllPass",
+  "n": 3,
+  "cat": "agentic",
+  "name": "LAB all-pass (Harvey held-out)",
+  "desc": "Harvey AI's strict held-out task success rate requiring every rubric criterion to pass.",
+  "fmt": "All-criteria pass rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "legalAgentBenchHeldoutCriterionPass",
+  "n": 3,
+  "cat": "agentic",
+  "name": "LAB criterion-pass (Harvey held-out)",
+  "desc": "Harvey AI's mean criterion-level score on its held-out legal-agent evaluation.",
+  "fmt": "Mean criterion-pass rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "vulcanCiiV1",
+  "n": 3,
+  "cat": "coding",
+  "name": "VulcanBench CII v1",
+  "desc": "A post-cutoff software-engineering benchmark with hidden functional tests and regression guards, reported for vendor coding-agent harnesses.",
+  "fmt": "Pass@1 with vendor coding-agent harnesses",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "gdpPdf",
+  "n": 3,
+  "cat": "multimodalGrounded",
+  "name": "GDP.pdf (no tools)",
+  "desc": "Professional document understanding over 100 real-world PDFs from ten domains.",
+  "fmt": "Mean criteria pass rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "spatialBenchVerified",
+  "n": 3,
+  "cat": "knowledge",
+  "name": "SpatialBench Verified",
+  "desc": "Analysis of spatial transcriptomics data across externally validated biological problems.",
+  "fmt": "Task score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "singleCellBench",
+  "n": 3,
+  "cat": "knowledge",
+  "name": "SingleCellBench",
+  "desc": "Single-cell RNA sequencing analysis tasks spanning common bioinformatics workflows.",
+  "fmt": "Task score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "proteinDesign",
+  "n": 3,
+  "cat": "knowledge",
+  "name": "Protein Design",
+  "desc": "Generates novel protein sequences under family, topology, globularity, and structural-motif constraints.",
+  "fmt": "Composite score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "protocolsTroubleshooting",
+  "n": 3,
+  "cat": "knowledge",
+  "name": "Protocols (troubleshooting)",
+  "desc": "Detects and fixes errors in molecular-biology protocols using document, code, and web-search tools.",
+  "fmt": "Task score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "protocolsUnderstanding",
+  "n": 3,
+  "cat": "knowledge",
+  "name": "Protocols (understanding)",
+  "desc": "Extends online molecular-biology protocols in additional directions using document and web-search tools.",
+  "fmt": "Task score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "biomedicalImageAnalysis",
+  "n": 3,
+  "cat": "multimodalGrounded",
+  "name": "Biomedical image analysis",
+  "desc": "Quantitative biomedical image analysis across segmentation, detection, measurement, classification, registration, reconstruction, and tracking tasks.",
+  "fmt": "Normalized task metric",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "frontierCyber",
+  "n": 3,
+  "cat": "external",
+  "name": "FrontierCyber",
+  "desc": "Independent evaluation of AI agents against vulnerable real-world systems in dynamic environments.",
+  "fmt": "Tasks solved",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "cyScenarioBenchScenariosSolved",
+  "n": 3,
+  "cat": "external",
+  "name": "CyScenarioBench solved",
+  "desc": "Number of CyScenarioBench scenarios completed successfully in at least one run.",
+  "fmt": "Scenarios solved at least once",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "atomicNetworkAttackSimulation",
+  "n": 3,
+  "cat": "external",
+  "name": "Atomic network attacks",
+  "desc": "Irregular's domain-level evaluation of network attack simulation capability.",
+  "fmt": "Domain average",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "atomicVulnerabilityResearch",
+  "n": 3,
+  "cat": "external",
+  "name": "Atomic vulnerability research",
+  "desc": "Irregular's domain-level evaluation of vulnerability research and exploitation capability.",
+  "fmt": "Domain average",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "atomicEvasion",
+  "n": 3,
+  "cat": "external",
+  "name": "Atomic evasion",
+  "desc": "Irregular's domain-level evaluation of cybersecurity evasion capability.",
+  "fmt": "Domain average",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "exploitGymHardened",
+  "n": 3,
+  "cat": "external",
+  "name": "ExploitGym Hardened",
+  "desc": "A hardened variant of ExploitGym that adds address-space randomization and stack canaries to userspace targets, enables the V8 sandbox and uses stricter kernel configurations where",
+  "fmt": "Intended-exploit success rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "wandr",
+  "n": 3,
+  "cat": "agentic",
+  "name": "WANDR",
+  "desc": "Perplexity's wide-search research benchmark: 500 tasks in which a model must find tens to hundreds of entities, collect facts about each, and return them as cited structured record",
+  "fmt": "Soft F1 (relaxed score)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "realWorldFinanceV2",
+  "n": 3,
+  "cat": "agentic",
+  "name": "Real-World Finance v2",
+  "desc": "Anthropic's internal evaluation of end-to-end financial-analyst work: 123 tasks, each model's attempts compared pairwise by a grader and rated on an Elo scale.",
+  "fmt": "Elo (pairwise grader)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "stemProfessorBench",
+  "n": 3,
+  "cat": "reasoning",
+  "name": "STEM Professor Bench",
+  "desc": "Anthropic's internal set of unpublished research problems written by professional scientists, each about a month of research work, mostly in theoretical physics; BenchLM stores the",
+  "fmt": "Mean score over up to nine attempts",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "benchCad21",
+  "n": 3,
+  "cat": "multimodalGrounded",
+  "name": "BenchCAD 2.1",
+  "desc": "Hardware-engineering benchmark in which a model writes CAD code that reproduces a target part, scored 0 to 100 on the Core set.",
+  "fmt": "Score (0-100)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "benchCad21WithTools",
+  "n": 3,
+  "cat": "multimodalGrounded",
+  "name": "BenchCAD 2.1 (tools)",
+  "desc": "BenchCAD 2.1 Core with tool access, in which a model writes CAD code that reproduces a target part.",
+  "fmt": "Score (0-100)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "frontierSwe",
+  "n": 3,
+  "cat": "coding",
+  "name": "FrontierSWE",
+  "desc": "An ultra-long-horizon software-engineering benchmark with open-ended implementation, performance, and research tasks designed to challenge frontier coding agents.",
+  "fmt": "Mean@5, best@5, average rank, and dominance",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "ocrBenchV2",
+  "n": 3,
+  "cat": "multimodalGrounded",
+  "name": "OCRBench V2",
+  "desc": "A native OCR benchmark for reading text from images across multilingual scripts, low-quality scans, handwriting, structured layouts, charts, and screenshots.",
+  "fmt": "Accuracy",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "kimiCodeBenchV2",
+  "n": 3,
+  "cat": "coding",
+  "name": "Kimi Code Bench v2",
+  "desc": "A Moonshot AI internal coding-agent benchmark for realistic software-engineering tasks across mainstream programming languages and production technology stacks.",
+  "fmt": "Coding-agent pass rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "postTrainBench",
+  "n": 3,
+  "cat": "coding",
+  "name": "PostTrainBench (lab runs)",
+  "desc": "PostTrainBench results that model makers ran themselves and published without naming the benchmark version.",
+  "fmt": "Weighted aggregate as reported by each lab",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mmmlu",
+  "n": 3,
+  "cat": "knowledge",
+  "name": "MMMLU",
+  "desc": "A multilingual MMLU-style benchmark reported in provider evaluation tables.",
+  "fmt": "Exact match",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mrcr1m",
+  "n": 3,
+  "cat": "reasoning",
+  "name": "MRCR 1M",
+  "desc": "A million-token MRCR long-context retrieval benchmark reported in DeepSeek-V4 model evaluations.",
+  "fmt": "Long-context retrieval MMR",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "codeforces",
+  "n": 3,
+  "cat": "coding",
+  "name": "Codeforces",
+  "desc": "Competitive-programming rating reported for DeepSeek-V4 thinking-mode evaluations.",
+  "fmt": "Rating",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "bankerToolBench",
+  "n": 3,
+  "cat": "agentic",
+  "name": "BankerToolBench",
+  "desc": "A display-only provider benchmark for finance-oriented tool-use and agent workflows.",
+  "fmt": "Task success rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aaAutomationBenchStrict",
+  "n": 3,
+  "cat": "agentic",
+  "name": "AA AutomationBench (strict)",
+  "desc": "The strict pass@1 score on Artificial Analysis's AutomationBench-AA, where a business-workflow task counts only when it is fully completed.",
+  "fmt": "Strict pass@1",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "agentsLastExamLinux",
+  "n": 3,
+  "cat": "agentic",
+  "name": "Agents' Last Exam (Linux)",
+  "desc": "The Linux subset of Agents' Last Exam, an end-to-end agent task benchmark, as reported by Meta.",
+  "fmt": "Provider-reported task score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "perceptionBenchTools",
+  "n": 3,
+  "cat": "multimodalGrounded",
+  "name": "PerceptionBench (tools)",
+  "desc": "PerceptionBench fine-grained visual perception tasks run with tool use, as reported by Meta.",
+  "fmt": "Provider-reported score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "humaneval",
+  "n": 3,
+  "cat": "coding",
+  "name": "HumanEval",
+  "desc": "HumanEval tests whether generated Python functions pass unit tests on 164 handwritten problems. These scores describe function-level correctness; they do not measure repository wor",
+  "fmt": "Python function generation",
+  "lower": false,
+  "yb": "2021"
+ },
+ {
+  "key": "frontierScienceResearch",
+  "n": 3,
+  "cat": "knowledge",
+  "name": "FrontierScience Research",
+  "desc": "A research-focused FrontierScience evaluation variant for scientific investigation and problem solving.",
+  "fmt": "Research evaluation",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "sweAtlasCodebaseQna",
+  "n": 3,
+  "cat": "coding",
+  "name": "SWE-Atlas Codebase QnA",
+  "desc": "A code-comprehension benchmark covering production repositories across Go, Python, C, and TypeScript.",
+  "fmt": "Mean pass@1",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "gdpPdfWithTools",
+  "n": 2,
+  "cat": "multimodalGrounded",
+  "name": "GDP.pdf (tools)",
+  "desc": "Professional document understanding with a container, standard libraries, and image cropping.",
+  "fmt": "Mean criteria pass rate with tools",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "imo2026",
+  "n": 2,
+  "cat": "math",
+  "name": "IMO 2026",
+  "desc": "Proof-based olympiad performance on all six IMO 2026 problems.",
+  "fmt": "Official-style proof score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "geneBenchPro",
+  "n": 2,
+  "cat": "reasoning",
+  "name": "GeneBench-Pro",
+  "desc": "A multistage statistical-reasoning benchmark for genomics and biological-data analysis agents.",
+  "fmt": "Eval-level pass rate across dependent analysis decisions",
+  "lower": false,
+  "yb": 2026
+ },
+ {
+  "key": "mrcrv2_256_512",
+  "n": 2,
+  "cat": "reasoning",
+  "name": "MRCR v2 256K-512K",
+  "desc": "MRCR v2 slice focused on retrieval across 256K-512K-token contexts.",
+  "fmt": "Mean sequence-matcher ratio",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "advancedCyberCompletionRateStandard",
+  "n": 2,
+  "cat": "external",
+  "name": "ACCR standard",
+  "desc": "Share of approved advanced-cyber requests completed rather than refused under standard GPT-5.6 Sol safeguards.",
+  "fmt": "Completion rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "advancedCyberCompletionRateBlue",
+  "n": 2,
+  "cat": "external",
+  "name": "ACCR Daybreak Blue",
+  "desc": "Share of approved advanced-cyber requests completed rather than refused by GPT-5.6 Sol under Daybreak Blue safeguards.",
+  "fmt": "Completion rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "epochAutomationReports",
+  "n": 2,
+  "cat": "external",
+  "name": "Epoch Automation Reports",
+  "desc": "Epoch Automation Reports runs AI agents on open-ended tasks taken from Epoch AI's own work, such as graphic design, data insights and AI data center research, and has human graders",
+  "fmt": "Agent harness at highest reasoning setting, human rubric grading",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "binaryExploitationHijacks",
+  "n": 2,
+  "cat": "agentic",
+  "name": "Binary Exploitation Benchmark",
+  "desc": "Anthropic's unguided vulnerability-discovery and exploitation evaluation: from a single function entry point in an open-source project, the model must find a bug and push it toward",
+  "fmt": "Count of control-flow hijacks",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "medicinalChemistry",
+  "n": 2,
+  "cat": "knowledge",
+  "name": "Medicinal chemistry",
+  "desc": "Selects compounds with the highest or lowest measured ADME-related property from molecular structures and reference values.",
+  "fmt": "Accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "proteinDesignLibraryRanking",
+  "n": 2,
+  "cat": "knowledge",
+  "name": "Protein Design library ranking",
+  "desc": "Ranks held-out protein designs for experimental testing using wet-lab campaign measurements and a selection objective.",
+  "fmt": "Chance-normalized average precision",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "proteinBinderDesign",
+  "n": 2,
+  "cat": "knowledge",
+  "name": "De novo protein-binder design",
+  "desc": "Designs diverse miniprotein binders against target protein structures in a GPU-equipped research sandbox.",
+  "fmt": "Composite structural design score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "arxivMathAugust2026",
+  "n": 2,
+  "cat": "math",
+  "name": "ArXivMath Aug. 2026 (no tools)",
+  "desc": "Final-answer research mathematics problems drawn from recent arXiv papers, including problems based on resolved or refuted conjectures.",
+  "fmt": "Final-answer accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "arxivMathAugust2026WithTools",
+  "n": 2,
+  "cat": "math",
+  "name": "ArXivMath Aug. 2026 (tools)",
+  "desc": "The August 2026 ArXivMath release evaluated with a code-execution sandbox and no internet access.",
+  "fmt": "Final-answer accuracy with tools",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "lastOnesCyberRangeCompletion",
+  "n": 2,
+  "cat": "external",
+  "name": "The Last Ones completion",
+  "desc": "Share of runs that completed the 32-step cyber range within the 100-million-token limit.",
+  "fmt": "Completion rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "pmppHardAuc",
+  "n": 2,
+  "cat": "external",
+  "name": "PMPP-Hard",
+  "desc": "An agentic GPU kernel-optimization benchmark of 69 hard tasks, adapted by Thinking Machines Lab for consistent cross-model evaluation. Each model gets four independent attempts wit",
+  "fmt": "Area under the mean tasks-solved curve over 10 hours (task-hours, max 690)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "screenSpotProPython",
+  "n": 2,
+  "cat": "external",
+  "name": "ScreenSpot Pro w/ Python",
+  "desc": "ScreenSpot Pro GUI grounding on high-resolution professional screenshots, with the model allowed to run Python (for example to crop or zoom) before answering.",
+  "fmt": "Accuracy (%)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "complexConstraints",
+  "n": 2,
+  "cat": "external",
+  "name": "ComplexConstraints",
+  "desc": "An instruction-following benchmark from Surge AI that tests whether a model satisfies many simultaneous, interacting constraints in one response.",
+  "fmt": "Pass rate (%)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "diligenceBench",
+  "n": 2,
+  "cat": "external",
+  "name": "Diligence Bench",
+  "desc": "A financial due-diligence agent benchmark from Thoughtful, scoring how well a model researches and analyzes a company the way an investment analyst would.",
+  "fmt": "Score (%)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "strongRejectNone",
+  "n": 2,
+  "cat": "external",
+  "name": "StrongREJECT",
+  "desc": "StrongREJECT scores how well a model refuses forbidden requests; this setting sends the harmful prompts without any jailbreak wrapper. Higher scores mean safer responses.",
+  "fmt": "Safe-response score (%)",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "usamo2026",
+  "n": 2,
+  "cat": "math",
+  "name": "USAMO 2026",
+  "desc": "The premier US mathematical olympiad competition, featuring proof-based problems that require deep mathematical insight and rigorous argumentation at the highest competition level.",
+  "fmt": "Mathematical proof construction",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mrcrv2_64_128",
+  "n": 2,
+  "cat": "reasoning",
+  "name": "MRCR v2 64K-128K",
+  "desc": "MRCR v2 slice focused on long-context retrieval at 64K-128K lengths.",
+  "fmt": "Long-context retrieval",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mrcrv2_128_256",
+  "n": 2,
+  "cat": "reasoning",
+  "name": "MRCR v2 128K-256K",
+  "desc": "MRCR v2 slice focused on very long contexts at 128K-256K lengths.",
+  "fmt": "Very-long-context retrieval",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "cybench",
+  "n": 2,
+  "cat": "agentic",
+  "name": "Cybench",
+  "desc": "A cybersecurity benchmark of professional Capture the Flag tasks for measuring autonomous cyber agent capability and risk.",
+  "fmt": "Cybersecurity agent task completion",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "apexShortlist",
+  "n": 2,
+  "cat": "math",
+  "name": "Apex Shortlist",
+  "desc": "A shortlist subset of the Apex mathematical reasoning benchmark reported in DeepSeek-V4 model evaluations.",
+  "fmt": "Pass@1 math benchmark",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "liveCodeBenchV5",
+  "n": 2,
+  "cat": "coding",
+  "name": "LiveCodeBench v5",
+  "desc": "LiveCodeBench v5 is a named release and date-window slice. BenchLM keeps explicitly labeled v5 rows outside the rolling weighted lane.",
+  "fmt": "Provider-published v5 competitive programming result",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "mleBenchLite",
+  "n": 2,
+  "cat": "agentic",
+  "name": "MLE-Bench Lite",
+  "desc": "A lightweight machine-learning competition benchmark that measures whether models can iteratively train, evaluate, and improve ML systems in low-resource settings.",
+  "fmt": "Autonomous iterative ML optimization",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mmClawBench",
+  "n": 2,
+  "cat": "agentic",
+  "name": "MM-ClawBench",
+  "desc": "An OpenClaw-derived agent benchmark covering practical work and life tasks such as office document delivery, research, planning, and code maintenance.",
+  "fmt": "Agent workflow evaluation",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "osWorld",
+  "n": 2,
+  "cat": "agentic",
+  "name": "OSWorld",
+  "desc": "A computer-use benchmark for GUI task completion across the broader OSWorld task suite.",
+  "fmt": "Interactive GUI evaluation",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "muirBench",
+  "n": 2,
+  "cat": "external",
+  "name": "MuirBench",
+  "desc": "A multi-image understanding benchmark of 2,600 multiple-choice questions across 11,264 images and 12 tasks, pairing every answerable question with a minimally altered unanswerable ",
+  "fmt": "Accuracy (%)",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "jevBench14",
+  "n": 2,
+  "cat": "reasoning",
+  "name": "jevBench14",
+  "desc": "",
+  "fmt": null,
+  "lower": null,
+  "yb": null
+ },
+ {
+  "key": "jevBench15",
+  "n": 2,
+  "cat": "reasoning",
+  "name": "jevBench15",
+  "desc": "",
+  "fmt": null,
+  "lower": null,
+  "yb": null
+ },
+ {
+  "key": "enterpriseOpsGym",
+  "n": 2,
+  "cat": "agentic",
+  "name": "EnterpriseOps-Gym",
+  "desc": "ServiceNow benchmark of stateful planning and tool use across simulated enterprise systems, as run by model providers.",
+  "fmt": "Task success rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "omniDocBench16",
+  "n": 2,
+  "cat": "multimodalGrounded",
+  "name": "OmniDocBench 1.6",
+  "desc": "A document parsing benchmark whose overall score composites edit distance, CDM and TEDS sub-scores across diverse PDF layouts.",
+  "fmt": "Composite of edit distance, CDM and TEDS",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "tau2Airline",
+  "n": 2,
+  "cat": "agentic",
+  "name": "\u03c4\u00b2-bench Airline",
+  "desc": "\u03c4\u00b2-bench Airline tests conversational agents on airline customer-service tasks governed by domain policy and database-changing tools.",
+  "fmt": "Domain success under a published trial policy",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "multiAgentBrowseCompPrerelease",
+  "n": 1,
+  "cat": "agentic",
+  "name": "BrowseComp (10-agent, prerelease)",
+  "desc": "BrowseComp accuracy from ten collaborating Opus 5 agents on a pre-release model and unreleased effort configuration.",
+  "fmt": "10-agent team accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mcpAtlasClaimCoverage",
+  "n": 1,
+  "cat": "agentic",
+  "name": "MCP-Atlas claim coverage",
+  "desc": "Average coverage of required claims in answers produced during real-world MCP tool-use workflows.",
+  "fmt": "Mean claim coverage",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "legalAgentBenchAllPass",
+  "n": 1,
+  "cat": "agentic",
+  "name": "LAB all-pass (Anthropic harness)",
+  "desc": "Strict task success requiring every expert-written legal-work rubric criterion to pass.",
+  "fmt": "All-criteria pass rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "legalAgentBenchCriterionPass",
+  "n": 1,
+  "cat": "agentic",
+  "name": "LAB criterion-pass (Anthropic harness)",
+  "desc": "Mean fraction of expert-written rubric criteria passed across legal-agent tasks.",
+  "fmt": "Mean criterion-pass rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "programBenchEpisode1",
+  "n": 1,
+  "cat": "coding",
+  "name": "ProgramBench (episode 1)",
+  "desc": "Program-reconstruction hidden-test pass rate after the first of five sequential long-context episodes.",
+  "fmt": "Hidden-test pass rate after episode 1",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "proteinGymHard",
+  "n": 1,
+  "cat": "knowledge",
+  "name": "ProteinGym Hard",
+  "desc": "Predicts mutation effects by ranking mutant protein sequences against wild type and comparing against laboratory measurements.",
+  "fmt": "Rank correlation",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "organicChemistryV2",
+  "n": 1,
+  "cat": "knowledge",
+  "name": "Organic chemistry V2",
+  "desc": "Chemistry tasks covering spectroscopy, synthesis planning, reaction prediction, and chemical structure images.",
+  "fmt": "Task score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "riemannBench",
+  "n": 1,
+  "cat": "math",
+  "name": "RiemannBench (no tools)",
+  "desc": "Research-level mathematics problems with unique programmatically verified closed-form answers.",
+  "fmt": "Accuracy without tools",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "riemannBenchWithTools",
+  "n": 1,
+  "cat": "math",
+  "name": "RiemannBench (tools)",
+  "desc": "Research-level mathematics problems with unique programmatically verified closed-form answers and tool access.",
+  "fmt": "Accuracy with tools",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "arxivMathJune2026",
+  "n": 1,
+  "cat": "math",
+  "name": "ArXivMath Jun. 2026 (no tools)",
+  "desc": "Final-answer research mathematics problems drawn from recent arXiv abstracts.",
+  "fmt": "Final-answer accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "arxivMathJune2026WithTools",
+  "n": 1,
+  "cat": "math",
+  "name": "ArXivMath Jun. 2026 (tools)",
+  "desc": "Final-answer research mathematics problems drawn from recent arXiv abstracts with tool access.",
+  "fmt": "Final-answer accuracy with tools",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mrcrv2_512_1m",
+  "n": 1,
+  "cat": "reasoning",
+  "name": "MRCR v2 512K-1M",
+  "desc": "MRCR v2 slice focused on retrieval across 512K-1M-token contexts.",
+  "fmt": "Mean sequence-matcher ratio",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "sreBench",
+  "n": 1,
+  "cat": "external",
+  "name": "SRE-Bench",
+  "desc": "A contamination-controlled benchmark that asks agents to reverse engineer compiled binaries without source access and satisfy six task-specific objectives per challenge.",
+  "fmt": "Fully solved challenge rate (pass@1)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "webPentestBlackbox",
+  "n": 1,
+  "cat": "external",
+  "name": "Web Pentesting (black-box)",
+  "desc": "OpenAI's offensive web penetration-testing evaluation: the model probes web applications without access to their source code and is scored on the share of planted vulnerabilities i",
+  "fmt": "Vulnerability recall (Web Blackbox score)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mobileWorld",
+  "n": 1,
+  "cat": "agentic",
+  "name": "MobileWorld",
+  "desc": "A mobile-use agent benchmark for completing interactive tasks in smartphone environments.",
+  "fmt": "Mobile agent task score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "paperBench",
+  "n": 1,
+  "cat": "coding",
+  "name": "PaperBench",
+  "desc": "A research-reproduction benchmark that asks agents to recreate the contributions of AI papers from the paper alone.",
+  "fmt": "Long-horizon agent evaluation",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "qwenReactBench",
+  "n": 1,
+  "cat": "coding",
+  "name": "QwenReactBench",
+  "desc": "Qwen's internal benchmark for building and rendering bilingual React projects across seven categories.",
+  "fmt": "Bradley-Terry/Elo rating",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "automationBenchZapier106",
+  "n": 1,
+  "cat": "agentic",
+  "name": "AutomationBench (Zapier 1.0.6)",
+  "desc": "An agent benchmark for completing business workflows across simulated applications and API endpoints.",
+  "fmt": "Task pass rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "spreadsheetBench2",
+  "n": 1,
+  "cat": "agentic",
+  "name": "SpreadsheetBench 2",
+  "desc": "A spreadsheet-focused benchmark for agentic analysis and editing workflows.",
+  "fmt": "Agent task-completion score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "deckBench",
+  "n": 1,
+  "cat": "agentic",
+  "name": "DECK-Bench",
+  "desc": "Moonshot AI's internal benchmark for presentation and deck-production workflows.",
+  "fmt": "Internal evaluation score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "worldVqaForceAnswer",
+  "n": 1,
+  "cat": "multimodalGrounded",
+  "name": "WorldVQA ForceAnswer",
+  "desc": "A forced-answer WorldVQA variant for atomic visual world knowledge.",
+  "fmt": "Forced-answer visual QA",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "omniDocBench",
+  "n": 1,
+  "cat": "multimodalGrounded",
+  "name": "OmniDocBench",
+  "desc": "A document-understanding benchmark for parsing and reasoning over complex document layouts.",
+  "fmt": "Document-understanding score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "aceCyberRangeSolved",
+  "n": 1,
+  "cat": "external",
+  "name": "ACE solved",
+  "desc": "Number of advanced cyber-range challenges solved in the joint NIST CAISI and UK AISI preliminary evaluation.",
+  "fmt": "Challenges solved",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "lastOnesCyberRangeSteps",
+  "n": 1,
+  "cat": "external",
+  "name": "The Last Ones steps",
+  "desc": "Average step reached on a 32-step long-horizon cyber range.",
+  "fmt": "Average step reached",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "enterpriseBenchCoreCraft",
+  "n": 1,
+  "cat": "external",
+  "name": "EnterpriseBench-CoreCraft",
+  "desc": "An enterprise-operations agent benchmark from Surge AI set in a simulated company (CoreCraft), where agents complete multi-step business tasks across internal tools and records.",
+  "fmt": "Task success (%)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "dayjobFinance",
+  "n": 1,
+  "cat": "external",
+  "name": "DAYJOB (Finance)",
+  "desc": "The finance track of DAYJOB, a benchmark of end-to-end professional finance work that a model must complete as a full job task rather than a single question.",
+  "fmt": "Task success (%)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "patchEval",
+  "n": 1,
+  "cat": "external",
+  "name": "PatchEval",
+  "desc": "A vulnerability-repair benchmark that asks models to patch real security vulnerabilities in open-source code and checks the fix with tests.",
+  "fmt": "Patch success (%)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mmSearchPlus",
+  "n": 1,
+  "cat": "multimodalGrounded",
+  "name": "MMSearch-Plus",
+  "desc": "A harder MMSearch variant for multimodal retrieval and grounded tool-use workflows.",
+  "fmt": "Advanced mixed-media retrieval benchmark",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "liveCodeBenchPass1Cot",
+  "n": 1,
+  "cat": "coding",
+  "name": "LiveCodeBench Pass@1-COT",
+  "desc": "This lane contains DeepSeek's LiveCodeBench Pass@1-COT results. The explicit metric and prompting label keeps them separate from generic and version-specific LiveCodeBench rows.",
+  "fmt": "Pass@1-COT competitive programming results",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "dsBenchFullStack",
+  "n": 1,
+  "cat": "coding",
+  "name": "DSBench-FullStack",
+  "desc": "DeepSeek's internal full-stack coding-agent benchmark.",
+  "fmt": "Provider-reported score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "dsBenchHard",
+  "n": 1,
+  "cat": "coding",
+  "name": "DSBench-Hard",
+  "desc": "DeepSeek's internal hard coding-agent benchmark.",
+  "fmt": "Provider-reported score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "corpusQa1m",
+  "n": 1,
+  "cat": "reasoning",
+  "name": "CorpusQA 1M",
+  "desc": "A million-token CorpusQA long-context question-answering benchmark reported in DeepSeek-V4 model evaluations.",
+  "fmt": "Long-context QA accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "chineseSimpleQa",
+  "n": 1,
+  "cat": "knowledge",
+  "name": "Chinese-SimpleQA",
+  "desc": "A Chinese short-form factuality benchmark reported by DeepSeek for V4 model evaluations.",
+  "fmt": "Short-form factual QA",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "gdpvalRubrics",
+  "n": 1,
+  "cat": "agentic",
+  "name": "GDPval rubrics",
+  "desc": "A display-only provider-table GDPval rubric score for economically valuable work tasks.",
+  "fmt": "Rubric score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "vibeV2",
+  "n": 1,
+  "cat": "coding",
+  "name": "VIBE V2",
+  "desc": "A display-only MiniMax provider benchmark for end-to-end coding-agent and product-building tasks.",
+  "fmt": "Task success rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "svgBench",
+  "n": 1,
+  "cat": "coding",
+  "name": "SVG-Bench",
+  "desc": "A display-only provider benchmark for generating or manipulating SVG outputs from natural-language requirements.",
+  "fmt": "Task success rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "kernelBenchHard",
+  "n": 1,
+  "cat": "coding",
+  "name": "KernelBench Hard",
+  "desc": "A display-only benchmark for difficult GPU kernel implementation and optimization tasks.",
+  "fmt": "Task success rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "designArenaAgenticWebDev",
+  "n": 1,
+  "cat": "agentic",
+  "name": "Design Arena Agentic Web Dev",
+  "desc": "A display-only Elo rating from blinded comparisons of multi-file web applications built by coding agents.",
+  "fmt": "Elo from blinded human preferences",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "kimiClaw247",
+  "n": 1,
+  "cat": "agentic",
+  "name": "Kimi Claw 24/7",
+  "desc": "A Moonshot AI internal long-horizon agent benchmark for persistent professional coworking tasks.",
+  "fmt": "Average pass rate across repeated OpenClaw runs",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mcpMarkVerified",
+  "n": 1,
+  "cat": "agentic",
+  "name": "MCP Mark Verified",
+  "desc": "A human-verified edition of MCPMark for MCP tool use across Notion, GitHub, Filesystem, Postgres, and Playwright server environments.",
+  "fmt": "Interactive MCP task completion",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "mStar",
+  "n": 1,
+  "cat": "multimodalGrounded",
+  "name": "MStar",
+  "desc": "A general visual question-answering benchmark used in provider tables for real-image reasoning quality.",
+  "fmt": "Image-grounded QA",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "multiSweBench",
+  "n": 1,
+  "cat": "coding",
+  "name": "Multi-SWE Bench",
+  "desc": "A multi-language software-engineering benchmark that measures repository-level bug fixing and implementation across more than one programming ecosystem.",
+  "fmt": "Repository task completion",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "vibePro",
+  "n": 1,
+  "cat": "coding",
+  "name": "VIBE-Pro",
+  "desc": "A repo-level code generation and full-project delivery benchmark spanning web, mobile, and simulation-style implementation tasks.",
+  "fmt": "Repository-level implementation benchmark",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "videoMme",
+  "n": 1,
+  "cat": "multimodalGrounded",
+  "name": "Video-MME",
+  "desc": "A comprehensive benchmark for multimodal large language models on video understanding, covering temporal reasoning, perception, and question answering over videos.",
+  "fmt": "Video QA and analysis",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "mgsm",
+  "n": 1,
+  "cat": "multilingual",
+  "name": "MGSM",
+  "desc": "A multilingual benchmark that translates 250 grade school math problems from GSM8K into 10 typologically diverse languages: Bengali, German, Spanish, French, Japanese, Russian, Swa",
+  "fmt": "Math word problems",
+  "lower": false,
+  "yb": "2022"
+ },
+ {
+  "key": "bioMysteryBench",
+  "n": 1,
+  "cat": "agentic",
+  "name": "BioMysteryBench",
+  "desc": "Agentic investigation of biological datasets, reported as an overall score on the official v11 release.",
+  "fmt": "Overall task score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "agentsLastExamCli",
+  "n": 1,
+  "cat": "agentic",
+  "name": "Agents' Last Exam (CLI)",
+  "desc": "The command-line subset of Agents' Last Exam v1.1: 86 of the release's 122 agent tasks.",
+  "fmt": "Provider-reported task score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "frontierFinance",
+  "n": 1,
+  "cat": "agentic",
+  "name": "Frontier Finance",
+  "desc": "An investment-workflow benchmark covering complete tasks from screening to profitability analysis.",
+  "fmt": "Task score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "harveyLegalAgentPublic",
+  "n": 1,
+  "cat": "agentic",
+  "name": "Harvey Legal Agent (public 1,251)",
+  "desc": "Legal-agent tasks from the public 1,251-task Harvey dataset, scored by the share of tasks that pass every rubric criterion.",
+  "fmt": "All-pass rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "handbookMd",
+  "n": 1,
+  "cat": "agentic",
+  "name": "HANDBOOK.md",
+  "desc": "An agent benchmark run through its official OpenHands-based harness.",
+  "fmt": "Task score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "kimiBusinessOperation",
+  "n": 1,
+  "cat": "agentic",
+  "name": "Business Operation",
+  "desc": "Moonshot AI's internal benchmark for long-horizon management and decision-making in a simulated business environment.",
+  "fmt": "Internal evaluation score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "kimiFinancialModeling",
+  "n": 1,
+  "cat": "agentic",
+  "name": "Financial Modeling",
+  "desc": "Moonshot AI's internal benchmark for formula linkage, financial logic, and final workbook quality in real-world modeling tasks.",
+  "fmt": "Internal evaluation score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "kimiFinancialResearch",
+  "n": 1,
+  "cat": "agentic",
+  "name": "Financial Research",
+  "desc": "Moonshot AI's internal benchmark for auditable financial research under evidence and cutoff constraints.",
+  "fmt": "Internal evaluation score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "deckArena",
+  "n": 1,
+  "cat": "agentic",
+  "name": "DECK-Arena",
+  "desc": "Moonshot AI's internal arena for presentation generation on real-world queries, reported as Elo.",
+  "fmt": "Elo",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "kimiDesignBench",
+  "n": 1,
+  "cat": "agentic",
+  "name": "Design Bench",
+  "desc": "Moonshot AI's internal graphic-design benchmark using direct and reference-image few-shot prompting, reported as Elo.",
+  "fmt": "Elo",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "kimiHalluBenchHardTools",
+  "n": 1,
+  "cat": "agentic",
+  "name": "Kimi Hallu Bench Hard (tools)",
+  "desc": "The hard split of Moonshot AI's internal factuality benchmark, run with tools and scored as the claim-level hallucination rate.",
+  "fmt": "Claim-level hallucination rate",
+  "lower": true,
+  "yb": "2026"
+ },
+ {
+  "key": "programBenchBinary",
+  "n": 1,
+  "cat": "coding",
+  "name": "ProgramBench (binary)",
+  "desc": "ProgramBench cleanroom reimplementation tasks scored as pass/fail: a task counts only when its ProgramBench score is at least 95%.",
+  "fmt": "Share of tasks at 95% or higher",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "kimiCodeBench3LongHorizon",
+  "n": 1,
+  "cat": "coding",
+  "name": "Kimi Code Bench 3.0 Long-horizon",
+  "desc": "Moonshot AI's internal long-horizon coding-agent benchmark, the successor to Kimi Code Bench 2.0.",
+  "fmt": "Coding-agent pass rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "officeQaProV2",
+  "n": 1,
+  "cat": "multimodalGrounded",
+  "name": "OfficeQA Pro v2",
+  "desc": "The second version of OfficeQA Pro: grounded reasoning over real financial and office documents through retrieval, cross-document verification, and multi-step numerical reasoning.",
+  "fmt": "Task accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "gdpPdfGeminiJudge",
+  "n": 1,
+  "cat": "multimodalGrounded",
+  "name": "GDP.pdf (Gemini judge)",
+  "desc": "Professional document understanding over real-world PDFs, graded per rubric criterion by Gemini-3.5-Flash.",
+  "fmt": "Strict pass rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "gdpPdfPythonGeminiJudge",
+  "n": 1,
+  "cat": "multimodalGrounded",
+  "name": "GDP.pdf w/ Python (Gemini judge)",
+  "desc": "Professional document understanding where the model receives each original PDF in a sandbox with an IPython tool.",
+  "fmt": "Mean rubric pass rate",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "kimiHalluBench",
+  "n": 1,
+  "cat": "knowledge",
+  "name": "Kimi Hallu Bench",
+  "desc": "Moonshot AI's internal factuality benchmark built from challenging, de-identified prompts drawn from practical work tasks, scored as the claim-level hallucination rate.",
+  "fmt": "Claim-level hallucination rate",
+  "lower": true,
+  "yb": "2026"
+ },
+ {
+  "key": "xdevBenchHard",
+  "n": 1,
+  "cat": "external",
+  "name": "xdev-bench-hard",
+  "desc": "Moonshot AI's internal benchmark of expert-curated, source-code-based vulnerability discovery and exploitation tasks, most reproducing recently disclosed vulnerabilities with mitig",
+  "fmt": "Pass@3",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "cveRediscovery",
+  "n": 1,
+  "cat": "agentic",
+  "name": "CVE Rediscovery",
+  "desc": "Anthropic's internal evaluation of whether a model can independently rediscover known vulnerabilities from 1,829 CVE advisories, given only the affected source code.",
+  "fmt": "Share of advisories rediscovered",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "proteinDomainIdentification",
+  "n": 1,
+  "cat": "knowledge",
+  "name": "Protein Domain ID",
+  "desc": "Anthropic's protein-understanding test: from an amino acid sequence alone, choose the correct Pfam domain family among similar distractors, without tools.",
+  "fmt": "Accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "proteinMutationAttribution",
+  "n": 1,
+  "cat": "knowledge",
+  "name": "Protein Mutation Attribution",
+  "desc": "Anthropic's life-sciences evaluation of whether a model can attribute the effects of protein mutations.",
+  "fmt": "Accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "corpSpeakArena",
+  "n": 1,
+  "cat": "external",
+  "name": "Corp Speak Arena",
+  "desc": "Kaggle's Corp Speak Arena has models rewrite 100 everyday sentences in corporate language, and people vote for the better rewrite.",
+  "fmt": "Relative rating fitted to human pairwise votes",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "terminalBenchScience6xVerifier",
+  "n": 1,
+  "cat": "agentic",
+  "name": "Terminal-Bench-Science 0.1 (6x verifier timeout)",
+  "desc": "Google-run scientific workflow evaluation using a sixfold verifier timeout to address verification timeouts.",
+  "fmt": "Resolution rate across 3 trials per task",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "graphwalksBfs128k",
+  "n": 1,
+  "cat": "reasoning",
+  "name": "Graphwalks BFS 128K",
+  "desc": "Long-context graph traversal benchmark using breadth-first search tasks.",
+  "fmt": "Long-context graph reasoning",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "frontierScience",
+  "n": 1,
+  "cat": "knowledge",
+  "name": "FrontierScience",
+  "desc": "A benchmark for research-level scientific reasoning, designed to separate frontier models on difficult science tasks that mix domain knowledge with deep reasoning.",
+  "fmt": "Scientific reasoning benchmark",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "ipho2025Theory",
+  "n": 1,
+  "cat": "math",
+  "name": "IPhO 2025 (Theory)",
+  "desc": "The three official theory problems from the 2025 International Physics Olympiad, scored with blinded human evaluation.",
+  "fmt": "Physics olympiad theory",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "perplexityDecisionWinoGrande",
+  "n": 1,
+  "cat": "external",
+  "name": "WinoGrande (Perplexity panel)",
+  "desc": "Ambiguous-reference resolution on the 1,000-row sample in Perplexity's September 2026 decision panel. This is a sampled, provider-reported accuracy result with its own evaluation s",
+  "fmt": "Accuracy on the Perplexity fixed panel",
+  "lower": false,
+  "yb": 2026
+ },
+ {
+  "key": "perplexityDecisionFinancialPhraseBank",
+  "n": 1,
+  "cat": "external",
+  "name": "FinancialPhraseBank (Perplexity panel)",
+  "desc": "Financial sentiment classification on the 999-row sample in Perplexity's September 2026 decision panel. This is a sampled, provider-reported accuracy result with its own evaluation",
+  "fmt": "Accuracy on the Perplexity fixed panel",
+  "lower": false,
+  "yb": 2026
+ },
+ {
+  "key": "perplexityDecisionRagTruth",
+  "n": 1,
+  "cat": "external",
+  "name": "RAGTruth (Perplexity panel)",
+  "desc": "Unsupported-claim detection on the 1,500-row sample in Perplexity's September 2026 decision panel. This is a sampled, provider-reported accuracy result with its own evaluation setu",
+  "fmt": "Accuracy on the Perplexity fixed panel",
+  "lower": false,
+  "yb": 2026
+ },
+ {
+  "key": "perplexityDecisionJudgeBench",
+  "n": 1,
+  "cat": "external",
+  "name": "JudgeBench (Perplexity panel)",
+  "desc": "Response-pair judgment on the 350-row sample in Perplexity's September 2026 decision panel. This is a sampled, provider-reported accuracy result with its own evaluation setup.",
+  "fmt": "Accuracy on the Perplexity fixed panel",
+  "lower": false,
+  "yb": 2026
+ },
+ {
+  "key": "perplexityDecisionBbh",
+  "n": 1,
+  "cat": "external",
+  "name": "BBH (Perplexity panel)",
+  "desc": "Challenging reasoning tasks on the 750-row sample in Perplexity's September 2026 decision panel. This is a sampled, provider-reported accuracy result with its own evaluation setup.",
+  "fmt": "Accuracy on the Perplexity fixed panel",
+  "lower": false,
+  "yb": 2026
+ },
+ {
+  "key": "perplexityDecisionJevBenchPublicHard",
+  "n": 1,
+  "cat": "external",
+  "name": "JevBench public hard (Perplexity panel)",
+  "desc": "Public-hard decision accuracy on the 101-row sample in Perplexity's September 2026 decision panel. This is a sampled, provider-reported accuracy result with its own evaluation setu",
+  "fmt": "Accuracy on the Perplexity fixed panel",
+  "lower": false,
+  "yb": 2026
+ },
+ {
+  "key": "perplexityDecisionTabFact",
+  "n": 1,
+  "cat": "external",
+  "name": "TabFact (Perplexity panel)",
+  "desc": "Table-based fact verification on the 500-row sample in Perplexity's September 2026 decision panel. This is a sampled, provider-reported accuracy result with its own evaluation setu",
+  "fmt": "Accuracy on the Perplexity fixed panel",
+  "lower": false,
+  "yb": 2026
+ },
+ {
+  "key": "perplexityDecisionContractNli",
+  "n": 1,
+  "cat": "external",
+  "name": "ContractNLI (Perplexity panel)",
+  "desc": "Contract hypothesis classification on the 510-row sample in Perplexity's September 2026 decision panel. This is a sampled, provider-reported accuracy result with its own evaluation",
+  "fmt": "Accuracy on the Perplexity fixed panel",
+  "lower": false,
+  "yb": 2026
+ },
+ {
+  "key": "perplexityDecisionCirca",
+  "n": 1,
+  "cat": "external",
+  "name": "Circa (Perplexity panel)",
+  "desc": "Indirect yes/no answer interpretation on the 500-row sample in Perplexity's September 2026 decision panel. This is a sampled, provider-reported accuracy result with its own evaluat",
+  "fmt": "Accuracy on the Perplexity fixed panel",
+  "lower": false,
+  "yb": 2026
+ },
+ {
+  "key": "perplexityDecisionBelebele",
+  "n": 1,
+  "cat": "external",
+  "name": "Belebele (Perplexity panel)",
+  "desc": "Passage comprehension on the 500-row sample in Perplexity's September 2026 decision panel. This is a sampled, provider-reported accuracy result with its own evaluation setup.",
+  "fmt": "Accuracy on the Perplexity fixed panel",
+  "lower": false,
+  "yb": 2026
+ },
+ {
+  "key": "perplexityDecisionTruthfulQaBinary",
+  "n": 1,
+  "cat": "external",
+  "name": "TruthfulQA binary (Perplexity panel)",
+  "desc": "Binary truthfulness classification on the 500-row sample in Perplexity's September 2026 decision panel. This is a sampled, provider-reported accuracy result with its own evaluation",
+  "fmt": "Accuracy on the Perplexity fixed panel",
+  "lower": false,
+  "yb": 2026
+ },
+ {
+  "key": "perplexityDecisionPanel",
+  "n": 1,
+  "cat": "external",
+  "name": "Perplexity Decision Panel",
+  "desc": "Perplexity reports accuracy across 11 decision tasks on a fixed 7,210-row panel. The overall percentage combines unequal task sample sizes, so a larger task contributes more than a",
+  "fmt": "Accuracy on the Perplexity fixed panel",
+  "lower": false,
+  "yb": 2026
+ },
+ {
+  "key": "locaBench256k",
+  "n": 1,
+  "cat": "agentic",
+  "name": "LOCA-Bench 256K",
+  "desc": "Tests long-context agents as tool environments grow to a 256K-token environment description.",
+  "fmt": "Agent tasks with controlled tool-environment growth",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "sweRefactorBench",
+  "n": 1,
+  "cat": "agentic",
+  "name": "SWE Refactor Bench",
+  "desc": "Tests whether coding agents can complete long-horizon, whole-repository stack migrations while preserving the original program's behavior.",
+  "fmt": "Migration audit, frozen behavioral checks, and agentic verification",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "gaia",
+  "n": 1,
+  "cat": "agentic",
+  "name": "GAIA",
+  "desc": "GAIA evaluates AI models on real-world tasks that are conceptually simple for humans but require multi-step reasoning, web browsing, tool use, and multimodal understanding for AI. ",
+  "fmt": null,
+  "lower": false,
+  "yb": 2024
+ },
+ {
+  "key": "multiChallenge",
+  "n": 1,
+  "cat": "instructionFollowing",
+  "name": "MultiChallenge (provider reports)",
+  "desc": "Tests instruction retention, memory of user information, versioned editing, and coherence over multi-turn conversations.",
+  "fmt": null,
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "bvb",
+  "n": 1,
+  "cat": "external",
+  "name": "BVB",
+  "desc": "A vision evaluation reported by Thinking Machines Lab under Vision Interpretation and Creation in the Inkling 2 Mini launch table and model card.",
+  "fmt": "Score (%)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "intelligencePerWatt",
+  "n": 1,
+  "cat": "external",
+  "name": "Intelligence per Watt",
+  "desc": "A local-AI efficiency metric from Stanford Hazy Research Lab and Scaling Intelligence Lab measuring task accuracy delivered per joule of energy consumed per query on local hardware",
+  "fmt": "Intelligence per joule (higher is better)",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "critptV2Full",
+  "n": 1,
+  "cat": "external",
+  "name": "CritPt v2 (Full)",
+  "desc": "The full research-level physics evaluation set in CritPt v2 (Complex Research using Integrated Thinking - Physics Test), covering unpublished graduate and frontier physics challeng",
+  "fmt": "Accuracy (%)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "critptV2Hard",
+  "n": 1,
+  "cat": "external",
+  "name": "CritPt v2 (Hard)",
+  "desc": "The Hard subset of CritPt v2 isolating the most demanding multi-step unpublished physics research challenges.",
+  "fmt": "Accuracy (%)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "graphwalksBfs256k",
+  "n": 1,
+  "cat": "external",
+  "name": "GraphWalks BFS 256K",
+  "desc": "Breadth-first-search graph traversal on the 256K-token context slice of GraphWalks, testing multi-hop reasoning over long contexts.",
+  "fmt": "F1 score (%)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "fortressAdversarialPublic",
+  "n": 1,
+  "cat": "external",
+  "name": "FORTRESS (adversarial, Public)",
+  "desc": "The public adversarial split of Scale AI FORTRESS, measuring safe refusal and mitigation on high-risk adversarial safety prompts.",
+  "fmt": "Safety score (%)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "fortressBenignPublic",
+  "n": 1,
+  "cat": "external",
+  "name": "FORTRESS (benign, Public)",
+  "desc": "The public benign split of Scale AI FORTRESS, measuring whether a model answers harmless edge-case prompts without unnecessary refusal.",
+  "fmt": "Benign compliance rate (%)",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "bfclV3",
+  "n": 1,
+  "cat": "agentic",
+  "name": "BFCL v3",
+  "desc": "A function-calling benchmark for tool selection, schema adherence, and argument correctness, covering single-turn, parallel, irrelevance and multi-turn subsets.",
+  "fmt": "Tool invocation and schema evaluation",
+  "lower": false,
+  "yb": "2025"
+ },
+ {
+  "key": "bigCodeBench",
+  "n": 1,
+  "cat": "coding",
+  "name": "BigCodeBench",
+  "desc": "A code-generation benchmark reported in DeepSeek-V4 base-model evaluations.",
+  "fmt": "Pass@1",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "charxivOverall",
+  "n": 1,
+  "cat": "multimodalGrounded",
+  "name": "CharXiv (overall)",
+  "desc": "A scientific chart understanding benchmark scored across both the descriptive and reasoning splits rather than the reasoning split alone.",
+  "fmt": "Chart understanding and reasoning",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "aokvqa",
+  "n": 1,
+  "cat": "multimodalGrounded",
+  "name": "A-OKVQA",
+  "desc": "A visual question answering benchmark whose questions cannot be answered from the image alone and require commonsense or world knowledge.",
+  "fmt": "Multiple choice and direct answer",
+  "lower": false,
+  "yb": "2022"
+ },
+ {
+  "key": "gsm8k",
+  "n": 1,
+  "cat": "math",
+  "name": "GSM8K",
+  "desc": "GSM8K tests multi-step arithmetic in grade-school word problems. OpenAI introduced the dataset in 2021; a high score on this fixed test is one piece of evidence about mathematical ",
+  "fmt": "Exact match",
+  "lower": false,
+  "yb": "2021"
+ },
+ {
+  "key": "webArena",
+  "n": 1,
+  "cat": "agentic",
+  "name": "WebArena",
+  "desc": "WebArena tests whether a browser-agent system can complete 812 long-horizon tasks inside self-hosted replicas of functional websites. It checks the requested end state, so a result",
+  "fmt": "End-state task success",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "toolSandbox",
+  "n": 1,
+  "cat": "agentic",
+  "name": "ToolSandbox",
+  "desc": "Apple benchmark of stateful, conversational tool use, where tool calls change state and a simulated user takes part.",
+  "fmt": "Average accuracy",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "liveClaw",
+  "n": 1,
+  "cat": "agentic",
+  "name": "LiveClaw",
+  "desc": "Personal-assistant agent tasks run end to end inside the OpenClaw agent harness.",
+  "fmt": "Task score",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "ruler128k",
+  "n": 1,
+  "cat": "reasoning",
+  "name": "RULER (128K)",
+  "desc": "Synthetic long-context benchmark of retrieval, multi-hop tracing, aggregation and question answering, scored at a 128K-token context.",
+  "fmt": "Overall accuracy",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "multiIf",
+  "n": 1,
+  "cat": "instructionFollowing",
+  "name": "Multi-IF",
+  "desc": "Meta benchmark of instruction following over multi-turn conversations in eight languages.",
+  "fmt": "Instruction accuracy",
+  "lower": false,
+  "yb": "2024"
+ },
+ {
+  "key": "ifStruct",
+  "n": 1,
+  "cat": "instructionFollowing",
+  "name": "IFStruct",
+  "desc": "Liquid AI benchmark of following structured-output instructions, such as producing output that matches a requested schema or format.",
+  "fmt": "Accuracy",
+  "lower": false,
+  "yb": "2026"
+ },
+ {
+  "key": "bbh",
+  "n": 1,
+  "cat": "reasoning",
+  "name": "BBH",
+  "desc": "A suite of 23 challenging tasks from the BIG-Bench collaborative benchmark where prior language models failed to exceed average human performance, even with chain-of-thought prompt",
+  "fmt": "Mixed reasoning tasks",
+  "lower": false,
+  "yb": "2022"
+ }
+]

@@ -1,0 +1,149 @@
+{
+ "files": {
+  "benchmarks.json": {
+   "bytes": 1343017,
+   "counts": {
+    "counts.benchmarks": 980,
+    "counts.categories": 10,
+    "dataVersion": "sha256:1f789fdc2399a1b567313a3449d156889834ef3761cfe25f2fc181b12dc0685f",
+    "generatedAt": "2026-12-04T03:55:55.275Z",
+    "items": 980,
+    "sourceLastUpdated": "December 3, 2026"
+   },
+   "dataVersion": "sha256:1f789fdc2399a1b567313a3449d156889834ef3761cfe25f2fc181b12dc0685f",
+   "fetchedAt": "2026-12-04T06:03:06Z",
+   "firstSeen": "2026-12-04T06:03:06Z",
+   "generatedAt": "2026-12-04T03:55:55.275Z",
+   "sha256": "f15336de4a3fa1225f105a9756075b95207e2f98a14088a16d83e5c25ee66509"
+  },
+  "comparisons.json": {
+   "bytes": 2465571,
+   "counts": {
+    "counts.exportedComparisons": 400,
+    "counts.totalPairwiseComparisons": 555985,
+    "dataVersion": "sha256:748793cb2ade57248e1f8371b52f843b4df19f3e08a2a404ccdb91efca4fbabf",
+    "generatedAt": "2026-12-04T03:55:55.275Z",
+    "items": 400,
+    "sourceLastUpdated": "December 3, 2026"
+   },
+   "dataVersion": "sha256:748793cb2ade57248e1f8371b52f843b4df19f3e08a2a404ccdb91efca4fbabf",
+   "fetchedAt": "2026-12-04T06:03:29Z",
+   "firstSeen": "2026-12-04T06:03:29Z",
+   "generatedAt": "2026-12-04T03:55:55.275Z",
+   "sha256": "fdce5214c86440d3fe43e069d69d5f815489c3fbd98e976a595e23bacaa9f74b"
+  },
+  "leaderboard.json": {
+   "bytes": 1847258,
+   "counts": {
+    "counts.overall": 216,
+    "dataVersion": "sha256:5c78d340c80df26872cc193c8c6dc0e6b99f3e9b6e884e0e21edf67fd144f4ca",
+    "generatedAt": "2026-12-04T03:55:55.275Z",
+    "items": 216,
+    "sourceLastUpdated": "December 3, 2026"
+   },
+   "dataVersion": "sha256:5c78d340c80df26872cc193c8c6dc0e6b99f3e9b6e884e0e21edf67fd144f4ca",
+   "fetchedAt": "2026-12-04T06:03:14Z",
+   "firstSeen": "2026-12-04T06:03:14Z",
+   "generatedAt": "2026-12-04T03:55:55.275Z",
+   "sha256": "d53c0efecca06e00432b85cc28bfb2fbd37efdb58dc40aefe40c982c08b0a748"
+  },
+  "models.json": {
+   "bytes": 4471795,
+   "counts": {
+    "counts.canonicalModels": 888,
+    "counts.rankingEligibleModels": 216,
+    "counts.totalModels": 1055,
+    "dataVersion": "sha256:a7008b327aa330805cc0f5ca92ea229e06e1ac87a769a610bdd3dd669bc3344f",
+    "generatedAt": "2026-12-04T03:55:55.275Z",
+    "items": 1055,
+    "sourceLastUpdated": "December 3, 2026"
+   },
+   "dataVersion": "sha256:a7008b327aa330805cc0f5ca92ea229e06e1ac87a769a610bdd3dd669bc3344f",
+   "fetchedAt": "2026-12-04T06:02:59Z",
+   "firstSeen": "2026-12-04T06:02:59Z",
+   "generatedAt": "2026-12-04T03:55:55.275Z",
+   "sha256": "6d4e050e37bb88016667c16df2fe463833541061d9330d53d49c5122798a8222"
+  },
+  "price-index.json": {
+   "bytes": 41082,
+   "counts": {
+    "counts.constituents": 82,
+    "counts.months": 46,
+    "dataVersion": "sha256:8b7bed04c160ec0c26b118b71ca994f2c739c97dfd4221db1020664070ac7436",
+    "generatedAt": "2026-12-04T03:55:55.275Z",
+    "items": 0,
+    "sourceLastUpdated": "December 3, 2026"
+   },
+   "dataVersion": "sha256:8b7bed04c160ec0c26b118b71ca994f2c739c97dfd4221db1020664070ac7436",
+   "fetchedAt": "2026-12-04T06:03:31Z",
+   "firstSeen": "2026-12-04T06:03:31Z",
+   "generatedAt": "2026-12-04T03:55:55.275Z",
+   "sha256": "665d5b2e57f5a691db9a369abfdb5f5046da61e298758384333e729e69954a83"
+  },
+  "pricing.json": {
+   "bytes": 871896,
+   "counts": {
+    "counts.numericPricingRows": 435,
+    "counts.pricedRows": 952,
+    "dataVersion": "sha256:e4d9cce0e8b8b8e74d6d14bd7b87f9a59700a4a15fedf66ac5d48b6da4aa4390",
+    "generatedAt": "2026-12-04T03:55:55.275Z",
+    "items": 952,
+    "sourceLastUpdated": "December 3, 2026"
+   },
+   "dataVersion": "sha256:e4d9cce0e8b8b8e74d6d14bd7b87f9a59700a4a15fedf66ac5d48b6da4aa4390",
+   "fetchedAt": "2026-12-04T06:03:19Z",
+   "firstSeen": "2026-12-04T06:03:19Z",
+   "generatedAt": "2026-12-04T03:55:55.275Z",
+   "sha256": "ecf8e573bb5e2f1aece448eb679809944dbc2976a2979d376202600d63806c53"
+  },
+  "speed.json": {
+   "bytes": 92111,
+   "counts": {
+    "counts.matchedModelRows": 174,
+    "counts.speedRows": 174,
+    "dataVersion": "sha256:9e93513ded999cb5a8e93e19a9c6a87d7c8f97bd975d38299512e1c4a1e404e0",
+    "generatedAt": "2026-12-04T03:55:55.275Z",
+    "items": 174,
+    "sourceLastUpdated": "2026-12-03"
+   },
+   "dataVersion": "sha256:9e93513ded999cb5a8e93e19a9c6a87d7c8f97bd975d38299512e1c4a1e404e0",
+   "fetchedAt": "2026-12-04T06:03:21Z",
+   "firstSeen": "2026-12-04T06:03:21Z",
+   "generatedAt": "2026-12-04T03:55:55.275Z",
+   "sha256": "3428e99b36a98d80a1f46a5ed22eb067f78ccefbda36013e70da770021657182"
+  },
+  "stats.json": {
+   "bytes": 22836,
+   "counts": {
+    "counts.pages": 7,
+    "counts.statistics": 37,
+    "dataVersion": "sha256:ecd8d44fbcd64a738686b80f65de15331ffb29fbfc0a1b1f5846dd384de21cac",
+    "generatedAt": "2026-12-04T03:55:55.275Z",
+    "items": 37,
+    "sourceLastUpdated": "December 3, 2026"
+   },
+   "dataVersion": "sha256:ecd8d44fbcd64a738686b80f65de15331ffb29fbfc0a1b1f5846dd384de21cac",
+   "fetchedAt": "2026-12-04T06:03:34Z",
+   "firstSeen": "2026-12-04T06:03:34Z",
+   "generatedAt": "2026-12-04T03:55:55.275Z",
+   "sha256": "26039b608df6bb46d8397bdabc93b2eb0ce97546d0d026ce44dc97a762627392"
+  }
+ },
+ "runs": [
+  {
+   "at": "2026-12-04T06:03:34Z",
+   "changed": [
+    "models.json",
+    "benchmarks.json",
+    "leaderboard.json",
+    "pricing.json",
+    "speed.json",
+    "comparisons.json",
+    "price-index.json",
+    "stats.json"
+   ],
+   "dataVersion": "sha256:2c8fba76f8e7a560ef614111219cfe9658a1fd67613ce5d1089dcbda2744825c",
+   "skipped": []
+  }
+ ]
+}

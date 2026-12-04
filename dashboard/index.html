@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LLM Capability Atlas — December 2026</title>
+<meta name="description" content="Interactive capability radar for 351 LLMs, built from 8,105 benchmark results. Fourteen evidence-derived axes, measured and imputed scores, full provenance.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="hdr">
+  <button id="btnSide" title="toggle model sidebar (b)">
+    <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg>
+    <span data-en="Models" data-zh="模型">Models</span>
+  </button>
+  <h1 data-en="LLM Capability Atlas" data-zh="LLM 能力图谱">LLM Capability Atlas</h1>
+  <span class="sub" id="hdrSub">14 evidence-derived capability axes · 351 models</span>
+  <div class="right">
+    <span id="hdrMeta" class="tiny"></span>
+    <button id="btnLang" title="switch language (l)">EN / 中</button>
+    <button id="btnTheme" title="switch theme (t)">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="5.6"/><path d="M8 2.4a5.6 5.6 0 0 1 0 11.2z" fill="currentColor" stroke="none"/></svg>
+      <span data-en="Theme" data-zh="主题">Theme</span>
+    </button>
+  </div>
+</header>
+
+<div id="shell">
+  <aside id="side">
+    <div class="sideHead">
+      <h2 data-en="Selected" data-zh="已选模型">Selected</h2>
+      <span id="selCount" class="tiny"></span>
+    </div>
+    <div id="selList"></div>
+    <div id="opts"></div>
+
+    <h2 data-en="Presets" data-zh="预设组合">Presets</h2>
+    <div id="presets"></div>
+
+    <h2 data-en="All models" data-zh="全部模型">All models</h2>
+    <input id="search" type="text" placeholder="search 351 models…  ( / )" autocomplete="off" spellcheck="false">
+    <div class="tiny" style="margin:6px 0 2px"><span id="nShown"></span> <span data-en="shown · click to add or remove · max 8" data-zh="个 · 点击添加或移除 · 最多 8 个">shown · click to add or remove · max 8</span></div>
+    <div id="mList"></div>
+  </aside>
+
+  <main id="main">
+    <nav id="tabs">
+      <button data-tab="radar" class="on" data-en="Radar" data-zh="雷达图">Radar</button>
+      <button data-tab="table" data-en="All models" data-zh="全部模型">All models</button>
+      <button data-tab="corr" data-en="Axis correlations" data-zh="维度相关性">Axis correlations</button>
+      <button data-tab="scatter" data-en="Cost &amp; efficiency" data-zh="成本与效率">Cost &amp; efficiency</button>
+      <button data-tab="method" data-en="Method &amp; caveats" data-zh="方法与局限">Method &amp; caveats</button>
+      <span class="hint" data-en="data: BenchLM.ai bulk export (CC BY-NC 4.0) + vendor launch data" data-zh="数据：BenchLM.ai 批量导出（CC BY-NC 4.0）+ 厂商发布数据">data: BenchLM.ai bulk export (CC BY-NC 4.0) + vendor launch data</span>
+    </nav>
+
+    <section id="view-radar" class="view on">
+      <div id="snapshot"></div>
+      <div class="card" id="radarWrap">
+        <div id="radarBar"></div>
+        <svg id="radarSvg" role="img" aria-label="capability radar"></svg>
+      </div>
+      <div class="card">
+        <h3 class="ttl" data-en="Dimension breakdown" data-zh="维度明细">Dimension breakdown</h3>
+        <div class="tiny" style="margin-top:2px" data-en="● measured   ◐ partial (single family)   ○ inferred from other axes   ·   bracketed = 80% credible interval  ·  signed value = deviation from the model's own level (its profile)" data-zh="● 实测　◐ 部分实测（仅单一评测家族）　○ 由其他维度推断　·　方括号 = 80% 置信区间　·　正负号 = 相对自身水平的偏差（轮廓）">● measured   ◐ partial (single family)   ○ inferred from other axes   ·   bracketed = 80% credible interval  ·  signed value = deviation from the model's own level (its profile)</div>
+        <div id="dimTable" class="tblwrap"></div>
+      </div>
+    </section>
+
+    <section id="view-table" class="view">
+      <div class="card">
+        <input id="tq" type="text" placeholder="filter by name or provider" data-en-ph="filter by name or provider" data-zh-ph="按名称或厂商筛选" autocomplete="off" style="width:260px">
+        <select id="tcreator" style="margin-left:8px"></select>
+        <label class="tiny" style="margin-left:10px"><input type="checkbox" id="topen"> <span data-en="open weights only" data-zh="仅开放权重">open weights only</span></label>
+        <div class="tiny" style="margin-top:8px" data-en="level = general capability factor · dims = axes with direct evidence · click a row to add it to the radar" data-zh="level = 通用能力因子 · dims = 有直接证据的维度 · 点击行可加入雷达图">level = general capability factor · dims = axes with direct evidence · click a row to add it to the radar</div>
+      </div>
+      <div id="tableView"></div>
+    </section>
+
+    <section id="view-corr" class="view">
+      <div class="card">
+        <h3 class="ttl" data-en="How independent are the axes?" data-zh="这些维度有多独立？">How independent are the axes?</h3>
+        <p class="tiny" data-en="Pearson correlation of the 14 axis scores. Switch between the raw matrix and the residual matrix that removes each model's overall level."
+           data-zh="14 个维度分数的 Pearson 相关系数。可切换原始矩阵，或剔除每个模型总体水平后的残差矩阵。">Pearson correlation of the 14 axis scores. Switch between the raw matrix and the residual matrix that removes each model's overall level.</p>
+        <div class="seg" id="corrCtl" style="margin:4px 0 8px"></div>
+        <div id="corrWrap"></div>
+        <div id="corrTable" class="tblwrap" style="margin-top:14px"></div>
+      </div>
+    </section>
+
+    <section id="view-scatter" class="view">
+      <div class="card">
+        <h3 class="ttl" data-en="What does capability cost?" data-zh="能力要花多少钱？">What does capability cost?</h3>
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:4px">
+          <label class="tiny" for="smetric" data-en="x axis:" data-zh="X 轴：">x axis:</label>
+          <select id="smetric">
+            <option value="pout" data-en="output price ($/M)" data-zh="输出价格（$/百万）">output price ($/M)</option>
+            <option value="pin" data-en="input price ($/M)" data-zh="输入价格（$/百万）">input price ($/M)</option>
+            <option value="tps" data-en="output speed (tok/s)" data-zh="输出速度（tok/s）">output speed (tok/s)</option>
+            <option value="ctx" data-en="context window" data-zh="上下文窗口">context window</option>
+          </select>
+          <span class="tiny" data-en="click a dot to add it to the radar · highlighted = selected" data-zh="点击圆点加入雷达图 · 高亮 = 已选">click a dot to add it to the radar · highlighted = selected</span>
+        </div>
+        <div id="scatterWrap"></div>
+        <div id="scatterNotes"></div>
+      </div>
+    </section>
+
+    <section id="view-method" class="view">
+      <div class="card meth">
+        <h3 data-en="Method" data-zh="方法">Method</h3>
+        <p data-en="Scores are not a benchmark average. Every published number — 8,105 results over 351 models and 275 benchmarks from the BenchLM.ai bulk export, plus vendor-reported launch numbers for Qwen4-35B-A3B and nine historical models — was first mapped to an axis and to a benchmark family (near-duplicate instruments such as SWE-Bench Verified and the SWE-Bench 1.x series are one family, so an axis cannot be won by repeating the same test). A single graded-response model was then fitted jointly to all of it:"
+           data-zh="分数不是基准平均。所有已公布结果——来自 BenchLM.ai 批量导出的 8,105 条、覆盖 351 个模型与 275 个基准，外加 Qwen4-35B-A3B 与九个历史模型的厂商发布数据——先映射到维度，再映射到评测家族（SWE-Bench Verified 与 SWE-Bench 1.x 系列视为同一家族，因此同一类测试重复出现不能把某个维度抬高）。随后用一个统一的等级反应模型联合拟合全部数据：">Scores are not a benchmark average. Every published number — 8,105 results over 351 models and 275 benchmarks from the BenchLM.ai bulk export, plus vendor-reported launch numbers for Qwen4-35B-A3B and nine historical models — was first mapped to an axis and to a benchmark family (near-duplicate instruments such as SWE-Bench Verified and the SWE-Bench 1.x series are one family, so an axis cannot be won by repeating the same test). A single graded-response model was then fitted jointly to all of it:</p>
+        <p style="text-align:center;padding:8px 0"><code>y<sub>i,b</sub> = b<sub>b</sub> + a<sub>b</sub> · (θ<sub>i</sub> + δ<sub>i,axis(b)</sub>) + ε</code></p>
+        <p data-en="θ is a model's general capability level, δ is how much better or worse it is on one particular axis (its profile), b and a are each benchmark's difficulty and discrimination, y is the normalised score. The fit uses robust weights <code>w = n/(n + 10)</code> so ten noisy items weigh about half of thirty-five, clamps discrimination to [0.45, 2.8], and shrinks δ towards zero with τ = 0.34 — a model needs real, repeated evidence to look specialised. Axes are 50 + 15.5·θ with δ added, so 50 ≈ the median model of this population, ~85 the frontier, ~25 a two-year-old model pitched against 2026 benchmark difficulty."
+           data-zh="θ 是模型的通用能力水平，δ 是它在某个特定维度上相对自身的好或差（即轮廓），b 与 a 分别是每个基准的难度与区分度，y 是归一化分数。拟合使用稳健权重 <code>w = n/(n + 10)</code>（10 道噪声题约等于 35 道题的一半权重），区分度截断在 [0.45, 2.8]，并以 τ = 0.34 把 δ 向零收缩——模型需要真实且重复的证据才会显得“专精”。维度分数为 50 + 15.5·θ 再加 δ，因此 50 ≈ 该总体的中位模型，约 85 为前沿，约 25 相当于拿两年前的模型去跑 2026 年的基准难度。">θ is a model's general capability level, δ is how much better or worse it is on one particular axis (its profile), b and a are each benchmark's difficulty and discrimination, y is the normalised score. The fit uses robust weights <code>w = n/(n + 10)</code> so ten noisy items weigh about half of thirty-five, clamps discrimination to [0.45, 2.8], and shrinks δ towards zero with τ = 0.34 — a model needs real, repeated evidence to look specialised. Axes are 50 + 15.5·θ with δ added, so 50 ≈ the median model of this population, ~85 the frontier, ~25 a two-year-old model pitched against 2026 benchmark difficulty.</p>
+        <p data-en="Missing cells are filled by a second regression: a model's δ on an axis it never took is predicted from its δ on the axes it did take (cross-validated per axis, median r = 0.83). Where an axis has no direct evidence at all the estimate is its level — the prior, not a measurement. Every cell therefore carries a tier: <b>● measured</b> (≥ 2 benchmark families), <b>◐ partial</b> (one family), <b>○ inferred</b> (from other axes), and <b>not supported</b> where the modality itself is absent (video for a text-only model, images for a text-only model). Only ~5 % of the model × axis grid is directly measured, which is exactly why the imputation is the honest way to show a full radar."
+           data-zh="缺失的格子由第二个回归填补：用模型在已测维度上的 δ 预测它尚未测过的维度的 δ（按维度交叉验证，中位 r = 0.83）。若某维度完全没有直接证据，估计值就取它的总体水平——这是先验，不是测量。因此每个格子都带层级：<b>● 实测</b>（≥ 2 个评测家族）、<b>◐ 部分实测</b>（单一家族）、<b>○ 推断</b>（由其他维度推得），以及仅当模态本身不存在时的“<b>不支持</b>”（纯文本模型没有视频，也没有图像输入）。模型 × 维度网格中只有约 5% 是直接测得的，所以插补才是展示完整雷达图的诚实办法。">Missing cells are filled by a second regression: a model's δ on an axis it never took is predicted from its δ on the axes it did take (cross-validated per axis, median r = 0.83). Where an axis has no direct evidence at all the estimate is its level — the prior, not a measurement. Every cell therefore carries a tier: <b>● measured</b> (≥ 2 benchmark families), <b>◐ partial</b> (one family), <b>○ inferred</b> (from other axes), and <b>not supported</b> where the modality itself is absent (video for a text-only model, images for a text-only model). Only ~5 % of the model × axis grid is directly measured, which is exactly why the imputation is the honest way to show a full radar.</p>
+        <div class="stat" id="statBlock">
+          <div><b>0.89</b><span data-en="block-holdout r (whole model×axis cells hidden)" data-zh="整块留出 r（隐藏整个模型×维度格）">block-holdout r (whole model×axis cells hidden)</span></div>
+          <div><b>0.92</b><span data-en="cell-holdout r (RMSE 0.75 latent ≈ 12 pts)" data-zh="单格留出 r（RMSE 0.75 潜变量 ≈ 12 分）">cell-holdout r (RMSE 0.75 latent ≈ 12 pts)</span></div>
+          <div><b>0.90</b><span data-en="Spearman vs. AA Intelligence Index (not fitted)" data-zh="与 AA 智能指数（未参与拟合）的 Spearman">Spearman vs. AA Intelligence Index (not fitted)</span></div>
+          <div><b>0.12</b><span data-en="split-half reliability of the profile δ — think hints, not findings" data-zh="轮廓 δ 的分半信度 —— 只当线索，别当结论">split-half reliability of the profile δ — think hints, not findings</span></div>
+        </div>
+        <h3 data-en="What this can and cannot tell you" data-zh="它能告诉你什么，不能告诉你什么">What this can and cannot tell you</h3>
+        <ul class="clean">
+          <li data-en="<b>Levels are solid.</b> Held-out benchmark cells are predicted at r = 0.92 and whole hidden model×axis blocks at r = 0.89, and the level correlates 0.90 with the Artificial Analysis Intelligence Index, which was never used in the fit." data-zh="<b>水平是可靠的。</b> 留出的基准格子预测相关 r = 0.92、整块隐藏的模型×维度格 r = 0.89，且水平与从未参与拟合的 Artificial Analysis Intelligence Index 相关达 0.90。"><b>Levels are solid.</b> Held-out benchmark cells are predicted at r = 0.92 and whole hidden model×axis blocks at r = 0.89, and the level correlates 0.90 with the Artificial Analysis Intelligence Index, which was never used in the fit.</li>
+          <li data-en="<b>Profiles are small — and only partly reproducible.</b> Split-half reliability of the deviations is 0.12 (0.27–0.38 for knowledge, vision, video). Axes correlate 0.92 on raw scores; after removing each model's level the mean residual correlation is −0.06. Most models are generalists, so they share one shape and the radar separates them mainly by size. Real deviations exist but are few: GPT-6.1 Sol is +21 on mathematics and −11 on long context, Mercury 2.5 is +16 on agentic use and −17 on work automation." data-zh="<b>轮廓差异既小、又只部分可复现。</b> 偏差的分半信度仅 0.12（知识、视觉、视频为 0.27–0.38）。原始分数的维度间平均相关高达 0.92；剔除各模型水平后，残差平均相关仅 −0.06。大多数模型是通才，形状相似，雷达图主要按“大小”把它们分开。真实偏差不多但确实存在：GPT-6.1 Sol 数学 +21、长上下文 −11；Mercury 2.5 智能体 +16、办公自动化 −17。"><b>Profiles are small — and only partly reproducible.</b> Split-half reliability of the deviations is 0.12 (0.27–0.38 for knowledge, vision, video). Axes correlate 0.92 on raw scores; after removing each model's level the mean residual correlation is −0.06. Most models are generalists, so they share one shape and the radar separates them mainly by size. Real deviations exist but are few: GPT-6.1 Sol is +21 on mathematics and −11 on long context, Mercury 2.5 is +16 on agentic use and −17 on work automation.</li>
+          <li data-en="<b>The general factor dominates everything.</b> Capability is largely one thing; the axes are a decomposition of it, not fourteen independent talents. Read the radar as a shape *given* a size, not as fourteen separate verdicts." data-zh="<b>通用因子压倒一切。</b> 能力在很大程度上是一件事；这些维度是对它的分解，而不是十四种彼此独立的才能。请把雷达图理解为“给定大小之下的形状”，而不是十四份独立结论。"><b>The general factor dominates everything.</b> Capability is largely one thing; the axes are a decomposition of it, not fourteen independent talents. Read the radar as a shape *given* a size, not as fourteen separate verdicts.</li>
+          <li data-en="<b>The three radar modes answer different questions.</b> <i>Absolute</i> is the true 0–100 score. <i>Window</i> applies one shared min–max zoom to every plotted value (ring labels show the window) so overlapping lines become readable — ordering never changes. <i>Profile ±</i> plots deviation from each model's own level, magnified, which is the only mode where the shape alone is the message." data-zh="<b>三种雷达模式回答不同的问题。</b> <i>绝对值</i> 是真实的 0–100 分数。<i>窗口</i> 对全部绘图数值施加统一的最大-最小缩放（环上标注了窗口范围），让重叠的线可读——排序永不变。<i>轮廓偏差</i> 画的是相对各模型自身水平的偏差（已放大），也是唯一“形状本身就是信息”的模式。"><b>The three radar modes answer different questions.</b> <i>Absolute</i> is the true 0–100 score. <i>Window</i> applies one shared min–max zoom to every plotted value (ring labels show the window) so overlapping lines become readable — ordering never changes. <i>Profile ±</i> plots deviation from each model's own level, magnified, which is the only mode where the shape alone is the message.</li>
+          <li data-en="<b>Old models look bad on purpose.</b> The scale is difficulty-calibrated to December 2026 benchmarks: Claude 3.5 Sonnet sits at 37, GPT-4 Turbo at 25, because that is how they score against today's instruments, not because they were weak when released. Use the release column when comparing across eras." data-zh="<b>老模型分数低是刻意的。</b> 量表按 2026 年 12 月的基准难度校准：Claude 3.5 Sonnet 为 37，GPT-4 Turbo 为 25，这是它们面对今天评测工具的成绩，而不是发布时很弱。跨代比较请参考发布时间列。"><b>Old models look bad on purpose.</b> The scale is difficulty-calibrated to December 2026 benchmarks: Claude 3.5 Sonnet sits at 37, GPT-4 Turbo at 25, because that is how they score against today's instruments, not because they were weak when released. Use the release column when comparing across eras.</li>
+          <li data-en="<b>Thin evidence is labelled, not hidden.</b> A model measured on two axes gets a level with wide error bars, a “thin data” badge, and a profile that is mostly priors. A 37-point spread on eight benchmarks (Sarvam 105B) is an artefact of one axis resting on one instrument, not a discovered talent." data-zh="<b>证据薄弱会被标注，而不是藏起来。</b> 只在两个维度上测过的模型，其水平带有很宽的误差条，并标有“数据少”徽章，轮廓基本是先验。Sarvam 105B 在八个基准上出现 37 分的极差，是“某一维度只靠一件工具”造成的假象，而不是发现了新才能。"><b>Thin evidence is labelled, not hidden.</b> A model measured on two axes gets a level with wide error bars, a “thin data” badge, and a profile that is mostly priors. A 37-point spread on eight benchmarks (Sarvam 105B) is an artefact of one axis resting on one instrument, not a discovered talent.</li>
+          <li data-en="<b>Benchmarks are contaminated, versioned and differently configured.</b> Reasoning effort, tool access, pass@1 vs pass@k and harness choice move scores by several points. Normalisation removes the average effect, not the noise. Treat differences under ~3 points as ties." data-zh="<b>基准被测污、有版本差异、配置各异。</b> 推理强度、工具可用性、pass@1 与 pass@k、评测框架的选择都会让分数差上几分。归一化只能去掉平均效应，去不掉噪声。约 3 分以内的差异请视为持平。"><b>Benchmarks are contaminated, versioned and differently configured.</b> Reasoning effort, tool access, pass@1 vs pass@k and harness choice move scores by several points. Normalisation removes the average effect, not the noise. Treat differences under ~3 points as ties.</li>
+        </ul>
+        <h3 data-en="Sources & reproduction" data-zh="数据来源与复现">Sources & reproduction</h3>
+        <p class="tiny" data-en="Scores, benchmark metadata, pricing and throughput: BenchLM.ai bulk export, retrieved 2026-12-03 (CC BY-NC 4.0). Qwen4-35B-A3B and nine historical models carry hand-entered vendor launch numbers because the aggregate coverage for them is thin or missing. Parameters, context, price, licence and modality live in <code>data/curated/model_meta.csv</code> (one typed row per model, with a <code>*_source</code> column per fact); scores in <code>data/curated/scores_long.csv</code>. Rebuild with <code>analysis/01_matrix.py → 08_meta.py → manual_scores.py → 04_panel.py → 05_impute.py → 05_export.py → 06_build.py</code>; <code>analysis/07_validate.py</code> reproduces every number on this page. Refresh the upstream data with <code>update.py</code>." data-zh="分数、基准元数据、价格与吞吐：BenchLM.ai 批量导出，2026-12-03 获取（CC BY-NC 4.0）。Qwen4-35B-A3B 与九个历史模型使用人工录入的厂商发布数据，因为它们在聚合源中的覆盖过薄或缺失。参数量、上下文、价格、许可证与模态存于 <code>data/curated/model_meta.csv</code>（每模型一行、类型化字段，且每个事实带 <code>*_source</code> 列）；分数存于 <code>data/curated/scores_long.csv</code>。重建顺序：<code>analysis/01_matrix.py → 08_meta.py → manual_scores.py → 04_panel.py → 05_impute.py → 05_export.py → 06_build.py</code>；<code>analysis/07_validate.py</code> 可复现本页所有数字。上游数据用 <code>update.py</code> 刷新。">Scores, benchmark metadata, pricing and throughput: BenchLM.ai bulk export, retrieved 2026-12-03 (CC BY-NC 4.0). Qwen4-35B-A3B and nine historical models carry hand-entered vendor launch numbers because the aggregate coverage for them is thin or missing. Parameters, context, price, licence and modality live in <code>data/curated/model_meta.csv</code> (one typed row per model, with a <code>*_source</code> column per fact); scores in <code>data/curated/scores_long.csv</code>. Rebuild with <code>analysis/01_matrix.py → 08_meta.py → manual_scores.py → 04_panel.py → 05_impute.py → 05_export.py → 06_build.py</code>; <code>analysis/07_validate.py</code> reproduces every number on this page. Refresh the upstream data with <code>update.py</code>.</p>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div id="drawer"><div id="drawerIn"></div></div>
+<div id="tooltip"></div>
+
+<script src="atlas_data.js"></script>
+<script src="app.js"></script>
+<script src="i18n.js"></script>
+</body>
+</html>
