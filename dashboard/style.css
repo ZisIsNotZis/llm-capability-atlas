@@ -167,12 +167,32 @@ tr:hover td{background:var(--hov)}
 .kv .k{color:var(--fg3)}
 .mini{height:10px;width:100%;background:var(--panel2);border-radius:3px;overflow:hidden;display:flex;gap:1px}
 .mini i{display:block;border-radius:1px}
-.meth p{color:var(--fg2);font-size:14px;line-height:1.65;max-width:80ch;margin:0 0 11px}
-.meth code{font-family:var(--mono);font-size:12.5px;background:var(--panel2);padding:1px 5px;border-radius:4px;color:var(--fg)}
-.meth ul{color:var(--fg2);font-size:14px;line-height:1.65;max-width:80ch}
-.stat{display:flex;gap:30px;flex-wrap:wrap;margin:10px 0 4px}
+/* method tab: a responsive grid of cards, prose wraps to whatever width the card has —
+   no fixed measure, so a wide screen is used instead of a narrow column in the middle */
+.methGrid{display:grid;grid-template-columns:1fr;gap:12px;align-items:start}
+@media (min-width:1100px){.methGrid{grid-template-columns:1fr 1fr}}
+.msec{padding:16px 20px 15px}
+.msec.wide{grid-column:1/-1}
+.msec h3{margin:0 0 9px;font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--fg3);font-weight:600}
+.msec p{color:var(--fg2);font-size:14.5px;line-height:1.62;margin:0 0 10px}
+.msec p:last-child{margin-bottom:0}
+.msec code{font-family:var(--mono);font-size:12.5px;background:var(--panel2);padding:1px 5px;border-radius:4px;color:var(--fg)}
+.msec .formula{text-align:center;padding:12px 0 14px;margin:0}
+.msec .formula code{background:none;padding:0;font-size:14px;color:var(--fg)}
+.msec ul.clean{margin:0;padding-left:18px;color:var(--fg2);font-size:14.5px;line-height:1.58}
+.msec ul.clean li{margin:0 0 9px}
+.msec ul.clean li:last-child{margin-bottom:0}
+@media (min-width:1320px){
+  .msec ul.clean.two{columns:2;column-gap:40px}
+  .msec.wide .stat{display:grid;grid-template-columns:repeat(4,1fr);gap:14px 30px}
+  .msec.wide .stat div b{font-size:22px}
+  .msec:not(.wide) .stat{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px}
+  .msec:not(.wide) .stat div b{font-size:19px}
+  .msec ul.clean.two li{break-inside:avoid}
+}
+.stat{display:flex;gap:16px 28px;flex-wrap:wrap;margin:4px 0 2px}
 .stat div b{display:block;font-family:var(--mono);font-size:20px;color:var(--fg);font-weight:600}
-.stat div span{font-size:11.5px;color:var(--fg3)}
+.stat div span{font-size:11.5px;line-height:1.35;color:var(--fg3);display:block;max-width:190px}
 .split2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 
 @media (max-width:1250px){

@@ -214,15 +214,40 @@
     });
   }
 
+  // ---- search: order-free token matching, so "flash qwen" finds "Qwen3.8-Flash-Next",
+  // "qwen38" finds it too (punctuation is stripped from the haystack), and every token has
+  // to appear somewhere in the name, id, creator or family.
+  const normQ = (s) => String(s || "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, " ").trim();
+  const squashQ = (s) => String(s || "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "");
+  function searchHit(m, raw) {
+    const q = normQ(raw);
+    if (!q) return true;
+    const hay = normQ(m.name + " " + m.creator + " " + m.id + " " + (m.family || ""));
+    const hayS = squashQ(m.name) + "|" + squashQ(m.creator) + "|" + squashQ(m.id) + "|" + squashQ(m.family || "");
+    const toks = q.split(" ");
+    return toks.every((t) => hay.indexOf(t) >= 0 || hayS.indexOf(t) >= 0);
+  }
+  function searchRank(m, raw) {
+    const q = normQ(raw);
+    if (!q) return 0;
+    const n = normQ(m.name), toks = q.split(" ");
+    let r = 0;
+    if (n.indexOf(q) === 0) r += 4;                 // whole query starts the name
+    else if (n.indexOf(q) >= 0) r += 2;             // whole query inside the name
+    toks.forEach((t) => { if (n.split(" ").indexOf(t) >= 0) r += 1; });
+    return r;
+  }
+
   function renderModelList() {
-    const q = state.tFilter.q.toLowerCase();
+    const q = state.tFilter.q;
     const list = $("#mList");
-    const matches = (m) => !q || m.name.toLowerCase().includes(q) || m.creator.toLowerCase().includes(q) || m.id.includes(q);
+    const matches = (m) => searchHit(m, q);
     const pool = MODELS.filter(matches);
     // plotted models stay pinned at the top (subtle: a colour rail + tick, not a second list),
     // but search still filters them out like any other row
     const sel = state.sel.map((id) => MODELS[MI[id]]).filter((m) => m && matches(m));
-    const rest = pool.filter((m) => !state.cidx.hasOwnProperty(m.id)).sort((a, b) => (b.level || 0) - (a.level || 0));
+    const rest = pool.filter((m) => !state.cidx.hasOwnProperty(m.id)).sort((a, b) =>
+      q ? (searchRank(b, q) - searchRank(a, q)) || (b.level || 0) - (a.level || 0) : (b.level || 0) - (a.level || 0));
     const rows = sel.concat(rest);
     list.innerHTML = "";
     const frag = document.createDocumentFragment();
@@ -340,8 +365,12 @@
       const dimmed = dimming && state.hi !== id;
       const op = dimmed ? 0.18 : ghost === id ? 0.95 : 1;
       if (state.opts.ci) {
-        h += `<path d="${pathFor(id, "hi")}" style="fill:${c};fill-opacity:.045;stroke:${c};stroke-opacity:.22" stroke-width="1"/>`;
-        h += `<path d="${pathFor(id, "lo")}" style="fill:none;stroke:${c};stroke-opacity:.22" stroke-width="1" stroke-dasharray="2 4"/>`;
+        // one annulus between the low and the high polygon (even-odd fill): reads as a soft
+        // halo around the line instead of two competing dashed outlines
+        const dHi = pathFor(id, "hi"), dLo = pathFor(id, "lo");
+        if (dHi !== dLo) {
+          h += `<path d="${dHi}${dLo}" fill="${c}" fill-rule="evenodd" fill-opacity="${dimmed ? 0.03 : ghost === id ? 0.11 : 0.07}" stroke="none"/>`;
+        }
       }
       // a filled area per series gets muddy fast; keep it faint and let the stroke carry the line
       // stacked fills turn the middle of the circle to mud: fade each series as the set grows
@@ -513,7 +542,7 @@
   function renderTable() {
     const f = state.tFilter;
     let rows = MODELS.filter((m) => (!f.creator || m.creator === f.creator) && (!f.open || m.open) &&
-      (!f.q || m.name.toLowerCase().includes(f.q.toLowerCase()) || m.creator.toLowerCase().includes(f.q.toLowerCase())));
+      searchHit(m, f.q));
     const k = state.tSort.key, dir = state.tSort.dir;
     rows.sort((a, b) => {
       let x = a[k], y = b[k];
