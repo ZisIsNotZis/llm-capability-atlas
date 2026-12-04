@@ -4,8 +4,9 @@ An interactive, evidence-derived capability comparison of 351 LLMs — from 8 B 
 December-2026 frontier systems — on 14 capability axes that were *derived from* 8,105 benchmark
 scores rather than hand-picked one-per-field.
 
-**Open `docs/index.html` (or `dashboard/atlas.html`) in a browser.** One file, 0.74 MB, no
-network, no build step, works from `file://`. English / 中文 switch in the header.
+**Live: <https://zisisnotzis.github.io/llm-capability-atlas/>** — or open `docs/index.html`
+(= `dashboard/atlas.html`) directly: one file, 0.74 MB, no network, no build step, works from
+`file://`. English / 中文 switch in the header.
 
 ![Radar view](docs/screenshot.png)
 

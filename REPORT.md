@@ -4,8 +4,12 @@ A 14-axis capability comparison of **351 models** (1,055 in the source dataset) 
 (8,105 individual scores), built from public benchmark data and one fitted latent scale, delivered as
 a self-contained interactive dashboard (`dashboard/atlas.html`).
 
-Everything here is reproducible from `analysis/` (`01_matrix.py` → `04_panel.py` → `05_impute.py` →
-`05_export.py` → `06_build.py`); raw data is kept in `data/raw/`, curated tables in `data/curated/`.
+Live at **https://zisisnotzis.github.io/llm-capability-atlas/** (repository:
+`ZisIsNotZis/llm-capability-atlas`). Everything here is reproducible: `python update.py` refetches
+and rebuilds, or `python update.py --offline` rebuilds from the data on disk. Raw data is kept in
+`data/raw/`, curated and typed tables in `data/curated/`, and the analysis runs
+`01_matrix.py` → `08_meta.py` → `manual_scores.py` → `04_panel.py` → `05_impute.py` →
+`05_export.py` → `06_build.py` → `07_validate.py`.
 
 ---
 
@@ -177,6 +181,28 @@ Caveat: 9 benchmarks is thin. Its level has a ±3 pt interval and its profile is
 - Light/dark switch (◐, key `t`), remembered in `localStorage`; hash URLs
   (`#radar?theme=dark`, `#radar?d=agent:qwen4-35b-a3b`) are shareable and were used for the
   screenshots in this build.
+- **English / 中文 switch** (EN / 中, key `l`): the UI, Method tab, tooltips and draw-table
+  labels translate in place (`dashboard/i18n.js`, dictionary + regex rules applied to rendered
+  text nodes, so switching back and forth is lossless); benchmark names, model names and
+  vendor-published descriptions stay in their original English, because translating the name of
+  an instrument would make it unverifiable. `?lang=zh` and `localStorage` persist the choice.
+
+### Keeping it current
+
+Two layers, because most of what an update needs is machine-readable and a small part is not.
+
+| layer | mechanism | what it covers |
+|---|---|---|
+| scripted | `python update.py` | the BenchLM.ai bulk export: manifest with per-file sha256, so unchanged files are skipped rather than re-diffed; changed files are archived to `data/raw/_archive/<date>/` before being replaced; a >15 % shrink in any file aborts the rebuild (that guard catches upstream schema breaks); then the full pipeline runs and `07_validate.py` prints the numbers in §2 |
+| agent | `.agents/skills/atlas-update/SKILL.md` | the prose-only facts: a model released this morning with only a launch chart, its parameter count, whether it is Apache-2.0 or a community licence, whether a dated checkpoint is a new tier. The agent writes `data/curated/meta_manual.csv` (metadata overrides) and `analysis/manual_scores.py` (launch scores), then rebuilds with `--offline` |
+
+Metadata is typed rather than prose: `data/curated/model_meta.csv` carries 351 rows × 31 columns
+(parameters total/active, context tokens, input/output prices, licence, modalities, speed,
+release date, family) with a `*_source` column per field recording whether the value came from the
+vendor, from the bulk feed, from a creator default, or is unknown — 246 of 351 parameter counts are
+deliberately blank because no source publishes them. `docs/DATA_MODEL.md` documents every file and
+unit; `docs/MAINTENANCE.md` documents the pipeline, the verification thresholds and the failure
+modes.
 
 ## 6. Limitations
 
@@ -210,15 +236,18 @@ Caveat: 9 benchmarks is thin. Its level has a ±3 pt interval and its profile is
 data/raw/            models.json, benchmarks.json, pricing.json, speed.json (BenchLM bulk)
 data/curated/        scores_long.csv, models.csv, manual_scores.csv, bench_meta.json,
                      panel_fit.npz, dim_scores.csv, dim_scores_imp.csv, impute_validation.csv
-analysis/            dimensions.py, 01_matrix.py, manual_scores.py, 04_panel.py, 05_impute.py,
-                     05_export.py, 06_build.py, 07_validate.py
+analysis/            dimensions.py, 01_matrix.py, 08_meta.py, manual_scores.py, 04_panel.py,
+                     05_impute.py, 05_export.py, 06_build.py, 07_validate.py
 dashboard/           atlas.html (self-contained, open it directly), index.html, app.js, style.css
                      (UI: radar/all-models/correlations/cost/method tabs, light–dark switch, three
                      radar modes, collapsible sidebar, evidence drawer per axis, hash deep links)
 data/atlas_export.json   the exact payload the dashboard renders
+update.py            scripted refresh: fetch → archive → pipeline → validate
+docs/                index.html (the deployed site), DATA_MODEL.md, MAINTENANCE.md
+.agents/skills/atlas-update/SKILL.md   agent workflow for prose-only updates
 ```
 
-Rebuild: `PYTHONPATH=analysis .venv/bin/python analysis/05_export.py && .venv/bin/python analysis/06_build.py`.
+Rebuild: `python update.py --offline` (or `python update.py` to also refetch).
 
 Data attribution: benchmark scores from BenchLM.ai (CC BY‑NC 4.0), which aggregates Artificial
 Analysis, Vals AI, Epoch AI, Kaggle arenas, METR and vendor reports; Qwen4‑35B‑A3B launch numbers
