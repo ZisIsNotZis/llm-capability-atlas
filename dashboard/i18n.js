@@ -268,6 +268,8 @@
     [/^(\d+) raw results$/, "$1 条原始结果"],
     [/^colou?r = provider$/, "颜色 = 厂商"],
     [/^open-weight$/, "开放权重"],
+    [/^(\d+)\/8 plotted$/, "$1/8 条曲线"],
+    [/^search (\d+) models…\s+\( \/ \)$/, "搜索 $1 个模型…（ / ）"],
     [/^line colour = provider hue \(Anthropic clay, OpenAI green, DeepSeek blue, Alibaba violet …\), shifted a step when two plotted models would otherwise collide\. Same model, same colour, in every view\.$/,
       "线条颜色 = 厂商色相（Anthropic 陶土色、OpenAI 绿、DeepSeek 蓝、阿里紫……），若两条线会撞色则偏移一档。同一模型在任何视图中颜色一致。"],
     [/^Computed on the (\d+) models with ≥8 measured axes\.\s*The shared general factor dominates\s*the raw matrix \(mean r (-?[\d.]+)\), so the level-adjusted matrix is the informative one for profile claims\.\s*Residual correlations are small and should be read as hints, not established structure\.$/,
@@ -374,7 +376,9 @@
   }
 
   function init() {
-    var q = new URLSearchParams(location.search.replace(/^\?/, "").replace(/\?/g, "&"));
+    // ?lang= may arrive in the query string (shared link) or in the hash (in-app routes)
+    var q = new URLSearchParams(
+      (location.search || "").replace(/^\?/, "") + "&" + ((location.hash || "").split("?")[1] || ""));
     var saved = q.get("lang");
     if (!saved) { try { saved = localStorage.getItem("atlas-lang"); } catch (e) {} }
     if (!saved) saved = (navigator.language || "en").toLowerCase().indexOf("zh") === 0 ? "zh" : "en";
