@@ -242,14 +242,44 @@
     [/^(\d+)\/(\d+) families measured$/, "已测 $1/$2 个家族"],
     [/^All (\d+) models$/, "全部 $1 个模型"],
     [/^Sorted by (\w+) (descending|ascending) · click a row to add\/remove it from the radar · bar profile: measured = bright, inferred = faint$/,
-      "按 $1 $2排序 · 点击行可加入/移出雷达图 · 条形轮廓：亮 = 实测，暗 = 推断"],
+      function (m, k, dirw) {
+        return "按" + (SORTWORD[k] || k) + (dirw === "descending" ? "降序" : "升序") +
+          "排序 · 点击行可加入/移出雷达图 · 条形轮廓：亮 = 实测，暗 = 推断";
+      }],
     [/^all providers \((\d+)\)$/, "全部厂商（$1）"],
     [/^(\d+) families$/, "$1 个家族"],
     [/^Evaluation instruments grouped into this axis \((\d+) families\)$/, "归入该维度的评测工具（$1 个家族）"],
     [/^Benchmarks for this axis · (.+)$/, "该维度的基准结果 · $1"],
     [/^ring scale ([\d.]+)–([\d.]+) \(shared min–max zoom\)$/, "环刻度 $1–$2（统一最大-最小缩放）"],
     [/^capability profile \((.+)\)$/, "能力轮廓（$1）"],
+    [/^Best capability per unit of (.+)$/, function (m, u) { return "每单位" + (SORTWORD[u] || D[u] || u) + "的最强能力"; }],
+    [/^●\s*measured\s+◐\s*partial \(single family\)\s+○\s*inferred from other axes\s*·\s*bracketed = 80% credible interval\s*·\s*signed value = deviation from the model's own level \(its profile\)$/,
+      "● 实测　◐ 部分实测（单一评测家族）　○ 由其他维度推断　·　方括号 = 80% 置信区间　·　正负号 = 相对自身水平的偏差（轮廓）"],
+    [/^capability score \(0–100\)$/, "能力分数（0–100）"],
+    [/^80% credible interval$/, "80% 置信区间"],
+    [/^evidence mass \(families\)$/, "证据量（评测家族数）"],
+    [/^vs own level$/, "相对自身水平"],
+    [/^Why there is no direct measurement$/, "为什么这里没有直接测量"],
+    [/^Benchmarks for this axis(?: · (.+))?$/, function (m, who) { return "该维度的基准结果" + (who ? " · " + who : ""); }],
+    [/^No benchmark in this dimension was reported for (.+) in the source data\.$/, "源数据中没有 $1 在这个维度上的基准结果。"],
+    [/^The value is predicted from the model's measured dimensions using the empirical correlation structure$/, "该值由模型已测维度、按经验相关结构推断"],
+    [/^\(ridge regression on the 14-dimensional profile, then pooled with the model's overall level\)\.$/, "（对 14 维轮廓做岭回归，再与该模型的总体水平合并）。"],
+    [/^Evaluation families used on this axis$/, "该维度用到的评测家族"],
+    [/^(\d+) raw results$/, "$1 条原始结果"],
+    [/^colou?r = provider$/, "颜色 = 厂商"],
+    [/^open-weight$/, "开放权重"],
+    [/^line colour = provider hue \(Anthropic clay, OpenAI green, DeepSeek blue, Alibaba violet …\), shifted a step when two plotted models would otherwise collide\. Same model, same colour, in every view\.$/,
+      "线条颜色 = 厂商色相（Anthropic 陶土色、OpenAI 绿、DeepSeek 蓝、阿里紫……），若两条线会撞色则偏移一档。同一模型在任何视图中颜色一致。"],
+    [/^Computed on the (\d+) models with ≥8 measured axes\.\s*The shared general factor dominates\s*the raw matrix \(mean r (-?[\d.]+)\), so the level-adjusted matrix is the informative one for profile claims\.\s*Residual correlations are small and should be read as hints, not established structure\.$/,
+      function (m, n, r) {
+        return "基于 " + n + " 个已测维度 ≥8 的模型计算。共同的一般因子主导了原始矩阵（平均 r " + r +
+          "），因此判断轮廓时应看剔除水平后的矩阵。剔除后的相关系数不大，应当作线索而非既定结构。";
+      }],
+    [/^proprietary$/, "闭源专有"],
   ];
+
+  var SORTWORD = { level: "总体水平", name: "名称", creator: "厂商", rank: "排名", release: "发布时间",
+                   breadth: "维度数", nBench: "基准数", pout: "输出价格", ctx: "上下文", tps: "速度" };
 
   function one(s) {
     if (Object.prototype.hasOwnProperty.call(D, s)) return D[s];
@@ -344,7 +374,7 @@
   }
 
   function init() {
-    var q = new URLSearchParams((location.hash || "").split("?")[1] || "");
+    var q = new URLSearchParams(location.search.replace(/^\?/, "").replace(/\?/g, "&"));
     var saved = q.get("lang");
     if (!saved) { try { saved = localStorage.getItem("atlas-lang"); } catch (e) {} }
     if (!saved) saved = (navigator.language || "en").toLowerCase().indexOf("zh") === 0 ? "zh" : "en";

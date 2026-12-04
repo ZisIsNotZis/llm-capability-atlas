@@ -28,19 +28,19 @@
 <div id="shell">
   <aside id="side">
     <div class="sideHead">
-      <h2 data-en="Selected" data-zh="已选模型">Selected</h2>
+      <h2 data-en="Models" data-zh="模型">Models</h2>
       <span id="selCount" class="tiny"></span>
     </div>
-    <div id="selList"></div>
+    <input id="search" type="text" placeholder="search 351 models…  ( / )" autocomplete="off" spellcheck="false">
+    <div class="tiny" style="margin:6px 0 2px"><span id="nShown"></span> <span data-en="shown · tick to plot · hover to preview · max 8" data-zh="个 · 勾选加入雷达 · 悬停预览 · 最多 8 个">shown · tick to plot · hover to preview · max 8</span></div>
+    <div id="mList"></div>
+
+    <h2 data-en="Radar options" data-zh="雷达选项">Radar options</h2>
     <div id="opts"></div>
 
     <h2 data-en="Presets" data-zh="预设组合">Presets</h2>
     <div id="presets"></div>
 
-    <h2 data-en="All models" data-zh="全部模型">All models</h2>
-    <input id="search" type="text" placeholder="search 351 models…  ( / )" autocomplete="off" spellcheck="false">
-    <div class="tiny" style="margin:6px 0 2px"><span id="nShown"></span> <span data-en="shown · click to add or remove · max 8" data-zh="个 · 点击添加或移除 · 最多 8 个">shown · click to add or remove · max 8</span></div>
-    <div id="mList"></div>
   </aside>
 
   <main id="main">

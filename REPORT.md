@@ -8,7 +8,7 @@ Live at **https://zisisnotzis.github.io/llm-capability-atlas/** (repository:
 `ZisIsNotZis/llm-capability-atlas`). Everything here is reproducible: `python update.py` refetches
 and rebuilds, or `python update.py --offline` rebuilds from the data on disk. Raw data is kept in
 `data/raw/`, curated and typed tables in `data/curated/`, and the analysis runs
-`01_matrix.py` → `08_meta.py` → `manual_scores.py` → `04_panel.py` → `05_impute.py` →
+`01_matrix.py` → `08_meta.py` → `09_colors.py` → `manual_scores.py` → `04_panel.py` → `05_impute.py` →
 `05_export.py` → `06_build.py` → `07_validate.py`.
 
 ---
@@ -165,10 +165,13 @@ Caveat: 9 benchmarks is thin. Its level has a ±3 pt interval and its profile is
 
 `dashboard/atlas.html` is one file — open it in a browser, no server needed.
 
-- **Left sidebar** (collapsible via ☰ / key `b`): the selected models sorted to the top with their
-  level, rank and evidence breadth; then presets (Frontier, Efficient mid-tier, Small/local, Qwen
-  family, Top open-weight, Qwen4 era); then all 351 models searchable by name or provider (`/`).
-  Click a row to add/remove (max 8); hover to isolate a line; the × inside a selected row removes it.
+- **Left sidebar** (collapsible via ☰ / key `b`): **one** model list, not two. Plotted models are
+  pinned to the top of the same list with a colour rail and a tick; everything else follows by
+  level. Search filters the list (plotted rows included), clicking a row ticks/untickets it
+  (max 8), and **hovering any row — ticked or not — previews that model in the radar**, so a
+  model can be inspected without changing the selection. Radar mode buttons and the two
+  evidence toggles sit below the list; presets (Frontier, Efficient mid-tier, Small/local, Qwen
+  family, Top open-weight, Qwen4 era) below those.
 - **Radar**: Absolute / Window / Profile ± modes, "show estimated axes" (dashed) and "show 80 %
   uncertainty band" toggles. Click an axis label for the dimension drill-down, a point for the
   evidence drawer (every benchmark behind that cell: raw score, rank, population median, n,
@@ -178,6 +181,14 @@ Caveat: 9 benchmarks is thin. Its level has a ±3 pt interval and its profile is
 - **Axis correlations**: raw vs level-removed correlation matrices, with the independence ranking.
 - **Cost & efficiency**: level vs price / speed / context, highlighting value leaders.
 - **Method & caveats**: the formulas, tiers and limitations in-page.
+- **Colour** is an encoding, not decoration: every model inherits its provider's brand hue
+  (Anthropic clay, OpenAI green, DeepSeek blue, Alibaba violet, Google blue, NVIDIA green,
+  Mistral orange …), ordered inside the provider by name-family, so textually similar models get
+  similar shades (see `analysis/09_colors.py`). That global palette cannot also guarantee
+  perceptual separation — 351 colours, hundreds of pairs below ΔE 3 — so the ≤ 9 models actually
+  plotted are separated at draw time by a deterministic ladder of lightness/hue steps
+  (`repairColors()` in `app.js`), and the same model keeps the same colour in the table, the
+  scatter and the legend.
 - Light/dark switch (◐, key `t`), remembered in `localStorage`; hash URLs
   (`#radar?theme=dark`, `#radar?d=agent:qwen4-35b-a3b`) are shareable and were used for the
   screenshots in this build.
@@ -236,7 +247,7 @@ modes.
 data/raw/            models.json, benchmarks.json, pricing.json, speed.json (BenchLM bulk)
 data/curated/        scores_long.csv, models.csv, manual_scores.csv, bench_meta.json,
                      panel_fit.npz, dim_scores.csv, dim_scores_imp.csv, impute_validation.csv
-analysis/            dimensions.py, 01_matrix.py, 08_meta.py, manual_scores.py, 04_panel.py,
+analysis/            dimensions.py, 01_matrix.py, 08_meta.py, 09_colors.py, manual_scores.py, 04_panel.py,
                      05_impute.py, 05_export.py, 06_build.py, 07_validate.py
 dashboard/           atlas.html (self-contained, open it directly), index.html, app.js, style.css
                      (UI: radar/all-models/correlations/cost/method tabs, light–dark switch, three

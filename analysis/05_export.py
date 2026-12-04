@@ -8,6 +8,7 @@ import json
 import re
 import numpy as np
 import pandas as pd
+from pathlib import Path
 
 import dimensions as D
 
@@ -121,6 +122,17 @@ def main():
     rank_all = level.rank(ascending=False, method="min")
     nb = ev.groupby("model").benchmark.nunique()
 
+    # provider/name-derived palette from 09_colors.py (identity colours; the browser
+    # repairs separation inside the displayed set -- see displayColors() in app.js)
+    COL = {}
+    cp = Path(CUR) / "model_colors.csv"
+    if cp.exists():
+        cdf = pd.read_csv(cp)
+        COL = {r["id"]: r for r in cdf.to_dict("records")}
+        print(f"model_colors.csv: {len(COL)} rows")
+    else:
+        print("WARN: model_colors.csv missing -- run analysis/09_colors.py")
+
     model_rows = []
     for m in models:
         rm = raw_models.get(m, {})
@@ -160,6 +172,12 @@ def main():
             nGen=int(len(gen)), rankAll=int(rank_all.get(m)) if np.isfinite(rank_all.get(m, np.nan)) else None,
             breadth=int(breadth.get(m, 0)), nBench=int(nb.get(m, 0)),
             bl=r1(rm.get("displayScore")), blRank=rm.get("overallRank"),
+            colD=(COL.get(m) or {}).get("dark"),
+            colL=(COL.get(m) or {}).get("light"),
+            cL=round(float(COL[m]["L"]), 4) if m in COL else None,
+            ca=round(float(COL[m]["a"]), 4) if m in COL else None,
+            cb=round(float(COL[m]["b"]), 4) if m in COL else None,
+            cAnchor=(COL.get(m) or {}).get("anchor"),
         ))
 
     # ---------------- dimension scores

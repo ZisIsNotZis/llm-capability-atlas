@@ -85,7 +85,7 @@ framework can read it; it is a checklist, not code).
 ```
 dashboard/   index.html style.css app.js i18n.js atlas_data.js  →  atlas.html (self-contained)
 docs/        index.html (deployed site) DATA_MODEL.md MAINTENANCE.md screenshot.png
-analysis/    dimensions.py 01_matrix 04_panel 05_impute 05_export 06_build 07_validate 08_meta
+analysis/    dimensions.py 01_matrix 04_panel 05_impute 05_export 06_build 07_validate 08_meta 09_colors
 data/raw/    BenchLM.ai bulk export as retrieved + manifest + archive of superseded copies
 data/curated/ typed metadata (model_meta.csv), analysis matrices, tiered scores, validation
 REPORT.md    the written analysis: coverage, method, findings, limitations

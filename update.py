@@ -49,7 +49,7 @@ MANIFEST_URL = "https://benchlm.ai/data/manifest.json"
 UA = "llm-capability-atlas/1.0 (research; +https://github.com/ZisIsNotZis/llm-capability-atlas)"
 EXPECTED = ["models.json", "benchmarks.json", "leaderboard.json", "pricing.json",
             "speed.json", "comparisons.json", "price-index.json", "stats.json"]
-PIPELINE = ["01_matrix.py", "08_meta.py", "manual_scores.py", "04_panel.py",
+PIPELINE = ["01_matrix.py", "08_meta.py", "09_colors.py", "manual_scores.py", "04_panel.py",
             "05_impute.py", "05_export.py", "06_build.py", "07_validate.py"]
 
 VERBOSE = False

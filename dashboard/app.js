@@ -8,12 +8,81 @@
   const B = A.benchmarks, BI = {}; B.forEach((b, i) => (BI[b.k] = i));
   const SC = A.scores;
 
-  // ---------- palette (theme aware) ----------
-  let PALC = null;
+  // ---------- colour: provider/name identity (analysis/09_colors.py) ----------
+  // Every model carries a stable OKLab triple derived from its provider's brand hue, the
+  // rank of its name-family inside that provider, and the textual distance to its siblings.
+  // A global palette of 351 colours cannot also guarantee perceptual separation (measured:
+  // hundreds of pairs below ΔE 3), so separation is repaired for the set actually plotted —
+  // at most nine models — by nudging chroma/hue a little, never lightness much.
+  const DARKBG = () => document.documentElement.getAttribute("data-theme") !== "light";
   function cssVar(n) { return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); }
-  function pal() {
-    if (!PALC) PALC = Array.from({ length: 8 }, (_, i) => cssVar("--m" + (i + 1)) || "#888");
-    return PALC;
+  function lab2rgb(L, a, b) {
+    const l_ = L + 0.3963377774 * a + 0.2158037573 * b;
+    const m_ = L - 0.1055613458 * a - 0.0638541728 * b;
+    const s_ = L - 0.0894841775 * a - 1.291485548 * b;
+    const l = l_ * l_ * l_, m = m_ * m_ * m_, s3 = s_ * s_ * s_;
+    return [
+      +4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s3,
+      -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s3,
+      -0.0041960863 * l - 0.7034186147 * m + 1.707614701 * s3,
+    ];
+  }
+  const unlin = (v) => (v <= 0.0031308 ? 12.92 * v : 1.055 * Math.pow(Math.max(v, 0), 1 / 2.4) - 0.055);
+  function lab2hex(L, a, b) {
+    const rgb = lab2rgb(L, a, b);
+    const inG = rgb.every((v) => v >= -0.001 && v <= 1.001);
+    const c = rgb.map((v) => Math.max(0, Math.min(255, Math.round(unlin(Math.max(0, Math.min(1, v))) * 255))));
+    const hx = "#" + c.map((v) => v.toString(16).padStart(2, "0")).join("");
+    return inG ? hx : hx;   // clipped, but hue survives because 09_colors.py pre-gamut-checked
+  }
+  const LIGHTEN = (L) => 0.52 + (L - 0.74) * 0.55;   // light theme keeps hue, flips contrast
+  function hexOf(id) {
+    const m = model(id);
+    if (!m) return "#8a8f98";
+    const light = !DARKBG();
+    if (m.cL != null) return lab2hex(light ? LIGHTEN(m.cL) : m.cL, m.ca, m.cb);
+    return (light ? m.colL : m.colD) || "#8a8f98";
+  }
+  let DISP = {};                       // id -> hex for the currently plotted set
+  // Greedy, deterministic separation for the handful of series actually on screen.
+  // Each model keeps its provider/name colour unless that colour is already taken; then it
+  // walks a fixed ladder of (hue rotation, lightness step) candidates until it is clear of
+  // everything placed so far. Same input set -> same output, always.
+  // lightness steps first (a same-family shade ladder reads better than a hue jump), then
+  // small hue rotations, then both
+  const CAND = [[0, 0], [0, 0.065], [0, -0.06], [0, 0.13], [0, -0.12], [-22, 0.06], [22, -0.06],
+                [-22, 0.19], [22, -0.18], [-45, 0.10], [45, -0.10], [0, 0.25], [0, -0.24]];
+  const SEP = 0.105;                   // OKLab distance we aim for between plotted series (ΔE ≈ 10)
+  function repairColors(ids) {
+    const keys = ids.filter((v, i) => v && ids.indexOf(v) === i);
+    const placed = [];
+    const out = {};
+    const light = !DARKBG();
+    keys.forEach((id) => {
+      const m = model(id);
+      // separation happens in *display* space, so light-theme lightness compression cannot
+      // silently shrink the gaps the ladder just opened
+      const b0 = m && m.cL != null ? [light ? LIGHTEN(m.cL) : m.cL, m.ca, m.cb] : [light ? 0.62 : 0.72, 0.05, 0.05];
+      const C0 = Math.hypot(b0[1], b0[2]);
+      const h0 = Math.atan2(b0[2], b0[1]);
+      let pick = null;
+      for (let k = 0; k < CAND.length; k++) {
+        const dh = (CAND[k][0] * Math.PI) / 180, dL = CAND[k][1];
+        const L = Math.max(0.45, Math.min(0.95, b0[0] + dL));
+        const c = [L, C0 * Math.cos(h0 + dh), C0 * Math.sin(h0 + dh)];
+        const far = placed.every((q) => Math.hypot(c[0] - q[0], c[1] - q[1], c[2] - q[2]) >= SEP);
+        if (far || k === CAND.length - 1) { pick = c; break; }
+      }
+      placed.push(pick);
+      out[id] = lab2hex(pick[0], pick[1], pick[2]);
+    });
+    return out;
+  }
+  // keep the OKLab of what was drawn, for the radar's hover tooltip colour
+  function colorOf(id) { return color(id); }
+  function color(id) {
+    if (DISP[id]) return DISP[id];
+    return hexOf(id);
   }
 
   const state = {
@@ -23,7 +92,7 @@
     opts: { ci: false, est: true },
     mode: "zoom",          // abs | zoom | prof
     corrMode: "resid",     // raw | resid
-    hi: null,              // highlighted model id
+    hi: null,              // highlighted model id (hover preview or focused series)
     cursor: null,          // hovered dim key
     tSort: { key: "level", dir: -1 },
     tFilter: { q: "", creator: "", open: false },
@@ -31,7 +100,6 @@
     evByModel: {},
   };
   state.sel.forEach((id, i) => (state.cidx[id] = i));
-  function color(id) { return pal()[(state.cidx[id] == null ? 0 : state.cidx[id]) % 8]; }
 
   // ---------- evidence index ----------
   const evRows = A.evidence.map((r) => ({ mi: r[0], bi: r[1], s: r[2] }));
@@ -107,24 +175,7 @@
   const PRESET_NAMES = { frontier: "Frontier", efficient: "Efficient mid-tier", small: "Small / local", open: "Top open-weight", qwen: "Qwen family", qwen4: "Qwen4 era" };
 
   function renderSel() {
-    $("#selCount").textContent = state.sel.length + "/8";
-    const el = $("#selList");
-    el.innerHTML = state.sel.length ? "" : `<div class="tiny" style="padding:10px 4px 12px">nothing selected — pick a preset below or search the list</div>`;
-    state.sel.forEach((id) => {
-      const m = model(id);
-      const badges = (m.open ? '<span class="badge open">open</span>' : "") +
-        (m.breadth <= 2 ? '<span class="badge spec">specialist</span>' : "") +
-        (m.breadth < 5 ? '<span class="badge thin">thin data</span>' : "");
-      const d = document.createElement("div");
-      d.className = "srow"; d.style.setProperty("--c", color(id)); d.setAttribute("data-sel", id);
-      d.innerHTML = `<div style="min-width:0"><div class="nm">${esc(m.name)}${badges}</div>
-        <div class="meta">${f1(m.level)} · #${m.rank || "—"} of ${m.nGen} · ${m.nBench} benches · ${m.breadth}/14 axes</div></div>
-        <button class="x" data-x="${id}" title="remove">×</button>`;
-      d.onmouseenter = () => { state.hi = id; renderRadar(); };
-      d.onmouseleave = () => { state.hi = null; renderRadar(); };
-      el.appendChild(d);
-    });
-    el.querySelectorAll("[data-x]").forEach((b) => (b.onclick = (e) => { e.stopPropagation(); toggle(b.getAttribute("data-x")); }));
+    $("#selCount").textContent = state.sel.length + "/8 plotted";
 
     const opts = $("#opts");
     opts.innerHTML = `
@@ -138,7 +189,8 @@
         : state.mode === "zoom" ? "one shared min–max zoom of every plotted value (labelled rings). Separates lines that sit on top of each other; ordering unchanged."
         : "deviation from each model's own level, magnified 2.5×. Comparable shapes; the height of the ring means nothing."}</div>
       <label class="opt"><input type="checkbox" id="oEst" ${state.opts.est ? "checked" : ""}> show estimated axes (dashed)</label>
-      <label class="opt"><input type="checkbox" id="oCi" ${state.opts.ci ? "checked" : ""}> show 80% uncertainty band</label>`;
+      <label class="opt"><input type="checkbox" id="oCi" ${state.opts.ci ? "checked" : ""}> show 80% uncertainty band</label>
+      <div class="tiny" style="margin:7px 2px 0;line-height:1.5">line colour = provider hue (Anthropic clay, OpenAI green, DeepSeek blue, Alibaba violet …), shifted a step when two plotted models would otherwise collide. Same model, same colour, in every view.</div>`;
     opts.querySelectorAll("[data-mode]").forEach((b) => (b.onclick = () => {
       state.mode = b.getAttribute("data-mode"); renderSel(); renderRadar(); renderDimTable();
     }));
@@ -161,23 +213,30 @@
   function renderModelList() {
     const q = state.tFilter.q.toLowerCase();
     const list = $("#mList");
-    const pool = MODELS.filter((m) => !q || m.name.toLowerCase().includes(q) || m.creator.toLowerCase().includes(q) || m.id.includes(q));
-    const sel = state.sel.map((id) => MODELS[MI[id]]).filter(Boolean);
+    const matches = (m) => !q || m.name.toLowerCase().includes(q) || m.creator.toLowerCase().includes(q) || m.id.includes(q);
+    const pool = MODELS.filter(matches);
+    // plotted models stay pinned at the top (subtle: a colour rail + tick, not a second list),
+    // but search still filters them out like any other row
+    const sel = state.sel.map((id) => MODELS[MI[id]]).filter((m) => m && matches(m));
     const rest = pool.filter((m) => !state.cidx.hasOwnProperty(m.id)).sort((a, b) => (b.level || 0) - (a.level || 0));
-    const rows = sel.filter((m) => pool.includes(m)).concat(rest);
+    const rows = sel.concat(rest);
     list.innerHTML = "";
     const frag = document.createDocumentFragment();
-    rows.slice(0, 500).forEach((m) => {
+    rows.slice(0, 600).forEach((m) => {
       const on = state.cidx.hasOwnProperty(m.id);
       const row = document.createElement("div");
       row.className = "mrow" + (on ? " sel" : "");
-      if (on) row.style.setProperty("--c", color(m.id));
-      row.innerHTML = `<span class="sw" style="background:${on ? color(m.id) : "transparent"}"></span>
+      row.setAttribute("data-mid", m.id);
+      row.style.setProperty("--c", color(m.id));
+      row.innerHTML = `<span class="sw" style="background:${color(m.id)}"></span>
         <span class="nm">${esc(m.name)} <i>${esc(m.creator)}</i></span>
         <span class="sc">${f1(m.level)}</span><span class="tick">${on ? "✓" : ""}</span>`;
+      const show = () => { state.hi = m.id; renderRadar(); };
+      const hide = () => { state.hi = null; renderRadar(); };
       row.onclick = () => toggle(m.id);
-      row.onmouseenter = () => { state.hi = m.id; renderRadar(); };
-      row.onmouseleave = () => { state.hi = null; renderRadar(); };
+      row.onmouseenter = show;
+      row.onmouseleave = hide;
+      row.onfocus = show;
       frag.appendChild(row);
     });
     list.appendChild(frag);
@@ -195,7 +254,9 @@
   let ZW = [40, 90];
   function zoomWin() {
     const vs = [];
-    state.sel.forEach((id) => DIMS.forEach((d) => { const s = getScore(id, d.key); if (s[3] >= 0) vs.push(s[0]); }));
+    // a hovered, unticked model has to fit in the window too, or it would be drawn clipped
+    const ids = state.sel.concat(state.hi && !state.cidx.hasOwnProperty(state.hi) ? [state.hi] : []);
+    ids.forEach((id) => DIMS.forEach((d) => { const s = getScore(id, d.key); if (s[3] >= 0) vs.push(s[0]); }));
     if (!vs.length) return [40, 90];
     let lo = Math.min.apply(null, vs), hi = Math.max.apply(null, vs);
     if (hi - lo < 8) { const c = (hi + lo) / 2; lo = c - 4; hi = c + 4; }
@@ -237,6 +298,11 @@
 
   function renderRadar() {
     ZW = state.mode === "zoom" ? zoomWin() : ZW;
+    // a hovered model is previewed even when it is not ticked
+    const ghost = state.hi && !state.cidx.hasOwnProperty(state.hi) ? state.hi : null;
+    const plotIds = state.sel.concat(ghost ? [ghost] : []);
+    DISP = repairColors(plotIds);
+    const dimming = state.hi && !ghost;
     const svg = $("#radarSvg");
     svg.setAttribute("viewBox", `0 0 ${RC.w} ${RC.h}`);
     svg.setAttribute("preserveAspectRatio", "xMidYMid meet");
@@ -254,15 +320,17 @@
     h += `<circle cx="${RC.cx}" cy="${RC.cy}" r="1.6" fill="var(--fg3)"/>`;
 
     // models
-    state.sel.forEach((id) => {
+    plotIds.forEach((id) => {
       const c = color(id);
-      const dimmed = state.hi && state.hi !== id;
-      const op = dimmed ? 0.18 : 1;
+      const dimmed = dimming && state.hi !== id;
+      const op = dimmed ? 0.18 : ghost === id ? 0.95 : 1;
       if (state.opts.ci) {
         h += `<path d="${pathFor(id, "hi")}" style="fill:${c};fill-opacity:.045;stroke:${c};stroke-opacity:.22" stroke-width="1"/>`;
         h += `<path d="${pathFor(id, "lo")}" style="fill:none;stroke:${c};stroke-opacity:.22" stroke-width="1" stroke-dasharray="2 4"/>`;
       }
-      h += `<path d="${pathFor(id, "mid")}" style="fill:${c};fill-opacity:${state.mode === "prof" ? 0.02 : 0.07};opacity:${op}" stroke="none"/>`;
+      // a filled area per series gets muddy fast; keep it faint and let the stroke carry the line
+      const fop = state.mode === "prof" ? 0.018 : plotIds.length > 3 ? 0.028 : 0.055;
+      h += `<path d="${pathFor(id, "mid")}" style="fill:${c};fill-opacity:${fop};opacity:${op}" stroke="none"/>`;
       for (let i = 0; i < ND; i++) {
         const j = (i + 1) % ND;
         const si = getScore(id, DIMS[i].key), sj = getScore(id, DIMS[j].key);
@@ -271,7 +339,7 @@
         if (!measured && !state.opts.est) continue;
         const p = pt(i, plotVal(id, DIMS[i].key, "mid")), q = pt(j, plotVal(id, DIMS[j].key, "mid"));
         h += `<line x1="${p[0].toFixed(1)}" y1="${p[1].toFixed(1)}" x2="${q[0].toFixed(1)}" y2="${q[1].toFixed(1)}"
-          stroke="${c}" stroke-width="${state.hi === id ? 3.1 : 2.4}" stroke-opacity="${op * (naEdge ? 0.25 : measured ? 1 : 0.6)}"
+          stroke="${c}" stroke-width="${state.hi === id ? 3.2 : 2.4}" stroke-opacity="${op * (naEdge ? 0.25 : measured ? 1 : 0.6)}"
           stroke-linecap="round" ${measured ? "" : naEdge ? 'stroke-dasharray="1 5"' : 'stroke-dasharray="5 4"'}/>`;
       }
       DIMS.forEach((d, i) => {
@@ -416,7 +484,7 @@
       const on = state.cidx.hasOwnProperty(m.id);
       h += `<tr data-id="${m.id}" style="cursor:pointer;${on ? "background:var(--selbg)" : ""}">
         <td class="num">${m.rank || "—"}</td>
-        <td><span style="color:${on ? color(m.id) : "inherit"};font-weight:${on ? 650 : 400}">${esc(m.name)}</span>
+        <td><i class="cdot" style="background:${color(m.id)}"></i><span style="font-weight:${on ? 650 : 400}">${esc(m.name)}</span>
           ${m.open ? '<span class="badge open">open</span>' : ""}${m.breadth <= 2 ? '<span class="badge spec">spec</span>' : ""}
           ${m.breadth < 5 ? '<span class="badge thin">thin</span>' : ""}</td>
         <td class="tiny">${esc(m.creator)}</td>
@@ -597,7 +665,7 @@
     const ymax = Math.min(100, Math.ceil((Math.max.apply(null, lv) + 3) / 5) * 5);
     const ystep = ymax - ymin > 50 ? 10 : 5;
     const sy = (v) => H - Bo - (v - ymin) / (ymax - ymin) * (H - T - Bo);
-    const cOpen = cssVar("--good"), cClosed = cssVar("--fg3");
+    const bg = cssVar("--bg") || "#0b0e14";
     let s = `<svg id="scatterSvg" viewBox="0 0 ${W} ${H}">`;
     for (let v = ymin; v <= ymax; v += ystep) {
       s += `<line class="grid2" x1="${L}" y1="${sy(v)}" x2="${W - R}" y2="${sy(v)}"/><text class="axl" x="${L - 8}" y="${sy(v) + 3}" text-anchor="end">${v}</text>`;
@@ -611,10 +679,11 @@
       <text class="axl" x="${L - 48}" y="${T + 8}" transform="rotate(-90 ${L - 48} ${T + 8})" text-anchor="end">capability level</text>`;
     pts.forEach((m) => {
       const on = state.cidx.hasOwnProperty(m.id);
-      const c = on ? color(m.id) : m.open ? cOpen : cClosed;
-      s += `<circle cx="${sx(m[key]).toFixed(1)}" cy="${sy(m.level).toFixed(1)}" r="${on ? 5.2 : 2.8}"
-        fill="${c}" fill-opacity="${on ? 0.95 : 0.55}" stroke="${on ? "var(--panel)" : "none"}" stroke-width="1.2"
-        data-id="${m.id}" class="sp" style="cursor:pointer"><title>${esc(m.name)} — ${f1(m.level)} · ${fmtPrice(m[key])}${key !== "ctx" && key !== "tps" ? "/M" : ""}</title></circle>`;
+      const c = color(m.id);            // provider hue everywhere, so the same model keeps its colour across views
+      const r = on ? 5.6 : m.open ? 3.2 : 2.8;
+      s += `<circle cx="${sx(m[key]).toFixed(1)}" cy="${sy(m.level).toFixed(1)}" r="${r}"
+        fill="${m.open ? bg : c}" fill-opacity="${on ? 1 : m.open ? 0.9 : 0.5}" stroke="${c}" stroke-width="${on ? 2 : m.open ? 1.7 : 1.3}"
+        stroke-opacity="${on ? 1 : 0.75}" data-id="${m.id}" class="sp" style="cursor:pointer"><title>${esc(m.name)} — ${f1(m.level)} · ${fmtPrice(m[key])}${key !== "ctx" && key !== "tps" ? "/M" : ""}</title></circle>`;
       if (on) s += `<text class="axl" x="${sx(m[key]) + 9}" y="${sy(m.level) + 4}" style="fill:${c};font-size:11.5px;font-weight:600">${esc(m.name)}</text>`;
     });
     s += `</svg>`;
@@ -622,6 +691,11 @@
     $$("#scatterWrap circle.sp").forEach((el) => (el.onclick = () => toggle(el.getAttribute("data-id"))));
     const cand = pts.filter((m) => m.breadth >= 6 && m.level > 45);
     const best = cand.slice().sort((a, b) => b.level / Math.sqrt(b[key]) - a.level / Math.sqrt(a[key])).slice(0, 6);
+    // legend for the encoding that the colours no longer carry
+    $('#scatterWrap').insertAdjacentHTML("beforeend",
+      `<div class="tiny" style="display:flex;gap:16px;padding:2px 6px 0"><span><svg width="12" height="12"><circle cx="6" cy="6" r="4.2" fill="none" stroke="var(--fg2)" stroke-width="1.7"/></svg> open-weight</span>
+       <span><svg width="12" height="12"><circle cx="6" cy="6" r="4" fill="var(--fg2)"/></svg> proprietary</span>
+       <span>colour = provider</span></div>`);
     $("#scatterNotes").innerHTML = `<table><thead><tr><th>Best capability per unit of ${key === "tps" ? "speed" : key === "ctx" ? "context" : "cost"}</th>
       <th class="num">level</th><th class="num">${key === "pout" ? "$/M out" : key}</th><th class="num">params</th></tr></thead><tbody>` +
       best.map((m) => `<tr><td>${esc(m.name)} ${m.open ? '<span class="badge open">open</span>' : ""}</td>
@@ -658,7 +732,7 @@
   // =========================================================== THEME / SIDEBAR
   function setTheme(t) {
     document.documentElement.setAttribute("data-theme", t === "light" ? "light" : "dark");
-    PALC = null;
+    DISP = {};
     try { localStorage.setItem("atlas-theme", t); } catch (e) {}
     renderAll();
   }
@@ -671,22 +745,26 @@
   }
 
   // =========================================================== TABS
+  const TZ = () => { if (window.ATLAS_I18N) window.ATLAS_I18N.apply(); };   // re-translate fresh DOM
   function renderAll() {
     renderSel(); renderPresets(); renderModelList();
     renderRadar(); renderDimTable(); renderSnapshot();
     if (state.tab === "table") renderTable();
     if (state.tab === "corr") renderCorr();
     if (state.tab === "scatter") renderScatter();
+    TZ();
   }
   function setTab(t) {
     state.tab = t;
     if (location.hash.replace("#", "").split("?")[0] !== t) history.replaceState(null, "", "#" + t);
     $$("#tabs button[data-tab]").forEach((b) => b.classList.toggle("on", b.getAttribute("data-tab") === t));
     $$(".view").forEach((v) => v.classList.toggle("on", v.id === "view-" + t));
+    const dw = $("#drawer"); if (dw) dw.classList.remove("on");
     if (t === "table") renderTable();
     if (t === "corr") renderCorr();
     if (t === "scatter") renderScatter();
     if (t === "radar") renderRadar();
+    TZ();
   }
 
   // =========================================================== BOOT
@@ -739,6 +817,10 @@
       if (qh.get("m") === "prof" && state.mode !== "prof") { state.mode = "prof"; renderSel(); renderRadar(); }
       if (qh.get("m") === "abs" && state.mode !== "abs") { state.mode = "abs"; renderSel(); renderRadar(); }
       if (qh.get("d")) { const p = qh.get("d").split(":"); openDrawer(p[0], p[1]); }
+      const qt = qh.get("theme");
+      if (qt && document.documentElement.getAttribute("data-theme") !== (qt === "light" ? "light" : "dark")) {
+        setTheme(qt === "light" ? "light" : "dark");
+      }
     });
   }
   window.addEventListener("error", (e) => {

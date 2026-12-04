@@ -21,9 +21,15 @@ How the atlas is assembled, how to refresh it, and what breaks when.
 ```
 
 Every stage is a plain script with no arguments. Order matters: `08_meta.py` needs
-`models.csv` from `01_matrix.py`, `manual_scores.py` appends to what `01_matrix.py` wrote,
-and `05_impute.py` needs `panel_fit.npz` from `04_panel.py`. `update.py` runs them in order —
+`models.csv` from `01_matrix.py`, `09_colors.py` needs it too, `manual_scores.py` appends to what
+`01_matrix.py` wrote, and `05_impute.py` needs `panel_fit.npz` from `04_panel.py`. `update.py` runs them in order —
 prefer it over calling scripts by hand.
+
+Colours are regenerated, not hand-picked: `09_colors.py` maps each model into OKLab from its
+provider's brand hue, orders families inside a provider by textual similarity, and writes both a
+dark and a light rendering. The browser then separates the ≤ 9 models actually plotted
+(`repairColors()` in `dashboard/app.js`). Adding a model therefore never requires touching a
+colour by hand; adding a *provider* means adding one line to `BRAND` in `analysis/09_colors.py`.
 
 ## Two update paths
 

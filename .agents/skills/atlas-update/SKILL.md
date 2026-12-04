@@ -18,7 +18,7 @@ python update.py              # fetch + rebuild + validate (2–4 min)
 
 `update.py` downloads the BenchLM.ai bulk feed (manifest with per-file sha256), archives
 changed files under `data/raw/_archive/<date>/`, skips unchanged files (that is the dedup),
-then runs `01_matrix → 08_meta → manual_scores → 04_panel → 05_impute → 05_export →
+then runs `01_matrix → 08_meta → 09_colors → manual_scores → 04_panel → 05_impute → 05_export →
 06_build → 07_validate`. It refuses to rebuild if a file shrank by more than 15 %
 (override with `--force`) — that guard has caught real upstream breakage, so investigate
 before overriding.
